@@ -2035,6 +2035,44 @@ class UpdateTest(SetUpTearDownMixin, unittest.TestCase):
                 "DEBUG:root:Checking archiving for org.smssecure.smssecure - apks:0, keepversions:6, archapks:0"
             ])
 
+    @mock.patch('fdroidserver.common.write_running_status_json', lambda o: None)
+    @mock.patch('fdroidserver.update.status_update_json', lambda a, b, c: None)
+    @mock.patch(
+        'fdroidserver.update.fill_missing_icon_densities', lambda e, i, a, r: None
+    )
+    def test_icons_are_removed_by_delete_unknown(self):
+        """Icons are extracted from APKs, those should be deleted when the matching APK is."""
+        os.chdir(self.testdir)
+        fdroidserver.common.write_config_file(
+            'repo_pubkey: ffffffffffffffffffffffffffffffffffffffff\narchive_older: 1\n'
+        )
+
+        Path('archive').mkdir()
+        Path('metadata').mkdir()
+        Path('repo').mkdir()
+        appid = 'info.zwanenburg.caffeinetile'
+        versionCode = 4
+        apk = Path(f'repo/{appid}_{versionCode}.apk')
+        shutil.copy(basedir / apk, apk)
+
+        apk_icons = list()
+        iconname = fdroidserver.update.get_old_icon_filename(appid, versionCode)
+        for repo in ('repo', 'archive'):
+            for icon_dir in fdroidserver.update.get_icon_dirs(repo):
+                f = Path(icon_dir) / iconname
+                f.parent.mkdir(exist_ok=True)
+                f.write_text('placeholder')
+                apk_icons.append(f)
+        Path('archive/icons/icon.png').write_text('hide warning messages')
+        Path('repo/icons/icon.png').write_text('hide warning messages')
+
+        cmd = ['fdroid update', '--nosign', '--delete-unknown']
+        with mock.patch('sys.argv', cmd):
+            fdroidserver.update.main()
+        self.assertFalse(apk.exists())
+        for f in apk_icons:
+            self.assertFalse(f.exists(), f'{f} should have been deleted')
+
     def test_categories_txt_is_removed_by_delete_unknown(self):
         """categories.txt used to be a part of this system, now its nothing."""
         os.chdir(self.testdir)
