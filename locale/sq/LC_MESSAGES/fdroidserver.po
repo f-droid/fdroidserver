@@ -2257,8 +2257,8 @@ msgstr "versioni i tanishëm është më i ri: kod versioni të vjetër={old}, k
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "po fshihet: repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "po fshihet: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

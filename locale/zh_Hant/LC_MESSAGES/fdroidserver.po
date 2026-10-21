@@ -2310,8 +2310,8 @@ msgstr "目前版本較新：舊版本代碼={old}，新版本代碼={new}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "刪除：repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "刪除：{path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

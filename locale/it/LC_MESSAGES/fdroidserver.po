@@ -2288,8 +2288,8 @@ msgstr "la versione attuale è più recente: old vercode={old}, new vercode={new
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "cancellazione: repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "cancellazione: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

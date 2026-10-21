@@ -2263,8 +2263,8 @@ msgstr "toleo la sasa ni jipya: old vercode={old}, new vercode={new}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "kufuta: ghala/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "kufuta: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

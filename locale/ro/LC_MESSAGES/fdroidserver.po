@@ -2266,8 +2266,8 @@ msgstr "versiunea curentă este mai nouă: old vercode={old}, new vercode={new}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "ștergere: repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "ștergere: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

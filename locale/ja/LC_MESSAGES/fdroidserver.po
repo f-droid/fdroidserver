@@ -2255,8 +2255,8 @@ msgstr "現在のバージョンの方が新しいです：以前のvercode={old
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "削除しています：repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "削除しています：{path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

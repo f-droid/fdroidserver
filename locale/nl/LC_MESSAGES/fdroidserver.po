@@ -2259,8 +2259,8 @@ msgstr "huidige versie is nieuwer: oude vercode={old}, nieuwe vercode={new}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "repo/{apkfilename} wordt verwijderd"
+msgid "deleting: {path}"
+msgstr "{path} wordt verwijderd"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

@@ -2262,8 +2262,8 @@ msgstr "la versió actual és més nova: antic vercode={old}, nou vercode={new}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "s'està suprimint: dipòsit/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "s'està suprimint: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"
