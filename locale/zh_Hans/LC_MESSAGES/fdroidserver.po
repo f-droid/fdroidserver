@@ -35,20 +35,21 @@
 # Wang <wang@plasma.ac.cn>, 2024.
 # Lily Chou <lily-develop@outlook.com>, 2024.
 # ygsk10 <yogaskung@protonmail.ch>, 2024.
+# Hosted Weblate user 54392 <hamburger2048@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 0.9\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
 "POT-Creation-Date: 2026-10-21 18:02+0200\n"
-"PO-Revision-Date: 2026-05-20 14:16+0000\n"
-"Last-Translator: 大王叫我来巡山 <hamburger2048@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-10-22 07:24+0000\n"
+"Last-Translator: Hosted Weblate user 54392 <hamburger2048@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/f-droid/fdroidserver/zh_Hans/>\n"
 "Language: zh_Hans\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2026.11.dev0\n"
 
 #: ../fdroidserver/nightly.py
 msgid ""
@@ -992,7 +993,7 @@ msgstr "如果此上传失败，请尝试手动上传到 {url}"
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Ignoring \"{path}\": symlink points outside the app source"
-msgstr ""
+msgstr "忽略“{path}”：符号链接指向应用源代码外面"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
@@ -1325,9 +1326,9 @@ msgid "No unsigned directory - nothing to do"
 msgstr "没有未签名的目录 - 无操作"
 
 #: ../fdroidserver/common.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "No v2/v3 certificate found in {path}"
-msgstr "在 {path} 中找不到签名证书"
+msgstr "{path} 中没找到 v2/v3 证书"
 
 #: ../fdroidserver/__main__.py
 msgid "No version information could be found."
@@ -2725,9 +2726,9 @@ msgid "{path} has been flagged by virustotal {count} times:"
 msgstr "{path}被virustotal标记了{count}次："
 
 #: ../fdroidserver/deploy.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "{path} has been flagged in VirusTotal as \"{name}\" {count} times:"
-msgstr "{path}被virustotal标记了{count}次："
+msgstr "{path} 在 VirusTotal 中已 {count} 次被标记为 “{name}”："
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
