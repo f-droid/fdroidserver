@@ -5,13 +5,14 @@
 # Debojit Santra <debojitsantra48@gmail.com>, 2026.
 # Ishan Basak <ishanbasaki7@gmail.com>, 2026.
 # Tanvir Siddique <tanvirsdq@users.noreply.hosted.weblate.org>, 2026.
+# Oymate <oymate@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 1.0.6-70-g54bc858\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
 "POT-Creation-Date: 2026-10-21 18:02+0200\n"
-"PO-Revision-Date: 2026-11-10 17:51+0000\n"
-"Last-Translator: Tanvir Siddique <tanvirsdq@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-11-12 09:24+0000\n"
+"Last-Translator: Oymate <oymate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Bengali <https://hosted.weblate.org/projects/f-droid/fdroidserver/bn/>\n"
 "Language: bn\n"
 "MIME-Version: 1.0\n"
@@ -40,7 +41,7 @@ msgstr ""
 #: /usr/lib/python3.13/argparse.py
 #, python-format
 msgid " (default: %(default)s)"
-msgstr ""
+msgstr " (সহজাত: %(default)s)"
 
 #: ../fdroidserver/lint.py
 #, python-format
