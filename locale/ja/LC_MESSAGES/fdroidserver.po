@@ -5,20 +5,21 @@
 # "Shuuji TAKAHASHI (shuuji3)" <shuuji3@gmail.com>, 2024.
 # Liner Seven <linour7gmekiblo@gmail.com>, 2024, 2025, 2026.
 # Hans-Christoph Steiner <hans@guardianproject.info>, 2026.
+# Liner Seven <linerseven@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 0.8-224-g4b0ade7\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
 "POT-Creation-Date: 2026-10-21 18:02+0200\n"
-"PO-Revision-Date: 2026-06-11 01:01+0000\n"
-"Last-Translator: Liner Seven <linour7gmekiblo@gmail.com>\n"
+"PO-Revision-Date: 2026-10-22 07:25+0000\n"
+"Last-Translator: Liner Seven <linerseven@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/f-droid/fdroidserver/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2026.11.dev0\n"
 
 #: ../fdroidserver/nightly.py
 msgid ""
@@ -962,7 +963,7 @@ msgstr "このアップロードを行えなかった場合は、手動で{url}�
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Ignoring \"{path}\": symlink points outside the app source"
-msgstr ""
+msgstr "\"{path}\"を無視：アプリのソース外を指すシンボリックリンク"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
@@ -1295,9 +1296,9 @@ msgid "No unsigned directory - nothing to do"
 msgstr "署名されていないディレクトリーがありません - 何も実行しません"
 
 #: ../fdroidserver/common.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "No v2/v3 certificate found in {path}"
-msgstr "{path}で署名用の証明書が見つかりません"
+msgstr "{path} に署名用のv2/v3証明書が見つかりません"
 
 #: ../fdroidserver/__main__.py
 msgid "No version information could be found."
@@ -2695,9 +2696,9 @@ msgid "{path} has been flagged by virustotal {count} times:"
 msgstr "{path}はvirustotalにより{count}回マークされました。"
 
 #: ../fdroidserver/deploy.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "{path} has been flagged in VirusTotal as \"{name}\" {count} times:"
-msgstr "{path}はvirustotalにより{count}回マークされました。"
+msgstr "{path} はVirusTotalで \"{name}\" として {count} 回のフラグが立てられています:"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
