@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 2.1-273-g54e84d87\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-05-19 20:45+0200\n"
+"POT-Creation-Date: 2026-10-21 18:02+0200\n"
 "PO-Revision-Date: 2025-07-09 20:14+0000\n"
 "Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/f-droid/fdroidserver/ta/>\n"
@@ -962,6 +962,11 @@ msgstr "ஒரு அறிவிலி கண்ணாடி பெரியத
 msgid "If this upload fails, try manually uploading to {url}"
 msgstr "இந்த பதிவேற்றம் தோல்வியுற்றால், {url} பெறுநர் க்கு கைமுறையாக பதிவேற்ற முயற்சிக்கவும்"
 
+#: ../fdroidserver/update.py
+#, python-brace-format
+msgid "Ignoring \"{path}\": symlink points outside the app source"
+msgstr ""
+
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Ignoring '{field}' in '{metapath}' metadata because it is deprecated."
@@ -1291,6 +1296,11 @@ msgstr "குறிச்சொற்கள் எதுவும் கிட�
 #: ../fdroidserver/publish.py ../fdroidserver/verify.py
 msgid "No unsigned directory - nothing to do"
 msgstr "கையொப்பமிடாத அடைவு இல்லை - எதுவும் செய்ய முடியாது"
+
+#: ../fdroidserver/common.py
+#, python-brace-format
+msgid "No v2/v3 certificate found in {path}"
+msgstr ""
 
 #: ../fdroidserver/__main__.py
 msgid "No version information could be found."
@@ -2691,6 +2701,11 @@ msgstr "{path} மோசமான கோப்பு கையொப்பம்
 #, python-brace-format
 msgid "{path} has been flagged by virustotal {count} times:"
 msgstr "{path} வைரச்டோட்டல் {count} முறை கொடியிடப்பட்டுள்ளது:"
+
+#: ../fdroidserver/deploy.py
+#, python-brace-format
+msgid "{path} has been flagged in VirusTotal as \"{name}\" {count} times:"
+msgstr ""
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
