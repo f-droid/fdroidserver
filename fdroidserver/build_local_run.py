@@ -345,7 +345,7 @@ def execute_buildjni_commands(app, build):
             p = common.FDroidPopen(cmd, cwd=os.path.join(root_dir, d))
             if p.returncode != 0:
                 raise exception.BuildException(
-                    "NDK build failed for %s:%s" % (app.id, build.versionName), p.output
+                    "NDK build failed for %s:%d" % (app.id, build.versionCode), p.output
                 )
 
 
@@ -538,14 +538,10 @@ def check_build_success(app, build, p):
 
     if p is not None and p.returncode != 0:
         raise exception.BuildException(
-            "Build failed for %s:%s@%s" % (app.id, build.versionName, commit_id),
+            "Build failed for %s:%d@%s" % (app.id, build.versionCode, commit_id),
             p.output,
         )
-    logging.info(
-        "Successfully built version {versionName} of {appid} from {commit_id}".format(
-            versionName=build.versionName, appid=app.id, commit_id=commit_id
-        )
-    )
+    logging.info(f"Successfully built {app.id}:{build.versionCode} from {commit_id}")
 
 
 def execute_postbuild(app, build, src):
@@ -568,7 +564,7 @@ def execute_postbuild(app, build, src):
 
         if p.returncode != 0:
             raise exception.BuildException(
-                f"Error running postbuild command for {app.id}:{build.versionName}",
+                f"Error running postbuild command for {app.id}:{build.versionCode}",
                 p.output,
             )
 
@@ -642,16 +638,19 @@ def validate_build_artifacts(app, build, src):
             "Unsigned APK is not at expected location of " + src
         )
 
+    # In an app's metadata, versionCode is a hard requirement, versionName is optional.
     if common.get_file_extension(src) == 'apk':
-        vercode, version = get_metadata_from_apk(app, build, src)
-        if version != build.versionName or vercode != build.versionCode:
+        versionCode, versionName = get_metadata_from_apk(app, build, src)
+        build_versionName = build.get('versionName')
+        if versionCode != build.versionCode or (
+            build_versionName and versionName != build_versionName
+        ):
             raise exception.BuildException(
                 (
                     "Unexpected version/version code in output;"
-                    " APK: '%s' / '%d', "
-                    " Expected: '%s' / '%d'"
+                    f" APK: '{versionName}' / '{versionCode}', "
+                    f" Expected: '{build_versionName}' / '{build.versionCode}'"
                 )
-                % (version, vercode, build.versionName, build.versionCode)
             )
         logging.info(f"SHA-256 of {os.path.basename(src)}: {common.sha256sum(src)}")
 
@@ -677,10 +676,7 @@ def build_local_run_wrapper(appid, versionCode, config):
     # that this script will only ever build one app
     rlimit_check()
 
-    logging.info(
-        "Building version %s (%s) of %s"
-        % (build.versionName, build.versionCode, app.id)
-    )
+    logging.info(f"Building {app.id}:{build.versionCode}")
 
     # init fdroid Popen wrapper
     common.set_FDroidPopen_env(app=app, build=build)
