@@ -142,9 +142,9 @@ debian_testing:
     - if: $CI_COMMIT_BRANCH == "master" && $CI_PROJECT_PATH == "fdroid/fdroidserver"
   script:
     - apt-get install
+        $(apt-cache depends fdroidserver | grep "Depends:\s\w" | awk '{print $2}')
         aapt
         dexdump
-        fdroidserver
         git
         gnupg
         ipfs-cid
@@ -176,8 +176,8 @@ ubuntu_lts_ppa:
     - apt-get update
     - apt-get dist-upgrade
     - apt-get install --install-recommends
+        $(apt-cache depends fdroidserver | grep "Depends:\s\w" | awk '{print $2}')
         dexdump
-        fdroidserver
         git
         python3-progress
         python3-setuptools
@@ -371,7 +371,7 @@ safety:
     LANG: C.UTF-8
   script:
     - apt-get install
-        fdroidserver
+        $(apt-cache depends fdroidserver | grep "Depends:\s\w" | awk '{print $2}')
         python3-biplist
         python3-pip
         python3-pycountry
@@ -721,8 +721,8 @@ Build documentation:
   <<: *python-rules-changes
   <<: *apt-template
   script:
-    - apt-get install make python3-sphinx python3-numpydoc python3-pydata-sphinx-theme pydocstyle fdroidserver
-    - apt-get purge fdroidserver
+    - apt-get install make python3-sphinx python3-numpydoc python3-pydata-sphinx-theme pydocstyle
+        $(apt-cache depends fdroidserver | grep "Depends:\s\w" | awk '{print $2}')
     # ignore vendored files
     - pydocstyle --verbose --match='(?!apksigcopier|looseversion|setup|test_).*\.py' fdroidserver
     - cd docs
