@@ -20,8 +20,8 @@ import itertools
 import json
 import logging
 import os
-import stat
 import re
+import stat
 import sys
 import traceback
 import urllib.parse
@@ -739,10 +739,19 @@ def scan_source(build_dir, build=metadata.Build(), json_per_build=None):
     allowed_repos = [
         re.compile(r'^https://' + re.escape(repo) + r'/*')
         for repo in [
+            # Official Maven Central domains
+            # https://mvnrepository.com/repos/central
+            # https://maven.apache.org/guides/introduction/introduction-to-repositories.html
             'repo1.maven.org/maven2',  # mavenCentral()
+            'repo.maven.apache.org/maven2',
+            # Google mirrors for Maven Central
+            # https://docs.cloud.google.com/docs/buildpacks/java
+            # https://cloudplatform.googleblog.com/2015/11/faster-builds-for-Java-developers-with-Maven-Central-mirror.html
+            'maven-central.storage-download.googleapis.com/maven2',
+            'maven-central-asia.storage-download.googleapis.com/maven2',
+            'maven-central-eu.storage-download.googleapis.com/maven2',
             'jitpack.io',
             'www.jitpack.io',
-            'repo.maven.apache.org/maven2',
             'oss.jfrog.org/artifactory/oss-snapshot-local',
             'central.sonatype.com/repository/maven-snapshots',
             'oss.sonatype.org/content/repositories/snapshots',
