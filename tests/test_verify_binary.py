@@ -56,34 +56,58 @@ class VerifyBinaryTest(unittest.TestCase):
         common.config = None
 
     def test_verifies(self):
-        with zipfile.ZipFile(SOURCE_APK, 'r') as apk:
-            with zipfile.ZipFile(UNSIGNED_APK, 'w') as testapk:
-                for info in apk.infolist():
-                    if not info.filename.startswith('META-INF/'):
-                        testapk.writestr(info, apk.read(info.filename))
+        with (
+            zipfile.ZipFile(SOURCE_APK, 'r') as apk,
+            zipfile.ZipFile(UNSIGNED_APK, 'w') as testapk,
+        ):
+            for info in apk.infolist():
+                if not info.filename.startswith('META-INF/'):
+                    testapk.writestr(info, apk.read(info.filename))
         verify_binary.verify_binary_wrapper(APPID, VERSIONCODE)
-        self.assertEqual(1, len(glob.glob('unsigned/binaries/*.apk')))
+        self.assertEqual(
+            [f'unsigned/binaries/{APPID}_{VERSIONCODE}.binary.apk'],
+            sorted(glob.glob('unsigned/binaries/*.apk')),
+            f"Expect reference binary '{APPID}_{VERSIONCODE}.binary.apk' to remain in 'unsigned/binaries' directory after successful verification.",
+        )
 
     def test_failed(self):
-        with zipfile.ZipFile(SOURCE_APK, 'r') as apk:
-            with zipfile.ZipFile(UNSIGNED_APK, 'w') as testapk:
-                for info in apk.infolist():
-                    if not info.filename.startswith('META-INF/'):
-                        testapk.writestr(info, apk.read(info.filename))
-                testapk.writestr('badfile', apk.read(info.filename))
-        with self.assertRaises(exception.FDroidException):
+        with (
+            zipfile.ZipFile(SOURCE_APK, 'r') as apk,
+            zipfile.ZipFile(UNSIGNED_APK, 'w') as testapk,
+        ):
+            for info in apk.infolist():
+                if not info.filename.startswith('META-INF/'):
+                    testapk.writestr(info, apk.read(info.filename))
+            testapk.writestr('badfile', apk.read(info.filename))
+        with self.assertRaises(
+            exception.FDroidException,
+            msg=f"Expected '{UNSIGNED_APK}' to fail verification.",
+        ):
             verify_binary.verify_binary_wrapper(APPID, VERSIONCODE)
-        self.assertEqual(0, len(glob.glob('unsigned/binaries/*.apk')))
+        self.assertEqual(
+            0,
+            len(glob.glob('unsigned/binaries/*.apk')),
+            f"Expect reference binary 'unsigned/binaries/{APPID}_{VERSIONCODE}.binary.apk' gets deleted when verification fails.",
+        )
 
     def test_failed_keep_keep_on_fail_true(self):
-        with zipfile.ZipFile(SOURCE_APK, 'r') as apk:
-            with zipfile.ZipFile(UNSIGNED_APK, 'w') as testapk:
-                for info in apk.infolist():
-                    if not info.filename.startswith('META-INF/'):
-                        testapk.writestr(info, apk.read(info.filename))
-                testapk.writestr('badfile', apk.read(info.filename))
-        with self.assertRaises(exception.FDroidException):
+        with (
+            zipfile.ZipFile(SOURCE_APK, 'r') as apk,
+            zipfile.ZipFile(UNSIGNED_APK, 'w') as testapk,
+        ):
+            for info in apk.infolist():
+                if not info.filename.startswith('META-INF/'):
+                    testapk.writestr(info, apk.read(info.filename))
+            testapk.writestr('badfile', apk.read(info.filename))
+        with self.assertRaises(
+            exception.FDroidException,
+            msg=f"Expected '{UNSIGNED_APK}' to fail verification.",
+        ):
             verify_binary.verify_binary_wrapper(
                 APPID, VERSIONCODE, keep_binary_on_fail=True
             )
-        self.assertEqual(1, len(glob.glob('unsigned/binaries/*.apk')))
+        self.assertEqual(
+            [f'unsigned/binaries/{APPID}_{VERSIONCODE}.binary.apk'],
+            sorted(glob.glob('unsigned/binaries/*.apk')),
+            f"Expect reference binary '{APPID}_{VERSIONCODE}.binary.apk' to remain in unsigned/binaries directory after verifying fails, with 'keep_binary_on_fail=True'.",
+        )
