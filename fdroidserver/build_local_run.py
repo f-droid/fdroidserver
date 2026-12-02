@@ -623,24 +623,24 @@ def get_metadata_from_apk(app, build, apkfile):
     return versionCode, versionName
 
 
-def validate_build_artifacts(app, build, src):
+def validate_build_artifacts(app, build, apkfile):
     # Make sure it's not debuggable...
-    if common.is_debuggable_or_testOnly(src):
+    if common.is_debuggable_or_testOnly(apkfile):
         raise exception.BuildException(
-            "%s: debuggable or testOnly set in AndroidManifest.xml" % src
+            "%s: debuggable or testOnly set in AndroidManifest.xml" % apkfile
         )
 
     # By way of a sanity check, make sure the version and version
     # code in our new APK match what we expect...
-    logging.debug("Checking " + src)
-    if not os.path.exists(src):
+    logging.debug("Checking " + apkfile)
+    if not os.path.exists(apkfile):
         raise exception.BuildException(
-            "Unsigned APK is not at expected location of " + src
+            "Unsigned APK is not at expected location of " + apkfile
         )
 
     # In an app's metadata, versionCode is a hard requirement, versionName is optional.
-    if common.get_file_extension(src) == 'apk':
-        versionCode, versionName = get_metadata_from_apk(app, build, src)
+    if common.get_file_extension(apkfile) == 'apk':
+        versionCode, versionName = get_metadata_from_apk(app, build, apkfile)
         build_versionName = build.get('versionName')
         if versionCode != build.versionCode or (
             build_versionName and versionName != build_versionName
@@ -652,7 +652,9 @@ def validate_build_artifacts(app, build, src):
                     f" Expected: '{build_versionName}' / '{build.versionCode}'"
                 )
             )
-        logging.info(f"SHA-256 of {os.path.basename(src)}: {common.sha256sum(src)}")
+        logging.info(
+            f"SHA-256 of {os.path.basename(apkfile)}: {common.sha256sum(apkfile)}"
+        )
 
 
 def move_build_output(app, build, src, output_dir="unsigned"):
