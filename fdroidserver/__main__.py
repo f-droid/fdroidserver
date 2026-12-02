@@ -92,6 +92,7 @@ COMMANDS_INTERNAL = [
     "schedule_verify",
     "send_buildcycle",
     "up",
+    "verify_binary",
 ]
 
 
