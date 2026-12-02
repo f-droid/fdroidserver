@@ -3058,13 +3058,20 @@ def main():
                 msg = _("{apkfilename} ({appid}) has no metadata!") \
                     .format(apkfilename=apkfilename, appid=apk['packageName'])
                 if options.delete_unknown:
-                    logging.warning(msg + '\n\t' + _("deleting: repo/{apkfilename}")
-                                    .format(apkfilename=apkfilename))
-                    rmf = os.path.join(repodirs[0], apkfilename)
-                    if not os.path.exists(rmf):
-                        logging.error(_("Could not find {path} to remove it").format(path=rmf))
-                    else:
-                        os.remove(rmf)
+                    to_delete = list()
+                    iconname = get_old_icon_filename(apk['packageName'], apk['versionCode'])
+                    for repo in repodirs:
+                        apk_to_delete = os.path.join(repo, apkfilename)
+                        if os.path.exists(apk_to_delete):
+                            to_delete.append(apk_to_delete)
+                        for icon_dir in get_icon_dirs(repo):
+                            f = os.path.join(icon_dir, iconname)
+                            if os.path.exists(f):
+                                to_delete.append(f)
+                    for f in to_delete:
+                        msg += '\n\t' + _("deleting: {path}").format(path=f)
+                        os.remove(f)
+                    logging.warning(msg)
                 else:
                     logging.warning(msg + '\n\t' + _('Use `fdroid update -c` to create it.'))
 

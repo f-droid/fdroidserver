@@ -2238,8 +2238,8 @@ msgstr ""
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "حذف کردن: ‪repo/{apkfilename}‬"
+msgid "deleting: {path}"
+msgstr "حذف کردن: ‪{path}‬"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

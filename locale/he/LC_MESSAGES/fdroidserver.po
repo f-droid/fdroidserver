@@ -2264,8 +2264,8 @@ msgstr "הגרסה הנוכחית חדשה יותר: vercode ישן={old}, verco
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "נמחק: repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "נמחק: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

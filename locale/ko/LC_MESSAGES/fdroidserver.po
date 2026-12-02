@@ -1140,7 +1140,7 @@ msgstr ""
 #: ../fdroidserver/build.py
 #, fuzzy, python-brace-format
 msgid "Keeping failed build \"{apkfilename}\""
-msgstr "삭제 중: repo/{apkfilename}"
+msgstr "삭제 중: {path}"
 
 #: ../fdroidserver/init.py
 msgid "Keystore for signing key:\t"
@@ -2251,8 +2251,8 @@ msgstr ""
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "삭제 중: repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "삭제 중: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

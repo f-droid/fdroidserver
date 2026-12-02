@@ -2251,8 +2251,8 @@ msgstr "தற்போதைய பதிப்பு புதியது: �
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "நீக்குதல்: ரெப்போ/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "நீக்குதல்: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

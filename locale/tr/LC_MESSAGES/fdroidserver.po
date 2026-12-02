@@ -2264,8 +2264,8 @@ msgstr "şu anki sürüm daha yeni: eski sürüm kodu={old}, yeni sürüm kodu={
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "siliniyor: repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "siliniyor: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

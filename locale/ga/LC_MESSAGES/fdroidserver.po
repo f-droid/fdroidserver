@@ -2264,8 +2264,8 @@ msgstr "Tá an leagan reatha níos nuaí: sean-vercode={old}, vercode nua={new}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "scriosadh: repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "scriosadh: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"

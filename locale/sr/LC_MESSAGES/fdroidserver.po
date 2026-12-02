@@ -2265,8 +2265,8 @@ msgstr "тренутна верзија је новија: стара верзи
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "бришем: repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "бришем: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"
