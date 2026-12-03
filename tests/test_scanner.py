@@ -164,6 +164,47 @@ class ScannerTest(SetUpTearDownMixin, unittest.TestCase):
                 should, fatal_problems, f'{flavor} should have {should} errors!'
             )
 
+    def test_scan_source_files_allowed_repos(self):
+        """Test that only the real URLs are actually allowed."""
+        os.chdir(self.testdir)
+        allowed = [
+            "https://jitpack.io",
+            "https://maven-central-asia.storage-download.googleapis.com/maven2/",
+            "https://maven-central-eu.storage-download.googleapis.com/maven2/",
+            "https://maven-central.storage-download.googleapis.com/maven2/",
+            "https://maven.google.com",
+            "https://repo.maven.apache.org/maven2/",
+            "https://repo1.maven.org/maven2/",
+        ]
+        for url in allowed:
+            with open('testfile.gradle', 'w') as fp:
+                fp.write('allprojects{repositories{maven{url "%s"}}}' % url)
+            self.assertEqual(
+                0,
+                fdroidserver.scanner.scan_source(self.testdir),
+                f'{url} should pass!',
+            )
+
+    def test_scan_source_files_not_allowed_repos(self):
+        """Test that bad URLs are caught."""
+        fdroidserver.common.options = mock.Mock()
+        fdroidserver.common.options.json = False
+        os.chdir(self.testdir)
+        not_allowed = [
+            "https://bad.jitpack.io",
+            "https://repo.maven.apache.org/maven3/",
+        ]
+        for url in not_allowed:
+            with open('testfile.gradle', 'w') as fp:
+                fp.write('allprojects{repositories{maven{url "%s"}}}' % url)
+            with self.assertLogs(level=logging.ERROR) as logs:
+                self.assertEqual(
+                    1,
+                    fdroidserver.scanner.scan_source(self.testdir),
+                    f'{url} should have errors!',
+                )
+                self.assertTrue(url in logs.output[0])
+
     def test_get_gradle_compile_commands_without_catalog(self):
         test_files = [
             ('source-files/fdroid/fdroidclient/build.gradle', 'yes', 15),

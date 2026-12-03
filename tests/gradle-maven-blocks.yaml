@@ -1,3 +1,7 @@
+---
+- 'allprojects {repositories {maven {url "https://jitpack.io"}}}'
+- "allprojects{repositories{maven{url 'https://jitpack.io'}}}"
+- "allprojects{repositories{maven{url('https://jitpack.io')}}}"
 - "\tmaven {\n\t\t\turl \"$rootDir/../node_modules/react-native-background-fetch/android/libs\"\
   \n\t\t}"
 - "\tmaven {\n\t\t\turl \"https://plugins.gradle.org/m2/\"\n\t\t}"
