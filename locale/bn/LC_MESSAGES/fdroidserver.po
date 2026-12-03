@@ -2257,8 +2257,8 @@ msgstr "বর্তমান সংস্করণটি অপেক্ষা�
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: repo/{apkfilename}"
-msgstr "মুছে ফেলা হচ্ছে: repo/{apkfilename}"
+msgid "deleting: {path}"
+msgstr "মুছে ফেলা হচ্ছে: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"
