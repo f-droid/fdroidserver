@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 2.1b0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"POT-Creation-Date: 2026-12-03 23:09+0100\n"
 "PO-Revision-Date: 2026-09-28 08:51+0000\n"
 "Last-Translator: Idan <idan062@gmail.com>\n"
 "Language-Team: Hebrew <https://hosted.weblate.org/projects/f-droid/fdroidserver/he/>\n"
@@ -114,6 +114,11 @@ msgstr "%(prog)s: אזהרה: %(message)s\n"
 msgid "%d APKs failed to be signed or verified!"
 msgstr "החתימה והאימות של %d מחבילות ה־APK נכשלו!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "%d more lines ..."
+msgstr ""
+
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "%d problems found"
@@ -133,6 +138,16 @@ msgstr "%s לא יצר מילון!"
 #, python-format
 msgid "%s is not an accepted build field"
 msgstr "%s אינו שדה בנייה מקובל"
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'cd ... &&' or 'cd ...;' in '{flag}' of build '{versionCode}'; use pushd/popd or separate list entries instead"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'git clone' in '{flag}' of build '{versionCode}'; add the repo as a srclib instead"
+msgstr ""
 
 #: ../fdroidserver/common.py
 msgid "'keypass' not found in config.yml!"
@@ -208,6 +223,11 @@ msgstr "‎--merge-request עובד רק על appid יחיד!"
 msgid "...checkupdate failed for {appid} : {error}"
 msgstr "…checkupdate נכשל עבור {appid} : {error}"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "...retrieving {url}"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
 msgstr "‎.__call__()‎ לא מוגדר"
@@ -255,7 +275,7 @@ msgstr "נוסף מאגר חדש רק ל־{name}"
 msgid "Alias of the repo signing key in the keystore"
 msgstr "כינוי מפתח החתימה על המאגר במאגר המפתחות"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
 msgstr "AllowedAPKSigningKeys חסר אבל סופק בינרי לסימוכין"
 
@@ -521,6 +541,11 @@ msgstr "לא ניתן למצוא מזהה חבילה"
 msgid "Cowardily refusing to overwrite existing signing key setup!"
 msgstr "מסרב, מתוך זהירות, לדרוס את תצורת מפתח החתימה הקיימת!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "Created directory for storing developer supplied reference binaries: '{path}'"
+msgstr ""
+
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Creating empty {config_file}"
@@ -647,6 +672,11 @@ msgstr "להוריד את F-Droid.apk דרך אתרי מראה שחושפים פ
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
 msgstr "להוריד שיקופים מלאים של מאגרים קטנים"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-format
+msgid "Downloading Binaries from %s failed."
+msgstr "הורדת חתימות הסורק מ־'{}' נכשלה"
 
 #: ../fdroidserver/common.py
 msgid "Downloading the repository already failed once, not trying again."
@@ -2152,6 +2182,11 @@ msgstr "מזהה היישומון של הקובץ שעליו תתבצע הפעו
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
 msgstr "מזהה יישומון עם versionCode אופציונלי בתבנית APPID[:VERCODE]"
 
+#: ../fdroidserver/verify_binary.py
+#, fuzzy
+msgid "applicationId with versionCode in the form APPID:VERCODE"
+msgstr "מזהה יישומון עם versionCode אופציונלי בתבנית APPID[:VERCODE]"
+
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
 msgstr "archive_url צריך להסתיים ב־‎/archive"
@@ -2220,6 +2255,14 @@ msgstr "הפקודה '%(parser_name)s' הוצאה משימוש"
 msgid "commands from plugin modules:"
 msgstr "פקודות ממודולי תוספים:"
 
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary but failed"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary successfully"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
@@ -2263,6 +2306,11 @@ msgid "current version is newer: old vercode={old}, new vercode={new}"
 msgstr "הגרסה הנוכחית חדשה יותר: vercode ישן={old}, vercode חדש={new}"
 
 #: ../fdroidserver/update.py
+#, fuzzy, python-brace-format
+msgid "deleting: repo/{apkfilename}"
+msgstr "{apkfilename} בעיבוד"
+
+#: ../fdroidserver/update.py
 #, python-brace-format
 msgid "deleting: {path}"
 msgstr "נמחק: {path}"
@@ -2280,6 +2328,14 @@ msgstr "יומן התהליך {path} הוטמע אל {dest}"
 #, python-format
 msgid "dest= is required for options like %r"
 msgstr "נדרש dest= עבור אפשרויות כמו %r"
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't delete binary file (APK) when verification fails"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't exit with an error when there is no binary/Binaries metadata present"
+msgstr ""
 
 #: ../fdroidserver/scanner.py
 msgid "downloading '{}'"
@@ -2467,7 +2523,7 @@ msgstr "ארגומנטים תלויי מקום"
 msgid "process log deploy {path} to {dest} failed!"
 msgstr "הטמעת יומן התהליך {path} אל {dest} נכשלה!"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "reference binary missing signature"
 msgstr "לבינרי לסימוכין חסרה חתימה"
 
@@ -2475,6 +2531,11 @@ msgstr "לבינרי לסימוכין חסרה חתימה"
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
 msgstr "הורדה דרך חיבור HTTP לא מאובטח נדחתה (יש להשתמש ב־HTTPS או לציין --no-check-https): {apkfilename}"
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "removing %s"
+msgstr ""
 
 #: ../fdroidserver/index.py
 #, python-brace-format
@@ -2528,6 +2589,10 @@ msgstr "הטמעת יומני הבנייה המלאים מדולגת: תוכן �
 msgid "skip deploying full build logs: not enabled in config"
 msgstr "הטמעת יומני הבנייה המלאים מדולגת: לא הופעלה בתצורה"
 
+#: ../fdroidserver/verify_binary.py
+msgid "skipped deleting binary"
+msgstr ""
+
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
@@ -2545,9 +2610,19 @@ msgstr "ספרייה סטטית"
 msgid "subcommands"
 msgstr "פקודות משנה"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "subshell '(cd ...)' in '{flag}' of build '{versionCode}'; use pushd/popd instead"
+msgstr ""
+
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
+msgstr "לבינרי לסימוכין שסופק יש חותם מורשה {signer}"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-brace-format
+msgid "supplied reference binary signed with {signer} instead of expected {expected}"
 msgstr "לבינרי לסימוכין שסופק יש חותם מורשה {signer}"
 
 #: ../fdroidserver/scanner.py
@@ -2588,6 +2663,10 @@ msgstr "ההרשאה של ‚{config_file}’ מפוקפקת (צריכה להי�
 #: /usr/lib/python3.13/argparse.py
 msgid "usage: "
 msgstr "שימוש: "
+
+#: ../fdroidserver/verify_binary.py
+msgid "verify if build result is reproducible"
+msgstr ""
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."

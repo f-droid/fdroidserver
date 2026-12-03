@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 2.3a1\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"POT-Creation-Date: 2026-12-03 23:09+0100\n"
 "PO-Revision-Date: 2026-03-09 09:44+0000\n"
 "Last-Translator: Ashley Tsuma <tsumaashley@gmail.com>\n"
 "Language-Team: Swahili <https://hosted.weblate.org/projects/f-droid/fdroidserver/sw/>\n"
@@ -114,6 +114,11 @@ msgstr "%(prog)s: kasoro: %(message)s\n"
 msgid "%d APKs failed to be signed or verified!"
 msgstr "APK %d hazijatiwa saini au kuthibitishwa!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "%d more lines ..."
+msgstr ""
+
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "%d problems found"
@@ -133,6 +138,16 @@ msgstr "%s haikutoa \"dict\"!"
 #, python-format
 msgid "%s is not an accepted build field"
 msgstr "%s sio sehemu ya kujenga inayokubalika"
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'cd ... &&' or 'cd ...;' in '{flag}' of build '{versionCode}'; use pushd/popd or separate list entries instead"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'git clone' in '{flag}' of build '{versionCode}'; add the repo as a srclib instead"
+msgstr ""
 
 #: ../fdroidserver/common.py
 msgid "'keypass' not found in config.yml!"
@@ -210,6 +225,11 @@ msgstr "--merge-request inatumika na appid moja tu!"
 msgid "...checkupdate failed for {appid} : {error}"
 msgstr "...sasisho la ukaguzi limeshindwa la{appid} : {error}"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "...retrieving {url}"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
 msgstr ".__call__() haijafafanuliwa"
@@ -257,7 +277,7 @@ msgstr "Kuongeza ghala mpya kwa {name} pekee"
 msgid "Alias of the repo signing key in the keystore"
 msgstr "Lakabu la ufunguo wa kusaini ghala kwenye duka la vitufe"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
 msgstr "AllowedAPKSigningKeys haipo lakini binari ya marejeleo imewasilishwa"
 
@@ -522,6 +542,11 @@ msgstr "Haikuweza kupata kitambulisho cha kifurushi"
 msgid "Cowardily refusing to overwrite existing signing key setup!"
 msgstr "Kwa uoga inakataa kuandika upya usanidi wa ufunguo wa saini uliopo!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "Created directory for storing developer supplied reference binaries: '{path}'"
+msgstr ""
+
 #: ../fdroidserver/common.py
 #, fuzzy, python-brace-format
 msgid "Creating empty {config_file}"
@@ -648,6 +673,11 @@ msgstr ""
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
 msgstr "Pakua vioo kamili vya maghala madogo"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-format
+msgid "Downloading Binaries from %s failed."
+msgstr "Inapakua sahihi za skena kutoka '{}' imefeli"
 
 #: ../fdroidserver/common.py
 msgid "Downloading the repository already failed once, not trying again."
@@ -2153,6 +2183,11 @@ msgstr "Kitambulisho cha apu cha faili kufanyia kazi"
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
 msgstr "Kitambulisho cha apu yenye versionCode iliyo ya hiari katika fomu APPID[:VERCODE]"
 
+#: ../fdroidserver/verify_binary.py
+#, fuzzy
+msgid "applicationId with versionCode in the form APPID:VERCODE"
+msgstr "Kitambulisho cha apu yenye versionCode iliyo ya hiari katika fomu APPID[:VERCODE]"
+
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
 msgstr "archive_url inahitaji kumalizia na /archive"
@@ -2221,6 +2256,14 @@ msgstr ""
 msgid "commands from plugin modules:"
 msgstr "amri kutoka kwa kiunzi huru cha programu-jalizi:"
 
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary but failed"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary successfully"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
@@ -2262,6 +2305,11 @@ msgid "current version is newer: old vercode={old}, new vercode={new}"
 msgstr "toleo la sasa ni jipya: old vercode={old}, new vercode={new}"
 
 #: ../fdroidserver/update.py
+#, fuzzy, python-brace-format
+msgid "deleting: repo/{apkfilename}"
+msgstr "Kuchakata {apkfilename}"
+
+#: ../fdroidserver/update.py
 #, python-brace-format
 msgid "deleting: {path}"
 msgstr "kufuta: {path}"
@@ -2279,6 +2327,14 @@ msgstr "logi ya mchakato uliosambazwa {path} hadi {dest}"
 #, python-format
 msgid "dest= is required for options like %r"
 msgstr "dest= inahitajika kwa chaguo kama %r"
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't delete binary file (APK) when verification fails"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't exit with an error when there is no binary/Binaries metadata present"
+msgstr ""
 
 #: ../fdroidserver/scanner.py
 msgid "downloading '{}'"
@@ -2464,7 +2520,7 @@ msgstr "hoja ya msimamo"
 msgid "process log deploy {path} to {dest} failed!"
 msgstr "Mchakato wa kupeleka kwa logi {path} kwa {dest} imefeli!"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "reference binary missing signature"
 msgstr "binari ya rejeleo inakosa saini"
 
@@ -2472,6 +2528,11 @@ msgstr "binari ya rejeleo inakosa saini"
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
 msgstr "kataa kupakua kupitia muunganisho wa HTTP isiyo salama (tumia HTTPS au bainisha --no-check-https):{apkfilename}"
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "removing %s"
+msgstr ""
 
 #: ../fdroidserver/index.py
 #, fuzzy, python-brace-format
@@ -2525,6 +2586,10 @@ msgstr "ruka kupeleka logi kamili za jenga: maudhui ya logi ni tupu"
 msgid "skip deploying full build logs: not enabled in config"
 msgstr "ruka kupeleka logi kamili za jenga: haijawezeshwa kwa config"
 
+#: ../fdroidserver/verify_binary.py
+msgid "skipped deleting binary"
+msgstr ""
+
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
@@ -2542,9 +2607,19 @@ msgstr "maktaba tuli"
 msgid "subcommands"
 msgstr ""
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "subshell '(cd ...)' in '{flag}' of build '{versionCode}'; use pushd/popd instead"
+msgstr ""
+
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
+msgstr "binari ya rejeleo lililowasilishwa imeruhusu signer {signer}"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-brace-format
+msgid "supplied reference binary signed with {signer} instead of expected {expected}"
 msgstr "binari ya rejeleo lililowasilishwa imeruhusu signer {signer}"
 
 #: ../fdroidserver/scanner.py
@@ -2585,6 +2660,10 @@ msgstr "ruhusa zisizo salama kwenye '{config_file}' (inapaswa kuwa 0600)!"
 #: /usr/lib/python3.13/argparse.py
 msgid "usage: "
 msgstr "matumizi: "
+
+#: ../fdroidserver/verify_binary.py
+msgid "verify if build result is reproducible"
+msgstr ""
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."

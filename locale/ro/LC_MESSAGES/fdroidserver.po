@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 2.0a5-27-gf24eae0f\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"POT-Creation-Date: 2026-12-03 23:09+0100\n"
 "PO-Revision-Date: 2026-05-20 14:16+0000\n"
 "Last-Translator: Hans-Christoph Steiner <hans@guardianproject.info>\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/f-droid/fdroidserver/ro/>\n"
@@ -114,6 +114,11 @@ msgstr "%(prog)s: eroare: %(message)s\n"
 msgid "%d APKs failed to be signed or verified!"
 msgstr "%d fișiere APK nu au putut fi semnate sau verificate!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "%d more lines ..."
+msgstr ""
+
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "%d problems found"
@@ -133,6 +138,16 @@ msgstr "%s nu a produs un text!"
 #, python-format
 msgid "%s is not an accepted build field"
 msgstr "%s nu este un câmp de construcție acceptat"
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'cd ... &&' or 'cd ...;' in '{flag}' of build '{versionCode}'; use pushd/popd or separate list entries instead"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'git clone' in '{flag}' of build '{versionCode}'; add the repo as a srclib instead"
+msgstr ""
 
 #: ../fdroidserver/common.py
 msgid "'keypass' not found in config.yml!"
@@ -210,6 +225,11 @@ msgstr ""
 msgid "...checkupdate failed for {appid} : {error}"
 msgstr "...checkupdate a eșuat pentru {appid} : {error}"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "...retrieving {url}"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
 msgstr ".__call__() nu este definit"
@@ -257,7 +277,7 @@ msgstr "Adăugarea unui nou depozit doar pentru {name}"
 msgid "Alias of the repo signing key in the keystore"
 msgstr "Alias al cheii de semnare repo din magazinul de chei"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
 msgstr "AllowedAPKSigningKeys lipsește, dar este furnizat un binar de referință"
 
@@ -523,6 +543,11 @@ msgstr "Nu a putut găsi ID-ul pachetului"
 msgid "Cowardily refusing to overwrite existing signing key setup!"
 msgstr "Refuzând cu lașitate să suprascrieți configurarea cheilor de semnare existente!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "Created directory for storing developer supplied reference binaries: '{path}'"
+msgstr ""
+
 #: ../fdroidserver/common.py
 #, fuzzy, python-brace-format
 msgid "Creating empty {config_file}"
@@ -649,6 +674,11 @@ msgstr ""
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
 msgstr "Descărcați oglinzi complete ale depozitelor mici"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-format
+msgid "Downloading Binaries from %s failed."
+msgstr "descărcarea semnăturilor de scaner de la '{}' a eșuat"
 
 #: ../fdroidserver/common.py
 msgid "Downloading the repository already failed once, not trying again."
@@ -2155,6 +2185,11 @@ msgstr "ID-ul de aplicație al fișierului pe care se operează"
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
 msgstr "ID-ul aplicației cu versionCode opțional sub forma APPID[:VERCODE]"
 
+#: ../fdroidserver/verify_binary.py
+#, fuzzy
+msgid "applicationId with versionCode in the form APPID:VERCODE"
+msgstr "ID-ul aplicației cu versionCode opțional sub forma APPID[:VERCODE]"
+
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
 msgstr "archive_url trebuie să se termine cu /archive"
@@ -2223,6 +2258,14 @@ msgstr ""
 msgid "commands from plugin modules:"
 msgstr "comenzi din modulele plugin:"
 
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary but failed"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary successfully"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
@@ -2265,6 +2308,11 @@ msgid "current version is newer: old vercode={old}, new vercode={new}"
 msgstr "versiunea curentă este mai nouă: old vercode={old}, new vercode={new}"
 
 #: ../fdroidserver/update.py
+#, fuzzy, python-brace-format
+msgid "deleting: repo/{apkfilename}"
+msgstr "Procesarea {apkfilename}"
+
+#: ../fdroidserver/update.py
 #, python-brace-format
 msgid "deleting: {path}"
 msgstr "ștergere: {path}"
@@ -2282,6 +2330,14 @@ msgstr "a implementat jurnalul de proces {path} la {dest}"
 #, python-format
 msgid "dest= is required for options like %r"
 msgstr "dest= este necesar pentru opțiuni precum %r"
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't delete binary file (APK) when verification fails"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't exit with an error when there is no binary/Binaries metadata present"
+msgstr ""
 
 #: ../fdroidserver/scanner.py
 msgid "downloading '{}'"
@@ -2468,7 +2524,7 @@ msgstr "argumente poziționale"
 msgid "process log deploy {path} to {dest} failed!"
 msgstr "jurnalul procesului deploy {path} la {dest} a eșuat!"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "reference binary missing signature"
 msgstr "referință binară semnătură lipsă"
 
@@ -2476,6 +2532,11 @@ msgstr "referință binară semnătură lipsă"
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
 msgstr "refuză descărcarea prin conexiune HTTP nesigură (utilizați HTTPS sau specificați --no-check-https): {apkfilename}"
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "removing %s"
+msgstr ""
 
 #: ../fdroidserver/index.py
 #, fuzzy, python-brace-format
@@ -2529,6 +2590,10 @@ msgstr "săriți distribuirea jurnalelor complete de construcție: conținutul j
 msgid "skip deploying full build logs: not enabled in config"
 msgstr "săriți distribuirea jurnalelor complete de construcție: nu este activată în configurare"
 
+#: ../fdroidserver/verify_binary.py
+msgid "skipped deleting binary"
+msgstr ""
+
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
@@ -2546,9 +2611,19 @@ msgstr "bibliotecă statică"
 msgid "subcommands"
 msgstr ""
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "subshell '(cd ...)' in '{flag}' of build '{versionCode}'; use pushd/popd instead"
+msgstr ""
+
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
+msgstr "binare de referință furnizate au permis semnatarului {signer}"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-brace-format
+msgid "supplied reference binary signed with {signer} instead of expected {expected}"
 msgstr "binare de referință furnizate au permis semnatarului {signer}"
 
 #: ../fdroidserver/scanner.py
@@ -2589,6 +2664,10 @@ msgstr "permisiuni nesigure pe '{config_file}' (ar trebui să fie 0600)!"
 #: /usr/lib/python3.13/argparse.py
 msgid "usage: "
 msgstr "utilizare: "
+
+#: ../fdroidserver/verify_binary.py
+msgid "verify if build result is reproducible"
+msgstr ""
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."

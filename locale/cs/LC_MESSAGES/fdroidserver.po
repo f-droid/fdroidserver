@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 1.0.0-95-gd7af22b\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"POT-Creation-Date: 2026-12-03 23:09+0100\n"
 "PO-Revision-Date: 2026-10-23 17:59+0000\n"
 "Last-Translator: Fjuro <fjuro@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/f-droid/fdroidserver/cs/>\n"
@@ -121,6 +121,11 @@ msgstr "%(prog)s: varování: %(message)s\n"
 msgid "%d APKs failed to be signed or verified!"
 msgstr "Nepodařilo se podepsat nebo ověřit %d souborů APK!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "%d more lines ..."
+msgstr ""
+
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "%d problems found"
@@ -140,6 +145,16 @@ msgstr "%s nevytvořil dict!"
 #, python-format
 msgid "%s is not an accepted build field"
 msgstr "%s není akceptované pole sestavení"
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'cd ... &&' or 'cd ...;' in '{flag}' of build '{versionCode}'; use pushd/popd or separate list entries instead"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'git clone' in '{flag}' of build '{versionCode}'; add the repo as a srclib instead"
+msgstr ""
 
 #: ../fdroidserver/common.py
 msgid "'keypass' not found in config.yml!"
@@ -215,6 +230,11 @@ msgstr "--merge-request beží pouze u jednoho appid!"
 msgid "...checkupdate failed for {appid} : {error}"
 msgstr "...checkupdate selhal pro {appid} : {error}"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "...retrieving {url}"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
 msgstr ".__call__() není definováno"
@@ -262,7 +282,7 @@ msgstr "Přidávám nový repozitář pouze pro {name}"
 msgid "Alias of the repo signing key in the keystore"
 msgstr "Alias podepisovacího klíče repozitáře v keystore"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
 msgstr "Chybí AllowedAPKSigningKeys, ale byl dodán referenční binární soubor"
 
@@ -527,6 +547,11 @@ msgstr "Nepodařilo se nalézt ID balíčku"
 msgid "Cowardily refusing to overwrite existing signing key setup!"
 msgstr "Zbaběle odmítám přepsat existující nastavení podpisového klíče!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "Created directory for storing developer supplied reference binaries: '{path}'"
+msgstr ""
+
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Creating empty {config_file}"
@@ -653,6 +678,11 @@ msgstr "Stáhnout F-Droid.apk pomocí zrcadel, která do sítě vypouštějí m�
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
 msgstr "Stáhnout kompletní mirrory malých repozitářů"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-format
+msgid "Downloading Binaries from %s failed."
+msgstr "stahování podpisů skeneru z „{}“ se nezdařilo"
 
 #: ../fdroidserver/common.py
 msgid "Downloading the repository already failed once, not trying again."
@@ -2157,6 +2187,11 @@ msgstr "ID aplikace nebo soubor, se kterým se má pracovat"
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
 msgstr "ID aplikace s nepovinným kódem verze ve tvaru APPID[:VERCODE]"
 
+#: ../fdroidserver/verify_binary.py
+#, fuzzy
+msgid "applicationId with versionCode in the form APPID:VERCODE"
+msgstr "ID aplikace s nepovinným kódem verze ve tvaru APPID[:VERCODE]"
+
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
 msgstr "archive_url musí končit na /archive"
@@ -2225,6 +2260,14 @@ msgstr "příkaz „%(parser_name)s“ je zastaralý"
 msgid "commands from plugin modules:"
 msgstr "příkazy z modulů pluginů:"
 
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary but failed"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary successfully"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
@@ -2267,6 +2310,11 @@ msgid "current version is newer: old vercode={old}, new vercode={new}"
 msgstr "současná verze je novější: starý vercode={old}, nový vercode={new}"
 
 #: ../fdroidserver/update.py
+#, fuzzy, python-brace-format
+msgid "deleting: repo/{apkfilename}"
+msgstr "Zpracovávání {apkfilename}"
+
+#: ../fdroidserver/update.py
 #, python-brace-format
 msgid "deleting: {path}"
 msgstr "mazání: {path}"
@@ -2284,6 +2332,14 @@ msgstr "protokol procesu {path} nasazen do {dest}"
 #, python-format
 msgid "dest= is required for options like %r"
 msgstr "dest= je vyžadován pro možnosti jako %r"
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't delete binary file (APK) when verification fails"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't exit with an error when there is no binary/Binaries metadata present"
+msgstr ""
 
 #: ../fdroidserver/scanner.py
 msgid "downloading '{}'"
@@ -2470,7 +2526,7 @@ msgstr "poziční argumenty"
 msgid "process log deploy {path} to {dest} failed!"
 msgstr "proces nasazení protokolu {path} do {dest} selhal!"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "reference binary missing signature"
 msgstr "chybějící podpis v referenčním binárním souboru"
 
@@ -2478,6 +2534,11 @@ msgstr "chybějící podpis v referenčním binárním souboru"
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
 msgstr "odmítnout stahování přes nezabezpečené spojení HTTP (použijte HTTPS nebo upřesněte --no-check-https): {apkfilename}"
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "removing %s"
+msgstr ""
 
 #: ../fdroidserver/index.py
 #, python-brace-format
@@ -2531,6 +2592,10 @@ msgstr "přeskočit nasazení plných protokolů sestavení: obsah protokolu je 
 msgid "skip deploying full build logs: not enabled in config"
 msgstr "přeskočit nasazení plných protokolů sestavení: není povoleno v configu"
 
+#: ../fdroidserver/verify_binary.py
+msgid "skipped deleting binary"
+msgstr ""
+
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
@@ -2548,9 +2613,19 @@ msgstr "statická knihovna"
 msgid "subcommands"
 msgstr "podpříkazy"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "subshell '(cd ...)' in '{flag}' of build '{versionCode}'; use pushd/popd instead"
+msgstr ""
+
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
+msgstr "dodaný referenční binární soubor umožnil podepisujícího {signer}"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-brace-format
+msgid "supplied reference binary signed with {signer} instead of expected {expected}"
 msgstr "dodaný referenční binární soubor umožnil podepisujícího {signer}"
 
 #: ../fdroidserver/scanner.py
@@ -2591,6 +2666,10 @@ msgstr "nebezpečné oprávnění u „{config_file}“ (má být 0600)!"
 #: /usr/lib/python3.13/argparse.py
 msgid "usage: "
 msgstr "použití: "
+
+#: ../fdroidserver/verify_binary.py
+msgid "verify if build result is reproducible"
+msgstr ""
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."

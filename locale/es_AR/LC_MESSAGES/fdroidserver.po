@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 0.9\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"POT-Creation-Date: 2026-12-03 23:09+0100\n"
 "PO-Revision-Date: 2025-10-21 00:19+0000\n"
 "Last-Translator: Ramiro Cambareri Becche <ramiroc1926@gmail.com>\n"
 "Language-Team: Spanish (Argentina) <https://hosted.weblate.org/projects/f-droid/fdroidserver/es_AR/>\n"
@@ -118,6 +118,11 @@ msgstr ""
 msgid "%d APKs failed to be signed or verified!"
 msgstr ""
 
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "%d more lines ..."
+msgstr ""
+
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "%d problems found"
@@ -136,6 +141,16 @@ msgstr ""
 #: ../fdroidserver/lint.py
 #, python-format
 msgid "%s is not an accepted build field"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'cd ... &&' or 'cd ...;' in '{flag}' of build '{versionCode}'; use pushd/popd or separate list entries instead"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'git clone' in '{flag}' of build '{versionCode}'; add the repo as a srclib instead"
 msgstr ""
 
 #: ../fdroidserver/common.py
@@ -212,6 +227,11 @@ msgstr ""
 msgid "...checkupdate failed for {appid} : {error}"
 msgstr ""
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "...retrieving {url}"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
 msgstr ".__call__() no definida"
@@ -262,7 +282,7 @@ msgstr ""
 msgid "Alias of the repo signing key in the keystore"
 msgstr "Alias de la llave de firmado del repositorio en el almacén de llaves"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
 msgstr ""
 
@@ -529,6 +549,11 @@ msgstr ""
 msgid "Cowardily refusing to overwrite existing signing key setup!"
 msgstr ""
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "Created directory for storing developer supplied reference binaries: '{path}'"
+msgstr ""
+
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Creating empty {config_file}"
@@ -654,6 +679,11 @@ msgstr ""
 
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "Downloading Binaries from %s failed."
 msgstr ""
 
 #: ../fdroidserver/common.py
@@ -2157,6 +2187,11 @@ msgstr "app-id para verificar actualizaciones"
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
 msgstr "app-id con VersionCode opcional con el formato APPID[:VERCODE]"
 
+#: ../fdroidserver/verify_binary.py
+#, fuzzy
+msgid "applicationId with versionCode in the form APPID:VERCODE"
+msgstr "app-id con VersionCode opcional con el formato APPID[:VERCODE]"
+
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
 msgstr ""
@@ -2225,6 +2260,14 @@ msgstr ""
 msgid "commands from plugin modules:"
 msgstr ""
 
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary but failed"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary successfully"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
@@ -2267,6 +2310,11 @@ msgstr ""
 
 #: ../fdroidserver/update.py
 #, python-brace-format
+msgid "deleting: repo/{apkfilename}"
+msgstr ""
+
+#: ../fdroidserver/update.py
+#, python-brace-format
 msgid "deleting: {path}"
 msgstr ""
 
@@ -2282,6 +2330,14 @@ msgstr ""
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "dest= is required for options like %r"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't delete binary file (APK) when verification fails"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't exit with an error when there is no binary/Binaries metadata present"
 msgstr ""
 
 #: ../fdroidserver/scanner.py
@@ -2472,13 +2528,18 @@ msgstr "argumentos posicionales"
 msgid "process log deploy {path} to {dest} failed!"
 msgstr ""
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "reference binary missing signature"
 msgstr ""
 
 #: ../fdroidserver/signatures.py
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "removing %s"
 msgstr ""
 
 #: ../fdroidserver/index.py
@@ -2534,6 +2595,10 @@ msgstr ""
 msgid "skip deploying full build logs: not enabled in config"
 msgstr ""
 
+#: ../fdroidserver/verify_binary.py
+msgid "skipped deleting binary"
+msgstr ""
+
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
@@ -2551,9 +2616,19 @@ msgstr "librería estática"
 msgid "subcommands"
 msgstr ""
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "subshell '(cd ...)' in '{flag}' of build '{versionCode}'; use pushd/popd instead"
+msgstr ""
+
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "supplied reference binary signed with {signer} instead of expected {expected}"
 msgstr ""
 
 #: ../fdroidserver/scanner.py
@@ -2594,6 +2669,10 @@ msgstr "permisos inseguros en '{config_file}' (¡debería ser 0600)!"
 #: /usr/lib/python3.13/argparse.py
 msgid "usage: "
 msgstr "uso: "
+
+#: ../fdroidserver/verify_binary.py
+msgid "verify if build result is reproducible"
+msgstr ""
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."
@@ -2794,31 +2873,3 @@ msgid "{} build succeeded"
 msgid_plural "{} builds succeeded"
 msgstr[0] ""
 msgstr[1] ""
-
-#, fuzzy, python-brace-format
-#~ msgid "\"{path}\" exists but s3cmd is not installed!"
-#~ msgstr "\"{path}\" existe pero ¡s3cmd no está instalado!"
-
-#, python-brace-format
-#~ msgid "Branch '{branch}' used as commit in build '{versionName}'"
-#~ msgstr "Rama {branch} fue publicada en la versión {versionName}"
-
-#, fuzzy
-#~ msgid "Could not find latest version code"
-#~ msgstr "Empaquetado con la ultima versión de cada paquete"
-
-#, fuzzy
-#~ msgid "Could not find latest version name"
-#~ msgstr "Empaquetado con la ultima versión de cada paquete"
-
-#, fuzzy
-#~ msgid "Could not find latest versionName"
-#~ msgstr "Empaquetado con la ultima versión de cada paquete"
-
-#, fuzzy, python-brace-format
-#~ msgid "Using rclone to sync with: {url}"
-#~ msgstr "usando libcloud de Apache para sincronizar con {url}"
-
-#, python-brace-format
-#~ msgid "using Apache libcloud to sync with {url}"
-#~ msgstr "usando libcloud de Apache para sincronizar con {url}"

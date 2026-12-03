@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 0.8-224-g4b0ade7\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"POT-Creation-Date: 2026-12-03 23:09+0100\n"
 "PO-Revision-Date: 2026-10-22 07:25+0000\n"
 "Last-Translator: Liner Seven <linerseven@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/f-droid/fdroidserver/ja/>\n"
@@ -115,6 +115,11 @@ msgstr "%(prog)s: 警告: %(message)s\n"
 msgid "%d APKs failed to be signed or verified!"
 msgstr "%d個のAPKが署名されておらず検証できませんでした！"
 
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "%d more lines ..."
+msgstr ""
+
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "%d problems found"
@@ -134,6 +139,16 @@ msgstr "%sは辞書を生成しませんでした！"
 #, python-format
 msgid "%s is not an accepted build field"
 msgstr "%sは承認されたビルドフィールドではありません"
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'cd ... &&' or 'cd ...;' in '{flag}' of build '{versionCode}'; use pushd/popd or separate list entries instead"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'git clone' in '{flag}' of build '{versionCode}'; add the repo as a srclib instead"
+msgstr ""
 
 #: ../fdroidserver/common.py
 msgid "'keypass' not found in config.yml!"
@@ -209,6 +224,11 @@ msgstr "--merge-requestは単一のappidでのみ実行されます！"
 msgid "...checkupdate failed for {appid} : {error}"
 msgstr "…{appid}についてcheckupdateを実行できませんでした：{error}"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "...retrieving {url}"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
 msgstr ".__call__() は定義されていません"
@@ -256,7 +276,7 @@ msgstr "{name}にのみ新しいリポジトリを追加"
 msgid "Alias of the repo signing key in the keystore"
 msgstr "キーストアのリポジトリの署名鍵のエイリアス"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
 msgstr "AllowedAPKSigningKeysが指定されていませんが、参照用バイナリーは指定されています"
 
@@ -519,6 +539,11 @@ msgstr "パッケージIDが見つかりませんでした"
 msgid "Cowardily refusing to overwrite existing signing key setup!"
 msgstr "既存の署名鍵の設定の上書きは行いません！"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "Created directory for storing developer supplied reference binaries: '{path}'"
+msgstr ""
+
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Creating empty {config_file}"
@@ -645,6 +670,11 @@ msgstr "ネットワークへの情報漏洩が少ないミラーを使用して
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
 msgstr "小さいリポジトリのミラーを完全にダウンロード"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-format
+msgid "Downloading Binaries from %s failed."
+msgstr "スキャナーの署名を'{}'からダウンロードできませんでした"
 
 #: ../fdroidserver/common.py
 msgid "Downloading the repository already failed once, not trying again."
@@ -2147,6 +2177,11 @@ msgstr "実行用のファイルのアプリケーションID"
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
 msgstr "APPID[:VERCODE] 形式でversionCodeを指定した（オプション）アプリケーションID"
 
+#: ../fdroidserver/verify_binary.py
+#, fuzzy
+msgid "applicationId with versionCode in the form APPID:VERCODE"
+msgstr "APPID[:VERCODE] 形式でversionCodeを指定した（オプション）アプリケーションID"
+
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
 msgstr "archive_url は /archive で終了する必要があります"
@@ -2215,6 +2250,14 @@ msgstr "コマンド '%(parser_name)s' は非推奨です"
 msgid "commands from plugin modules:"
 msgstr "プラグインモジュールのコマンド："
 
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary but failed"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary successfully"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
@@ -2255,6 +2298,11 @@ msgid "current version is newer: old vercode={old}, new vercode={new}"
 msgstr "現在のバージョンの方が新しいです：以前のvercode={old}、新しいvercode={new}"
 
 #: ../fdroidserver/update.py
+#, fuzzy, python-brace-format
+msgid "deleting: repo/{apkfilename}"
+msgstr "{apkfilename}を処理"
+
+#: ../fdroidserver/update.py
 #, python-brace-format
 msgid "deleting: {path}"
 msgstr "削除しています：{path}"
@@ -2272,6 +2320,14 @@ msgstr "{path}の処理ログを{dest}に設定しました"
 #, python-format
 msgid "dest= is required for options like %r"
 msgstr "%rなどのオプションにはdest= が必要です"
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't delete binary file (APK) when verification fails"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't exit with an error when there is no binary/Binaries metadata present"
+msgstr ""
 
 #: ../fdroidserver/scanner.py
 msgid "downloading '{}'"
@@ -2456,7 +2512,7 @@ msgstr "位置に関する引数"
 msgid "process log deploy {path} to {dest} failed!"
 msgstr "{path}の処理ログを{dest}に設定できませんでした！"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "reference binary missing signature"
 msgstr "参照バイナリーに署名がありません"
 
@@ -2464,6 +2520,11 @@ msgstr "参照バイナリーに署名がありません"
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
 msgstr "安全でないHTTP接続によるダウンロードを拒否（HTTPSを使うか--no-check-httpsを指定してください）：{apkfilename}"
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "removing %s"
+msgstr ""
 
 #: ../fdroidserver/index.py
 #, python-brace-format
@@ -2517,6 +2578,10 @@ msgstr "完全なビルドログの設置をスキップ：ログの中身はあ
 msgid "skip deploying full build logs: not enabled in config"
 msgstr "完全なビルドログの設置をスキップ：設定で有効にされていません"
 
+#: ../fdroidserver/verify_binary.py
+msgid "skipped deleting binary"
+msgstr ""
+
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
@@ -2534,9 +2599,19 @@ msgstr "静的ライブラリー"
 msgid "subcommands"
 msgstr "サブコマンド"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "subshell '(cd ...)' in '{flag}' of build '{versionCode}'; use pushd/popd instead"
+msgstr ""
+
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
+msgstr "指定された参照バイナリーには許可された署名者 {signer} がいます"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-brace-format
+msgid "supplied reference binary signed with {signer} instead of expected {expected}"
 msgstr "指定された参照バイナリーには許可された署名者 {signer} がいます"
 
 #: ../fdroidserver/scanner.py
@@ -2577,6 +2652,10 @@ msgstr "「{config_file}」のパーミッションが安全ではありませ�
 #: /usr/lib/python3.13/argparse.py
 msgid "usage: "
 msgstr "使い方: "
+
+#: ../fdroidserver/verify_binary.py
+msgid "verify if build result is reproducible"
+msgstr ""
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."
