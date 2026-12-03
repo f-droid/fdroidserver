@@ -2,20 +2,21 @@
 # This file is put in the public domain.
 # Aindriú Mac Giolla Eoin <aindriu80@gmail.com>, 2024, 2025, 2026.
 # Hans-Christoph Steiner <hans@guardianproject.info>, 2026.
+# Aindriú Mac Giolla Eoin <aindriu80@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 2.3a1-162-gfbb3cc59\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
 "POT-Creation-Date: 2026-10-21 18:02+0200\n"
-"PO-Revision-Date: 2026-05-22 09:11+0000\n"
-"Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@gmail.com>\n"
+"PO-Revision-Date: 2026-10-25 15:51+0000\n"
+"Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Irish <https://hosted.weblate.org/projects/f-droid/fdroidserver/ga/>\n"
 "Language: ga\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=5; plural=n==1 ? 0 : n==2 ? 1 : (n>2 && n<7) ? 2 :(n>6 && n<11) ? 3 : 4;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2026.11.dev0\n"
 
 #: ../fdroidserver/nightly.py
 msgid ""
@@ -963,7 +964,7 @@ msgstr "Má theipeann ar an uaslódáil seo, déan iarracht uaslódáil de láim
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Ignoring \"{path}\": symlink points outside the app source"
-msgstr ""
+msgstr "Ag neamhaird ar \"{path}\": díríonn an nasc siombalach lasmuigh de fhoinse an fheidhmchláir"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
@@ -1296,9 +1297,9 @@ msgid "No unsigned directory - nothing to do"
 msgstr "Gan chomhadlann gan síniú - níl aon rud le déanamh"
 
 #: ../fdroidserver/common.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "No v2/v3 certificate found in {path}"
-msgstr "Níor aimsíodh aon deimhnithe sínithe i {path}"
+msgstr "Níor aimsíodh teastas v2/v3 i {path}"
 
 #: ../fdroidserver/__main__.py
 msgid "No version information could be found."
@@ -2712,9 +2713,9 @@ msgid "{path} has been flagged by virustotal {count} times:"
 msgstr "{path} curtha faoi bhratach ag virustotal {count} times:"
 
 #: ../fdroidserver/deploy.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "{path} has been flagged in VirusTotal as \"{name}\" {count} times:"
-msgstr "{path} curtha faoi bhratach ag virustotal {count} times:"
+msgstr "Tá {path} marcáilte ar VirusTotal mar \"{name}\" {count} uair:"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format

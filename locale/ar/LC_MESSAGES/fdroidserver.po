@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 2.1-273-g54e84d87\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-05-19 20:45+0200\n"
+"POT-Creation-Date: 2026-10-21 18:02+0200\n"
 "PO-Revision-Date: 2026-10-10 14:51+0000\n"
 "Last-Translator: Sup! 0_0 <alelmnour1o234@proton.me>\n"
 "Language-Team: Arabic <https://hosted.weblate.org/projects/f-droid/fdroidserver/ar/>\n"
@@ -972,6 +972,11 @@ msgstr "إذا أصبح حجم نسخة Git المتطابقة كبيرًا جد
 msgid "If this upload fails, try manually uploading to {url}"
 msgstr "إذا فشلت عملية التحميل، فحاول التحميل يدويًا إلى {url}"
 
+#: ../fdroidserver/update.py
+#, python-brace-format
+msgid "Ignoring \"{path}\": symlink points outside the app source"
+msgstr ""
+
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Ignoring '{field}' in '{metapath}' metadata because it is deprecated."
@@ -1301,6 +1306,11 @@ msgstr "لم يتم العثور على أي وسوم"
 #: ../fdroidserver/publish.py ../fdroidserver/verify.py
 msgid "No unsigned directory - nothing to do"
 msgstr "لا يوجد دليل غير موقّع - لا يوجد ما يجب فعله"
+
+#: ../fdroidserver/common.py
+#, python-brace-format
+msgid "No v2/v3 certificate found in {path}"
+msgstr ""
 
 #: ../fdroidserver/__main__.py
 msgid "No version information could be found."
@@ -2694,6 +2704,11 @@ msgstr ""
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "{path} has been flagged by virustotal {count} times:"
+msgstr ""
+
+#: ../fdroidserver/deploy.py
+#, python-brace-format
+msgid "{path} has been flagged in VirusTotal as \"{name}\" {count} times:"
 msgstr ""
 
 #: ../fdroidserver/metadata.py

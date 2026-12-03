@@ -7,26 +7,30 @@
 # Shiba <theonlyshiba.ir@gmail.com>, 2025.
 # Saman <saman749@proton.me>, 2026.
 # Hans-Christoph Steiner <hans@guardianproject.info>, 2026.
+# Goudarz Jafari <hi@goudarzjafari.com>, 2026.
+# Danial Shirali <danialshirali16@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 0.9\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-05-19 20:45+0200\n"
-"PO-Revision-Date: 2026-05-20 14:16+0000\n"
-"Last-Translator: Hans-Christoph Steiner <hans@guardianproject.info>\n"
+"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"PO-Revision-Date: 2026-11-16 22:54+0000\n"
+"Last-Translator: Danial Shirali <danialshirali16@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Persian <https://hosted.weblate.org/projects/f-droid/fdroidserver/fa/>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: ../fdroidserver/nightly.py
 msgid ""
 "\n"
 "SSH public key to be used as deploy key:"
 msgstr ""
+"\n"
+"کلید عمومی SSH که به عنوان کلید استقرار به کار رود:"
 
 #: ../fdroidserver/nightly.py
 #, python-brace-format
@@ -34,28 +38,30 @@ msgid ""
 "\n"
 "{path} encoded for the DEBUG_KEYSTORE secret variable:"
 msgstr ""
+"\n"
+"{path} برای متغیر نهانی DEBUG_KEYSTORE کدگذاری شد:"
 
 #: /usr/lib/python3.13/argparse.py
 #, python-format
 msgid " (default: %(default)s)"
-msgstr ""
+msgstr " (پیش‌گزیده: %(default)s)"
 
 #: ../fdroidserver/lint.py
 #, python-format
 msgid "\"%s/\" has no matching metadata file!"
-msgstr ""
+msgstr "«%s/» پروندهٔ فرادادهٔ همتا ندارد!"
 
 #: ../fdroidserver/deploy.py
 msgid "\"AWS_ACCESS_KEY_ID\" must be set as an environmental variable!"
-msgstr ""
+msgstr "«AWS_ACCESS_KEY_ID» باید به عنوان متغیر محیطی تنظیم شود!"
 
 #: ../fdroidserver/deploy.py
 msgid "\"AWS_SECRET_ACCESS_KEY\" must be set as an environmental variable!"
-msgstr ""
+msgstr "«AWS_SECRET_ACCESS_KEY» باید به عنوان متغیر محیطی تنظیم شود!"
 
 #: ../fdroidserver/index.py
 msgid "\"isPrimary\" key should not be added to mirrors!"
-msgstr ""
+msgstr "کلید «isPrimary» نباید به آینه‌ها افزوده شود!"
 
 #: ../fdroidserver/index.py
 #, python-brace-format
@@ -70,12 +76,12 @@ msgstr "{apkfilename} از پیش روی {dev} نصب شده."
 #: ../fdroidserver/signindex.py
 #, python-brace-format
 msgid "\"{name}\" has bad SHA-256: {sha256}"
-msgstr ""
+msgstr "«{name}» SHA-256 بدی دارد: {sha256}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "\"{path}\" contains recent {name} ({version})"
-msgstr ""
+msgstr "«{path}» دارای {name} تازه است ({version})"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
@@ -95,7 +101,7 @@ msgstr "{url} نشانی معتبری نیست!"
 #: /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "%(heading)s:"
-msgstr ""
+msgstr "%(heading)s:"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
@@ -105,12 +111,12 @@ msgstr "%(prog)s: خطا: %(message)s\n"
 #: /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "%(prog)s: warning: %(message)s\n"
-msgstr ""
+msgstr "%(prog)s: هشدار: %(message)s\n"
 
 #: ../fdroidserver/publish.py
 #, python-format
 msgid "%d APKs failed to be signed or verified!"
-msgstr ""
+msgstr "%d APK در امضا یا بررسی شکست خوردند!"
 
 #: ../fdroidserver/scanner.py
 #, python-format
@@ -125,12 +131,12 @@ msgstr "‏%r قابل فراخوانی نیست"
 #: ../fdroidserver/signindex.py
 #, python-format
 msgid "%s did not produce a dict!"
-msgstr ""
+msgstr "%s دیکشنری تولید نکرد!"
 
 #: ../fdroidserver/lint.py
 #, python-format
 msgid "%s is not an accepted build field"
-msgstr ""
+msgstr "%s یک میدان ساخت پذیرفته‌شده نیست"
 
 #: ../fdroidserver/common.py
 msgid "'keypass' not found in config.yml!"
@@ -138,7 +144,7 @@ msgstr "keypass در config.yml پیدا نشد!"
 
 #: ../fdroidserver/common.py
 msgid "'keystore' is NONE and 'smartcardoptions' is blank!"
-msgstr ""
+msgstr "«keystore» برابر NONE و «smartcardoptions» خالی است!"
 
 #: ../fdroidserver/common.py
 msgid "'keystore' not found in config.yml!"
@@ -149,9 +155,8 @@ msgid "'keystorepass' not found in config.yml!"
 msgstr "keystorepass در config.yml پیدا نشد!"
 
 #: ../fdroidserver/deploy.py
-#, fuzzy
 msgid "'rclone_config' must be set in config.yml!"
-msgstr "sdk_path در config.yml تنظیم نشده!"
+msgstr "«rclone_config» باید در config.yml تنظیم شود!"
 
 #: ../fdroidserver/common.py
 msgid "'repo_keyalias' not found in config.yml!"
@@ -178,34 +183,34 @@ msgstr "اجرای {path} شکست خورد!"
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "'{path}' has invalid format, it should be a dictionary!"
-msgstr ""
+msgstr "«{path}» قالب نامعتبری دارد، باید دیکشنری باشد!"
 
 #: ../fdroidserver/lint.py ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "'{value}' is not a valid {field} in {appid}. Regex pattern: {pattern}"
-msgstr ""
+msgstr "«{value}» یک {field} معتبر در {appid} نیست. الگوی عبارت باقاعده: {pattern}"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "'{value}' is not a valid {field}, should be {pattern}"
-msgstr ""
+msgstr "«{value}» یک {field} معتبر نیست، باید {pattern} باشد"
 
 #: ../fdroidserver/common.py
 msgid "'{}' does not start with a valid applicationId"
-msgstr ""
+msgstr "«{}» با applicationId معتبری آغاز نمی‌شود"
 
 #: ../fdroidserver/common.py
 msgid "'{}' is not a valid pair of applicationId:versionCode"
-msgstr ""
+msgstr "«{}» جفت معتبر applicationId:versionCode نیست"
 
 #: ../fdroidserver/checkupdates.py
 msgid "--merge-request only runs on a single appid!"
-msgstr ""
+msgstr "--merge-request فقط روی یک appid اجرا می‌شود!"
 
 #: ../fdroidserver/checkupdates.py
 #, python-brace-format
 msgid "...checkupdate failed for {appid} : {error}"
-msgstr ""
+msgstr "...checkupdate برای {appid} شکست خورد: {error}"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
@@ -217,58 +222,58 @@ msgstr "‪/issues‬ موجود نیست"
 
 #: ../fdroidserver/mirror.py
 msgid "A URL is required as an argument!"
-msgstr ""
+msgstr "یک نشانی به عنوان آرگومان لازم است!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "APK file {path} does not have a version code in its manifest"
-msgstr ""
+msgstr "پروندهٔ APK {path} کد نگارشی در مانیفستش ندارد"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "APK signatures have different certificates in {path}:"
-msgstr ""
+msgstr "امضاهای APK در {path} گواهی‌های متفاوت دارند:"
 
 #: ../fdroidserver/__main__.py
 msgid "Add PGP signatures using GnuPG for packages in repo"
-msgstr ""
+msgstr "افزودن امضاهای PGP با GnuPG برای بسته‌های مخزن"
 
 #: ../fdroidserver/update.py
 msgid "Add a repo signing key to an unsigned repo"
-msgstr ""
+msgstr "افزودن کلید امضای مخزن به مخزنی امضانشده"
 
 #: ../fdroidserver/update.py
 msgid "Add skeleton metadata files for APKs that are missing them"
-msgstr ""
+msgstr "افزودن پرونده‌های فرادادهٔ اسکلتی برای APKهایی که آن را ندارند"
 
 #: ../fdroidserver/deploy.py
 msgid "Adding all files to git mirror"
-msgstr ""
+msgstr "افزودن همهٔ پرونده‌ها به آینهٔ گیت"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Adding new repo for only {name}"
-msgstr ""
+msgstr "افزودن مخزن تازه فقط برای {name}"
 
 #: ../fdroidserver/init.py
 msgid "Alias of the repo signing key in the keystore"
-msgstr ""
+msgstr "نام مستعار کلید امضای مخزن در کلیدانبار"
 
 #: ../fdroidserver/build.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
-msgstr ""
+msgstr "AllowedAPKSigningKeys نیست ولی دودویی مرجع داده شده"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "Allows a different revision (or git branch) to be specified for the initial import"
-msgstr ""
+msgstr "اجازه می‌دهد برای درون‌ریزی نخستین، بازنگری (یا شاخهٔ گیت) دیگری معین شود"
 
 #: ../fdroidserver/mirror.py
 msgid "Also mirror the full archive section"
-msgstr ""
+msgstr "بخش بایگانی کامل را هم آینه کن"
 
 #: ../fdroidserver/lint.py
 msgid "Also warn about formatting issues, like rewritemeta -l"
-msgstr ""
+msgstr "هشدار دربارهٔ اشکال‌های قالب‌بندی هم، مانند rewritemeta -l"
 
 #: ../fdroidserver/scanner.py
 msgid "Android AAR library"
@@ -285,79 +290,79 @@ msgstr "کد DEX اندروید"
 #: ../fdroidserver/init.py
 #, python-brace-format
 msgid "Android SDK not found at {path}!"
-msgstr ""
+msgstr "Android SDK در {path} یافت نشد!"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Android SDK path '{path}' does not exist!"
-msgstr ""
+msgstr "مسیر Android SDK «{path}» وجود ندارد!"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Android SDK path '{path}' is not a directory!"
-msgstr ""
+msgstr "مسیر Android SDK «{path}» پوشه نیست!"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Android SDK tool {cmd} not found!"
-msgstr ""
+msgstr "ابزار {cmd} از Android SDK یافت نشد!"
 
 #: ../fdroidserver/lint.py
 msgid "App has Binaries but does not have corresponding AllowedAPKSigningKeys to pin certificate."
-msgstr ""
+msgstr "کاره دودویی دارد ولی AllowedAPKSigningKeys همتایی برای سنجاق کردن گواهی ندارد."
 
 #: ../fdroidserver/lint.py
 msgid "App has NoSourceSince or ArchivePolicy \"0 versions\" or 0 but AutoUpdateMode or UpdateCheckMode are not None"
-msgstr ""
+msgstr "کاره NoSourceSince یا ArchivePolicy «۰ نگارش» یا ۰ دارد ولی AutoUpdateMode یا UpdateCheckMode برابر None نیست"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "App is in '{repo}' but has a link to {url}"
-msgstr ""
+msgstr "کاره در «{repo}» است ولی پیوندی به {url} دارد"
 
 #: ../fdroidserver/lint.py
 msgid "App version has binary but does not have corresponding AllowedAPKSigningKeys to pin certificate."
-msgstr ""
+msgstr "نگارش کاره دودویی دارد ولی AllowedAPKSigningKeys همتایی برای سنجاق کردن گواهی ندارد."
 
 #: ../fdroidserver/lint.py
 msgid "Appending .git is not necessary"
-msgstr ""
+msgstr "افزودن .git لازم نیست"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Archiving {apkfilename} with invalid signature!"
-msgstr ""
+msgstr "بایگانی {apkfilename} با امضای نامعتبر!"
 
 #: ../fdroidserver/lint.py
 msgid "AutoUpdateMode with UpdateCheckMode: HTTP must have a pattern."
-msgstr ""
+msgstr "AutoUpdateMode با UpdateCheckMode: HTTP باید الگو داشته باشد."
 
 #: ../fdroidserver/install.py
 msgid "Automatic no to all prompts."
-msgstr ""
+msgstr "پاسخ خودکار «نه» به همهٔ پرسش‌ها."
 
 #: ../fdroidserver/install.py
 msgid "Automatic yes to all prompts."
-msgstr ""
+msgstr "پاسخ خودکار «بله» به همهٔ پرسش‌ها."
 
 #: ../fdroidserver/index.py
 #, python-brace-format
 msgid "Bad entry type \"{mirrortype}\" in mirrors config: {mirror}"
-msgstr ""
+msgstr "گونهٔ ورودی بد «{mirrortype}» در پیکربندی آینه‌ها: {mirror}"
 
 #: ../fdroidserver/mirror.py
 msgid "Base URL to mirror, can include the index signing key using the query string: ?fingerprint="
-msgstr ""
+msgstr "نشانی پایه برای آینه‌کردن، می‌تواند کلید امضای نمایه را با رشتهٔ پرس‌وجو داشته باشد: ?fingerprint="
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "Branch '{branch}' used as commit in build '{versionCode}'"
-msgstr ""
+msgstr "شاخهٔ «{branch}» به عنوان کامیت در ساخت «{versionCode}» به کار رفته"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "Branch '{branch}' used as commit in srclib '{srclib}'"
-msgstr ""
+msgstr "شاخهٔ «{branch}» به عنوان کامیت در srclib «{srclib}» به کار رفته"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
@@ -370,39 +375,39 @@ msgstr "ساخت بسته از کد مبدأ"
 
 #: ../fdroidserver/build.py
 msgid "Build all applications available"
-msgstr ""
+msgstr "ساخت همهٔ کاره‌های موجود"
 
 #: ../fdroidserver/lint.py
 msgid "Build generated by `fdroid import` - remove disable line once ready"
-msgstr ""
+msgstr "ساخت پدیدآمده به دست `fdroid import` — پس از آماده شدن خط disable را بردارید"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Build metadata git repo has uncommited changes!"
-msgstr ""
+msgstr "مخزن گیت فرادادهٔ ساخت تغییرهای کامیت‌نشده دارد!"
 
 #: ../fdroidserver/build.py
 msgid "Build only the latest version of each package"
-msgstr ""
+msgstr "ساخت تنها تازه‌ترین نگارش هر بسته"
 
 #: ../fdroidserver/init.py
 #, python-format
 msgid "Built repo based in \"%s\" with this config:"
-msgstr ""
+msgstr "مخزن ساخته‌شده در «%s» با این پیکربندی:"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Can't auto-update app with no CurrentVersionCode"
-msgstr ""
+msgstr "کارهٔ بدون CurrentVersionCode را نمی‌توان خودکار به‌روز کرد"
 
 #: ../fdroidserver/build.py
 msgid "Can't build due to {} error while scanning"
 msgid_plural "Can't build due to {} errors while scanning"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ساخت ممکن نیست به دلیل {} خطا هنگام پویش"
+msgstr[1] "ساخت ممکن نیست به دلیل {} خطا هنگام پویش"
 
 #: ../fdroidserver/common.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Cannot read {path}: {error}"
-msgstr "{path}: {error}"
+msgstr "خواندن {path} ممکن نیست: {error}"
 
 #: ../fdroidserver/rewritemeta.py
 #, python-brace-format
@@ -413,17 +418,17 @@ msgstr "نمی‌توان {path} را بازنویسی کرد"
 #: ../fdroidserver/lint.py
 #, python-format
 msgid "Categories '%s' is not valid"
-msgstr ""
+msgstr "دسته‌های «%s» معتبر نیست"
 
 #. Translators: https://developer.android.com/guide/topics/manifest/manifest-element.html#vname
 #: ../fdroidserver/lint.py
 msgid "Categories are not set"
-msgstr ""
+msgstr "دسته‌ها تعیین نشده‌اند"
 
 #: ../fdroidserver/index.py
 #, python-brace-format
 msgid "Category \"{category}\" defined but not used for any apps!"
-msgstr ""
+msgstr "دستهٔ «{category}» تعریف شده ولی برای هیچ کاره‌ای به کار نرفته!"
 
 #: ../fdroidserver/__main__.py
 msgid "Check for updates to applications"
@@ -432,19 +437,19 @@ msgstr "بررسی برای به‌روز رسانی‌های برنامه‌ه
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Checking archiving for {appid} - apks:{integer}, keepversions:{keep}, archapks:{arch}"
-msgstr ""
+msgstr "بررسی بایگانی برای {appid} — apks:{integer}، keepversions:{keep}، archapks:{arch}"
 
 #: ../fdroidserver/update.py
 msgid "Clean update - don't uses caches, reprocess all APKs"
-msgstr ""
+msgstr "به‌روز رسانی پاک — از انبارهای موقت استفاده نکن، همهٔ APKها را دوباره پردازش کن"
 
 #: ../fdroidserver/common.py
 msgid "Color the log output"
-msgstr ""
+msgstr "رنگی کردن خروجی گزارش"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "Comma separated list of categories."
-msgstr ""
+msgstr "فهرست دسته‌ها جدا‌شده با ویرگول."
 
 #: ../fdroidserver/__main__.py
 #, python-format
@@ -457,71 +462,71 @@ msgstr "ثبت دگرگونی‌ها"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Commit changes, push, then make a merge request"
-msgstr ""
+msgstr "کامیت تغییرها، فرستادن و سپس ساختن درخواست ادغام"
 
 #: ../fdroidserver/deploy.py
 msgid "Committing index files to git mirror"
-msgstr ""
+msgstr "کامیت پرونده‌های نمایه در آینهٔ گیت"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Conflicting \"{field}\" definitions between .yml and localized files:"
-msgstr ""
+msgstr "تعریف‌های ناسازگار «{field}» میان پرونده‌های .yml و محلی:"
 
 #: ../fdroidserver/__main__.py
 msgid "Conflicting arguments: '--verbose' and '--quiet' can not be specified at the same time."
-msgstr ""
+msgstr "آرگومان‌های ناسازگار: «--verbose» و «--quiet» را نمی‌توان همزمان معین کرد."
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Could not find '{command}' on your system"
-msgstr ""
+msgstr "«{command}» در سامانهٔ شما یافت نشد"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "Could not find latest versionCode"
-msgstr ""
+msgstr "تازه‌ترین versionCode یافت نشد"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Could not find {path} to remove it"
-msgstr ""
+msgstr "{path} برای برداشتن یافت نشد"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Could not open APK {path} for analysis: "
-msgstr ""
+msgstr "گشودن APK {path} برای تحلیل ممکن نشد: "
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Could not parse size \"{size}\", wrong type \"{type}\""
-msgstr ""
+msgstr "تجزیهٔ اندازهٔ «{size}» ممکن نشد، گونهٔ نادرست «{type}»"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Could not read {path} for {appid_versionCode}"
-msgstr ""
+msgstr "خواندن {path} برای {appid_versionCode} ممکن نشد"
 
 #. Translators: https://developer.android.com/build/configure-app-module#set-application-id
 #: ../fdroidserver/import_subcommand.py
 msgid "Couldn't find Application ID"
-msgstr ""
+msgstr "شناسهٔ کاره یافت نشد"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Couldn't find any version information"
-msgstr ""
+msgstr "هیچ اطلاعات نگارشی یافت نشد"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Couldn't find package ID"
-msgstr ""
+msgstr "شناسهٔ بسته یافت نشد"
 
 #: ../fdroidserver/update.py
 msgid "Cowardily refusing to overwrite existing signing key setup!"
-msgstr ""
+msgstr "ترسووار از بازنویسی تنظیمات کلید امضای موجود خودداری شد!"
 
 #: ../fdroidserver/common.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Creating empty {config_file}"
-msgstr "خواندن {config_file}"
+msgstr "ساختن {config_file} خالی"
 
 #: ../fdroidserver/publish.py
 msgid "Creating log directory"
@@ -533,7 +538,7 @@ msgstr "ایجاد کردن شاخهٔ output"
 
 #: ../fdroidserver/index.py
 msgid "Creating signed index with this key (SHA256):"
-msgstr ""
+msgstr "ساختن نمایهٔ امضاشده با این کلید (SHA256):"
 
 #: ../fdroidserver/publish.py ../fdroidserver/verify.py
 msgid "Creating temporary directory"
@@ -541,16 +546,16 @@ msgstr "ایجاد کردن شاخهٔ temporary"
 
 #: ../fdroidserver/index.py
 msgid "Creating unsigned index in preparation for signing"
-msgstr ""
+msgstr "ساختن نمایهٔ امضانشده در آماده‌سازی برای امضا"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "CurrentVersionCode {cv} is less than oldest build entry {versionCode}"
-msgstr ""
+msgstr "CurrentVersionCode {cv} کمتر از کهن‌ترین ورودی ساخت {versionCode} است"
 
 #: ../fdroidserver/nightly.py
 msgid "DEBUG_KEYSTORE is not set or the value is incomplete"
-msgstr ""
+msgstr "DEBUG_KEYSTORE تنظیم نشده یا مقدارش ناقص است"
 
 #: ../fdroidserver/update.py
 msgid "Delete APKs and/or OBBs without metadata from the repo"
@@ -559,115 +564,115 @@ msgstr "حذف APKها و یا OBBهای بدون فراداده از مخزن"
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "Deleting archive, repo is too big ({size} max {limit})"
-msgstr ""
+msgstr "حذف بایگانی، مخزن بسیار بزرگ است ({size}، بیشینه {limit})"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "Deleting git-mirror history, repo is too big ({size} max {limit})"
-msgstr ""
+msgstr "حذف تاریخچهٔ آینهٔ گیت، مخزن بسیار بزرگ است ({size}، بیشینه {limit})"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Deleting unknown file: {path}"
-msgstr ""
+msgstr "حذف پروندهٔ ناشناخته: {path}"
 
 #: ../fdroidserver/lint.py
 #, python-format
 msgid "Description '%s' is just the app's summary"
-msgstr ""
+msgstr "توضیح «%s» تنها خلاصهٔ کاره است"
 
 #: ../fdroidserver/lint.py
 msgid "Description has a duplicate line"
-msgstr ""
+msgstr "توضیح خط تکراری دارد"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "Description of length {length} is over the {limit} char limit"
-msgstr ""
+msgstr "توضیحی با درازای {length} از حد {limit} نویسه فراتر است"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Did not find '{versionCode}' in '{fieldname}' of {path}"
-msgstr ""
+msgstr "«{versionCode}» در «{fieldname}» از {path} یافت نشد"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Did you mean config/{name}.yml?"
-msgstr ""
+msgstr "منظورتان config/{name}.yml بود؟"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "Did you mean {code}?"
-msgstr ""
+msgstr "منظورتان {code} بود؟"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "Do not add 'disable:' to the generated build entries"
-msgstr ""
+msgstr "«disable:» را به ورودی‌های ساخت پدیدآمده نیفزا"
 
 #: ../fdroidserver/nightly.py
 msgid "Do not deploy the new files to the repo"
-msgstr ""
+msgstr "پرونده‌های تازه را در مخزن مستقر نکن"
 
 #: ../fdroidserver/mirror.py
 #, python-brace-format
 msgid "Do not include \"{path}\" in URL!"
-msgstr ""
+msgstr "«{path}» را در نشانی نیاور!"
 
 #: ../fdroidserver/init.py
 msgid "Do not prompt for Android SDK path, just fail"
-msgstr ""
+msgstr "مسیر Android SDK را نپرس، فقط شکست بخور"
 
 #: ../fdroidserver/nightly.py
 msgid "Do not remove the private keys generated from the keystore"
-msgstr ""
+msgstr "کلیدهای خصوصی پدیدآمده از کلیدانبار را برندار"
 
 #: ../fdroidserver/scanner.py
 msgid "Do not throw an error on APKs with the debuggable flag set."
-msgstr ""
+msgstr "برای APKهایی با پرچم debuggable خطا نده."
 
 #: ../fdroidserver/build.py
 msgid "Don't create a source tarball, useful when testing a build"
-msgstr ""
+msgstr "نساختن بستهٔ فشردهٔ منبع، سودمند هنگام آزمودن ساخت"
 
 #: ../fdroidserver/build.py
 msgid "Don't refresh the repository, useful when testing a build with no internet connection"
-msgstr ""
+msgstr "تازه نکردن مخزن، سودمند هنگام آزمودن ساخت بدون پیوند اینترنت"
 
 #: ../fdroidserver/deploy.py ../fdroidserver/nightly.py
 msgid "Don't use rsync checksums"
-msgstr ""
+msgstr "به کار نبردن سنجه‌های rsync"
 
 #: ../fdroidserver/install.py
 msgid "Download F-Droid.apk using mirrors that leak less to the network"
-msgstr ""
+msgstr "بارگیری F-Droid.apk با آینه‌هایی که کمتر به شبکه لو می‌روند"
 
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
-msgstr ""
+msgstr "بارگیری آینه‌های کامل مخزن‌های کوچک"
 
 #: ../fdroidserver/common.py
 msgid "Downloading the repository already failed once, not trying again."
-msgstr ""
+msgstr "بارگیری مخزن یک بار شکست خورده، دوباره تلاش نمی‌شود."
 
 #: ../fdroidserver/verify.py
 #, python-brace-format
 msgid "Downloading {url} failed. {error}"
-msgstr ""
+msgstr "بارگیری {url} شکست خورد. {error}"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Duplicate Anti-Feature declaration at {path} was ignored!"
-msgstr ""
+msgstr "اعلام پادویژگی تکراری در {path} نادیده گرفته شد!"
 
 #: ../fdroidserver/index.py
 #, python-format
 msgid "Duplicate entry \"%s\" in mirrors config!"
-msgstr ""
+msgstr "ورودی تکراری «%s» در پیکربندی آینه‌ها!"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "Duplicate link in '{field}': {url}"
-msgstr ""
+msgstr "پیوند تکراری در «{field}»: {url}"
 
 #: ../fdroidserver/common.py
 #, python-format
@@ -676,41 +681,41 @@ msgstr "خطا: %(message)s"
 
 #: ../fdroidserver/__main__.py
 msgid "ERROR: The \"server\" subcommand has been removed, use \"deploy\"!"
-msgstr ""
+msgstr "خطا: زیرفرمان «server» برداشته شده، از «deploy» بهره ببرید!"
 
 #: ../fdroidserver/nightly.py
 msgid "ERROR: unsupported CI type, patches welcome!"
-msgstr ""
+msgstr "خطا: گونهٔ CI پشتیبانی نمی‌شود، وصله‌ها خوش‌آمدند!"
 
 #: ../fdroidserver/nightly.py
 #, python-format
 msgid "ERROR: unsupported git host \"%s\", patches welcome!"
-msgstr ""
+msgstr "خطا: میزبان گیت پشتیبانی‌نشده «%s»، وصله‌ها خوش‌آمدند!"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "ERROR: {key} in {path} is not \"archive\" or \"repo\"!"
-msgstr ""
+msgstr "خطا: {key} در {path} برابر «archive» یا «repo» نیست!"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "ERROR: {key} not a valid key!"
-msgstr ""
+msgstr "خطا: {key} کلید معتبری نیست!"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "ERROR: {key}'s value should be of type {t}!"
-msgstr ""
+msgstr "خطا: مقدار {key} باید از گونهٔ {t} باشد!"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "ERROR: {key}:{subkey} in {path} is not in allowed keys: {allowed_keys}!"
-msgstr ""
+msgstr "خطا: {key}:{subkey} در {path} در کلیدهای مجاز نیست: {allowed_keys}!"
 
 #: ../fdroidserver/__main__.py
 #, python-brace-format
 msgid "Encoding is set to '{enc}' fdroid might run into encoding issues. Please set it to 'UTF-8' for best results."
-msgstr ""
+msgstr "کدگذاری روی «{enc}» تنظیم شده و اف‌دروید ممکن است دچار مشکل شود. برای بهترین نتیجه آن را روی «UTF-8» بگذارید."
 
 #: ../fdroidserver/init.py
 #, python-format
@@ -718,103 +723,105 @@ msgid ""
 "Enter the path to the Android SDK (%s) here:\n"
 "> "
 msgstr ""
+"مسیر Android SDK (%s) را اینجا وارد کنید:\n"
+"> "
 
 #: ../fdroidserver/nightly.py
 #, python-brace-format
 msgid "Environment variable \"{name}\" has an empty value!"
-msgstr ""
+msgstr "متغیر محیطی «{name}» مقدار خالی دارد!"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Environment variable {var} from {configname} is not set!"
-msgstr ""
+msgstr "متغیر محیطی {var} از {configname} تنظیم نشده!"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Environment variable {{env: {var}}} is not set!"
-msgstr ""
+msgstr "متغیر محیطی {{env: {var}}} تنظیم نشده!"
 
 #: ../fdroidserver/deploy.py
 msgid "Error deploying 'github_releases', {} not present. (You might need to run `fdroid update` first.)"
-msgstr ""
+msgstr "خطا در استقرار «github_releases»، {} موجود نیست. (شاید باید نخست `fdroid update` را اجرا کنید.)"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "Error while getting repo address"
-msgstr ""
+msgstr "خطا هنگام گرفتن نشانی مخزن"
 
 #: ../fdroidserver/scanner.py
 msgid "Exit with a non-zero code if problems were found"
-msgstr ""
+msgstr "خروج با کدی جز صفر اگر مشکلی یافت شد"
 
 #: ../fdroidserver/__main__.py
 msgid "Extract application metadata from a source repository"
-msgstr ""
+msgstr "استخراج فرادادهٔ کاره از مخزن منبع"
 
 #: ../fdroidserver/__main__.py
 msgid "Extract signatures from APKs"
-msgstr ""
+msgstr "استخراج امضاها از APKها"
 
 #: ../fdroidserver/install.py
 msgid "F-Droid.apk could not be downloaded from any known source!"
-msgstr ""
+msgstr "F-Droid.apk از هیچ منبع شناخته‌ای بارگیری نشد!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Failed copying {path}: {error}"
-msgstr ""
+msgstr "رونوشت {path} شکست خورد: {error}"
 
 #: ../fdroidserver/signatures.py
 #, python-brace-format
 msgid "Failed fetching signatures for '{apkfilename}': {error}"
-msgstr ""
+msgstr "واکشی امضاها برای «{apkfilename}» شکست خورد: {error}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Failed reading {path}: {error}"
-msgstr ""
+msgstr "خواندن {path} شکست خورد: {error}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Failed resizing {path}: {error}"
-msgstr ""
+msgstr "تغییر اندازهٔ {path} شکست خورد: {error}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Failed to get APK information, deleting {path}"
-msgstr ""
+msgstr "گرفتن اطلاعات APK شکست خورد، حذف {path}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Failed to get APK information, skipping {path}"
-msgstr ""
+msgstr "گرفتن اطلاعات APK شکست خورد، چشم‌پوشی از {path}"
 
 #: ../fdroidserver/update.py
 msgid "Failed to get APK signing key fingerprint"
-msgstr ""
+msgstr "گرفتن اثر انگشت کلید امضای APK شکست خورد"
 
 #: ../fdroidserver/install.py
 #, python-brace-format
 msgid "Failed to install '{apkfilename}' on {dev}: {error}"
-msgstr ""
+msgstr "نصب «{apkfilename}» روی {dev} شکست خورد: {error}"
 
 #: ../fdroidserver/common.py
 msgid "Failed to sign application"
-msgstr ""
+msgstr "امضای کاره شکست خورد"
 
 #: ../fdroidserver/build.py
 #, python-brace-format
 msgid "Fetched buildserverid from VM: {buildserverid}"
-msgstr ""
+msgstr "buildserverid از ماشین مجازی واکشی شد: {buildserverid}"
 
 #: ../fdroidserver/signatures.py
 #, python-brace-format
 msgid "Fetched signatures for '{apkfilename}' -> '{sigdir}'"
-msgstr ""
+msgstr "امضاها برای «{apkfilename}» واکشی شد -> «{sigdir}»"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "File disappeared while processing it: {path}"
-msgstr ""
+msgstr "پرونده هنگام پردازش ناپدید شد: {path}"
 
 #: ../fdroidserver/build.py ../fdroidserver/install.py
 #: ../fdroidserver/rewritemeta.py ../fdroidserver/scanner.py
@@ -828,90 +835,90 @@ msgstr "برچسب‌های HTML ممنوعه"
 
 #: ../fdroidserver/build.py
 msgid "Force build of disabled apps, and carries on regardless of scan problems. Only allowed in test mode."
-msgstr ""
+msgstr "ساخت اجباری کاره‌های از کار افتاده و ادامه دادن بی‌اعتنا به مشکلات پویش. فقط در حالت آزمون مجاز است."
 
 #: ../fdroidserver/build.py
 #, python-brace-format
 msgid "Force halting build after {0} sec timeout!"
-msgstr ""
+msgstr "توقف اجباری ساخت پس از مهلت {0} ثانیه!"
 
 #: ../fdroidserver/scanner.py
 msgid "Force scan of disabled apps and builds."
-msgstr ""
+msgstr "پویش اجباری کاره‌ها و ساخت‌های از کار افتاده."
 
 #: ../fdroidserver/rewritemeta.py
 msgid "Format file from stdin and output the result to stdout"
-msgstr ""
+msgstr "قالب‌بندی پرونده از ورودی استاندارد و نوشتن نتیجه در خروجی استاندارد"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Found \"{path}\" graphic without metadata for app \"{name}\"!"
-msgstr ""
+msgstr "گرافیک «{path}» بدون فراداده برای کارهٔ «{name}» یافت شد!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Found bad funding file \"{path}\" for \"{name}\":"
-msgstr ""
+msgstr "پروندهٔ کمک مالی بد «{path}» برای «{name}» یافت شد:"
 
 #: ../fdroidserver/common.py
 msgid "Found invalid appids in arguments"
-msgstr ""
+msgstr "شناسه‌های کارهٔ نامعتبر در آرگومان‌ها یافت شد"
 
 #: ../fdroidserver/common.py
 msgid "Found invalid versionCodes for some apps"
-msgstr ""
+msgstr "versionCodeهای نامعتبر برای برخی کاره‌ها یافت شد"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Found multiple JAR Signature Block Files in {path}"
-msgstr ""
+msgstr "چندین پروندهٔ بلوک امضای JAR در {path} یافت شد"
 
 #: ../fdroidserver/common.py
 msgid "Found multiple Signer Certificates!"
-msgstr ""
+msgstr "چندین گواهی امضاکننده یافت شد!"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Found multiple metadata files for {appid}"
-msgstr ""
+msgstr "چندین پروندهٔ فراداده برای {appid} یافت شد"
 
 #: ../fdroidserver/index.py
 msgid "Found multiple signing certificates for repository."
-msgstr ""
+msgstr "چندین گواهی امضا برای مخزن یافت شد."
 
 #: ../fdroidserver/index.py
 msgid "Found no signing certificates for repository."
-msgstr ""
+msgstr "هیچ گواهی امضایی برای مخزن یافت نشد."
 
 #: ../fdroidserver/lint.py
 #, python-format
 msgid "Found non-file at %s"
-msgstr ""
+msgstr "چیز ناپرونده‌ای در %s یافت شد"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "Found {apkfilename} at {url}"
-msgstr ""
+msgstr "{apkfilename} در {url} یافت شد"
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "Found {count} problems in {filename}"
-msgstr ""
+msgstr "{count} مشکل در {filename} یافت شد"
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "Found {count} warnings in {filename}"
-msgstr ""
+msgstr "{count} هشدار در {filename} یافت شد"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Generated skeleton metadata for {appid}"
-msgstr ""
+msgstr "فرادادهٔ اسکلتی برای {appid} ساخته شد"
 
 #: ../fdroidserver/common.py
 #, python-format
 msgid "Git checkout of '%s' failed"
-msgstr ""
+msgstr "وارسی گیت «%s» شکست خورد"
 
 #: ../fdroidserver/common.py
 msgid "Git clean failed"
@@ -925,7 +932,7 @@ msgstr "واکشی گیت شکست خورد"
 #: ../fdroidserver/common.py
 #, python-format
 msgid "Git remote set-head failed: \"%s\""
-msgstr ""
+msgstr "set-head مخزن دور گیت شکست خورد: «%s»"
 
 #. Translators: https://developer.android.com/guide/topics/manifest/manifest-element.html#vcode
 #: ../fdroidserver/common.py
@@ -934,83 +941,88 @@ msgstr "بازنشانی گیت شکست خورد"
 
 #: ../fdroidserver/common.py
 msgid "Git submodule deinit failed"
-msgstr ""
+msgstr "deinit زیرپیمانهٔ گیت شکست خورد"
 
 #: ../fdroidserver/common.py
 msgid "Git submodule sync failed"
-msgstr ""
+msgstr "همگام‌سازی زیرپیمانهٔ گیت شکست خورد"
 
 #: ../fdroidserver/common.py
 msgid "Git submodule update failed"
-msgstr ""
+msgstr "به‌روز رسانی زیرپیمانهٔ گیت شکست خورد"
 
 #: ../fdroidserver/common.py
 msgid "HTTPS must be used with Subversion URLs!"
-msgstr ""
+msgstr "برای نشانی‌های Subversion باید HTTPS به کار رود!"
 
 #: ../fdroidserver/deploy.py
 msgid "If a git mirror gets to big, allow the archive to be deleted"
-msgstr ""
+msgstr "اگر آینهٔ گیت بسیار بزرگ شد، اجازهٔ حذف بایگانی را بده"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "If this upload fails, try manually uploading to {url}"
-msgstr ""
+msgstr "اگر این بارگذاری شکست خورد، بارگذاری دستی در {url} را بیازمایید"
+
+#: ../fdroidserver/update.py
+#, python-brace-format
+msgid "Ignoring \"{path}\": symlink points outside the app source"
+msgstr "چشم‌پوشی از «{path}»: پیوند نرم به بیرون از منبع کاره اشاره می‌کند"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Ignoring '{field}' in '{metapath}' metadata because it is deprecated."
-msgstr ""
+msgstr "چشم‌پوشی از «{field}» در فرادادهٔ «{metapath}» چون منسوخ است."
 
 #: ../fdroidserver/update.py
 #, python-format
 msgid "Ignoring FUNDING.yml entry longer than 2048: %s"
-msgstr ""
+msgstr "چشم‌پوشی از ورودی FUNDING.yml بلندتر از ۲۰۴۸: %s"
 
 #: ../fdroidserver/update.py
 #, python-format
 msgid "Ignoring bad element in manifest: %s"
-msgstr ""
+msgstr "چشم‌پوشی از عنصر بد در مانیفست: %s"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Ignoring deprecated {oldfile}, use {newfile}!"
-msgstr ""
+msgstr "چشم‌پوشی از {oldfile} منسوخ، از {newfile} بهره ببرید!"
 
 #: ../fdroidserver/index.py
 msgid "Ignoring package without metadata: "
-msgstr ""
+msgstr "چشم‌پوشی از بستهٔ بی‌فراداده: "
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Ignoring stale cache data for {apkfilename}"
-msgstr ""
+msgstr "چشم‌پوشی از دادهٔ کهنهٔ انبار موقت برای {apkfilename}"
 
 #: ../fdroidserver/update.py
 msgid "Include APKs that are signed with disabled algorithms like MD5"
-msgstr ""
+msgstr "شامل کردن APKهای امضاشده با الگوریتم‌های از کار افتاده مانند MD5"
 
 #: ../fdroidserver/mirror.py
 msgid "Include the PGP signature .asc files in the mirror"
-msgstr ""
+msgstr "گنجاندن پرونده‌های امضای PGP .asc در آینه"
 
 #: ../fdroidserver/mirror.py
 msgid "Include the build logs in the mirror"
-msgstr ""
+msgstr "گنجاندن گزارش‌های ساخت در آینه"
 
 #: ../fdroidserver/mirror.py
 msgid "Include the source tarballs in the mirror"
-msgstr ""
+msgstr "گنجاندن بسته‌های فشردهٔ منبع در آینه"
 
 #: ../fdroidserver/metadata.py
 #, python-format
 msgid "Including metadata from %s@%s"
-msgstr ""
+msgstr "گنجاندن فراداده از %s@%s"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Including metadata from {path}"
-msgstr ""
+msgstr "گنجاندن فراداده از {path}"
 
 #: ../fdroidserver/common.py
 msgid "Initialising submodules"
@@ -1018,7 +1030,7 @@ msgstr "مقداردهی نخستین زیرپیمانه‌ها"
 
 #: ../fdroidserver/install.py
 msgid "Install all signed applications available"
-msgstr ""
+msgstr "نصب همهٔ کاره‌های امضاشدهٔ موجود"
 
 #: ../fdroidserver/__main__.py
 msgid "Install built packages on devices"
@@ -1032,7 +1044,7 @@ msgstr "نصب کردن %s…"
 #: ../fdroidserver/install.py
 #, python-brace-format
 msgid "Installing '{apkfilename}' on {dev}..."
-msgstr ""
+msgstr "نصب «{apkfilename}» روی {dev}..."
 
 #: ../fdroidserver/__main__.py
 msgid "Interact with the repo HTTP server"
@@ -1045,12 +1057,12 @@ msgstr "APK نامعتبر"
 #: ../fdroidserver/checkupdates.py
 #, python-brace-format
 msgid "Invalid AutoUpdateMode: {mode}"
-msgstr ""
+msgstr "AutoUpdateMode نامعتبر: {mode}"
 
 #: ../fdroidserver/checkupdates.py
 #, python-brace-format
 msgid "Invalid UpdateCheckMode: {mode}"
-msgstr ""
+msgstr "UpdateCheckMode نامعتبر: {mode}"
 
 #: ../fdroidserver/checkupdates.py
 #, python-brace-format
@@ -1060,53 +1072,53 @@ msgstr "VercodeOperation نامعتبر: {field}"
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "Invalid VercodeOperation: {invalid_ops}"
-msgstr ""
+msgstr "VercodeOperation نامعتبر: {invalid_ops}"
 
 #. Translators: https://developer.android.com/build/configure-app-module#set-application-id
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Invalid application ID {appid}"
-msgstr ""
+msgstr "شناسهٔ کارهٔ نامعتبر {appid}"
 
 #: ../fdroidserver/common.py
 #, python-format
 msgid "Invalid name for published file: %s"
-msgstr ""
+msgstr "نام نامعتبر برای پروندهٔ منتشرشده: %s"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Invalid ndk: entry in build: \"{ndk}\""
-msgstr ""
+msgstr "ورودی ndk: نامعتبر در build: «{ndk}»"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Invalid redirect to non-HTTPS: {before} -> {after} "
-msgstr ""
+msgstr "تغییرمسیر نامعتبر به غیر-HTTPS: {before} -> {after} "
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Invalid scrlib metadata: '{file}' does not exist"
-msgstr ""
+msgstr "فرادادهٔ scrlib نامعتبر: «{file}» وجود ندارد"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Invalid srclib metadata: could not parse '{file}'"
-msgstr ""
+msgstr "فرادادهٔ srclib نامعتبر: تجزیهٔ «{file}» ممکن نشد"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Invalid srclib metadata: unknown key '{key}' in '{file}'"
-msgstr ""
+msgstr "فرادادهٔ srclib نامعتبر: کلید ناشناختهٔ «{key}» در «{file}»"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "JAR signature failed to verify: {path}"
-msgstr ""
+msgstr "بررسی امضای JAR شکست خورد: {path}"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "JAR signature verified: {path}"
-msgstr ""
+msgstr "امضای JAR بررسی شد: {path}"
 
 #: ../fdroidserver/scanner.py
 msgid "Java JAR file"
@@ -1115,7 +1127,7 @@ msgstr "پروندهٔ JAR جاوا"
 #: ../fdroidserver/mirror.py ../fdroidserver/publish.py
 #: ../fdroidserver/update.py
 msgid "Java JDK not found! Install in standard location or set java_paths!"
-msgstr ""
+msgstr "Java JDK یافت نشد! در جای استاندارد نصب کنید یا java_paths را تنظیم کنید!"
 
 #: ../fdroidserver/scanner.py
 msgid "Java compiled class"
@@ -1123,45 +1135,45 @@ msgstr "کلاس ترجمه شدهٔ جاوا"
 
 #: ../fdroidserver/signindex.py
 msgid "Java jarsigner not found! Install in standard location or set java_paths!"
-msgstr ""
+msgstr "jarsigner جاوا یافت نشد! در جای استاندارد نصب کنید یا java_paths را تنظیم کنید!"
 
 #: ../fdroidserver/lint.py
 msgid "Javascript in HTML src attributes"
-msgstr ""
+msgstr "جاوااسکریپت در صفت‌های src اچ‌تی‌ام‌ال"
 
 #: ../fdroidserver/build.py
 #, python-brace-format
 msgid "Keeping failed build \"{apkfilename}\""
-msgstr ""
+msgstr "نگه‌داشتن ساخت شکست‌خوردهٔ «{apkfilename}»"
 
 #: ../fdroidserver/init.py
 msgid "Keystore for signing key:\t"
-msgstr ""
+msgstr "کلیدانبار کلید امضا:\t"
 
 #: ../fdroidserver/lint.py
 msgid "Known debug key is used in AllowedAPKSigningKeys: "
-msgstr ""
+msgstr "کلید اشکال‌زدایی شناخته‌شده در AllowedAPKSigningKeys به کار رفته: "
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "Last used commit '{commit}' looks like a tag, but UpdateCheckMode is '{ucm}'"
-msgstr ""
+msgstr "آخرین کامیت به‌کاررفته «{commit}» شبیه برچسب است، ولی UpdateCheckMode برابر «{ucm}» است"
 
 #: ../fdroidserver/lint.py
 msgid "Liberapay donation methods belong in the Liberapay: field"
-msgstr ""
+msgstr "روش‌های اعانهٔ لیبراپی به میدان Liberapay: تعلق دارند"
 
 #: ../fdroidserver/rewritemeta.py
 msgid "List files that would be reformatted (dry run)"
-msgstr ""
+msgstr "فهرست پرونده‌هایی که قالب‌بندی دوباره می‌شوند (اجرای آزمایشی)"
 
 #: ../fdroidserver/lint.py
 msgid "Locale included in f-droid.org URL"
-msgstr ""
+msgstr "محلی که در نشانی f-droid.org گنجانده شده"
 
 #: ../fdroidserver/build.py
 msgid "Make the build stop on exceptions"
-msgstr ""
+msgstr "متوقف کردن ساخت هنگام استثناها"
 
 #: ../fdroidserver/index.py
 msgid "Malformed repository mirrors."
@@ -1174,16 +1186,16 @@ msgstr "خط ریشهٔ وب کارساز بدریخت:"
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "Max recursion depth in ZIP file reached: %s"
-msgstr ""
+msgstr "به بیشترین ژرفای بازگشت در پروندهٔ ZIP رسیدیم: %s"
 
 #: ../fdroidserver/index.py
 #, python-brace-format
 msgid "Mirror config for {url} contains \"isPrimary\" key!"
-msgstr ""
+msgstr "پیکربندی آینه برای {url} کلید «isPrimary» را دارد!"
 
 #: ../fdroidserver/mirror.py
 msgid "Mirror the full repo and archive, all file types."
-msgstr ""
+msgstr "آینه‌کردن مخزن و بایگانی کامل، همهٔ گونه‌های پرونده."
 
 #: ../fdroidserver/gpgsign.py
 msgid "Missing output directory"
@@ -1191,40 +1203,40 @@ msgstr "شاخهٔ output نیست"
 
 #: ../fdroidserver/metadata.py
 msgid "Moving Anti-Features declarations to localized files:"
-msgstr ""
+msgstr "جابه‌جایی اعلام‌های پادویژگی به پرونده‌های محلی:"
 
 #: ../fdroidserver/index.py
 msgid "Neither \"repo_pubkey\" nor \"keystorepass\" set in config.yml"
-msgstr ""
+msgstr "نه «repo_pubkey» و نه «keystorepass» در config.yml تنظیم نشده"
 
 #: ../fdroidserver/verify.py
 #, python-format
 msgid "No APK for package: %s"
-msgstr ""
+msgstr "APKی برای بسته نیست: %s"
 
 #: ../fdroidserver/common.py
 msgid "No Android SDK found!"
-msgstr ""
+msgstr "Android SDK یافت نشد!"
 
 #: ../fdroidserver/install.py
 msgid "No attached devices found"
-msgstr ""
+msgstr "هیچ ابزار متصلی یافت نشد"
 
 #: ../fdroidserver/install.py
 msgid "No devices found for `adb install`! Please plug one in."
-msgstr ""
+msgstr "هیچ ابزاری برای `adb install` یافت نشد! یکی را وصل کنید."
 
 #: ../fdroidserver/index.py
 msgid "No fingerprint in URL."
-msgstr ""
+msgstr "اثر انگشتی در نشانی نیست."
 
 #: ../fdroidserver/common.py
 msgid "No git submodules available"
-msgstr ""
+msgstr "هیچ زیرپیمانهٔ گیتی موجود نیست"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "No gradle project could be found. Specify --subdir?"
-msgstr ""
+msgstr "هیچ پروژهٔ گریدلی یافت نشد. --subdir را معین می‌کنید؟"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "No information found."
@@ -1232,24 +1244,24 @@ msgstr "هیچ طّلاعاتی وجود ندارد."
 
 #: ../fdroidserver/checkupdates.py
 msgid "No matching tags found"
-msgstr ""
+msgstr "هیچ برچسب همتایی یافت نشد"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "No minimum SDK version found in {0}, using default (3)."
-msgstr ""
+msgstr "کمینهٔ نگارش SDK در {0} یافت نشد، پیش‌فرض (۳) به کار می‌رود."
 
 #: ../fdroidserver/lint.py
 msgid "No need to specify that the app is Free Software"
-msgstr ""
+msgstr "لازم نیست گفته شود کاره نرم‌افزار آزاد است"
 
 #: ../fdroidserver/lint.py
 msgid "No need to specify that the app is for Android"
-msgstr ""
+msgstr "لازم نیست گفته شود کاره برای اندروید است"
 
 #: ../fdroidserver/deploy.py
 msgid "No option set! Edit your config.yml to set at least one of these:"
-msgstr ""
+msgstr "هیچ گزینه‌ای تنظیم نشده! config.yml را ویرایش کنید و دست‌کم یکی از این‌ها را بگذارید:"
 
 #: ../fdroidserver/common.py
 msgid "No packages specified"
@@ -1258,52 +1270,57 @@ msgstr "هیچ بسته‌ای مشخّص نشده"
 #: ../fdroidserver/install.py
 #, python-format
 msgid "No signed APK available for %s"
-msgstr ""
+msgstr "هیچ APK امضاشده‌ای برای %s در دسترس نیست"
 
 #: ../fdroidserver/install.py
 msgid "No signed output directory - nothing to do"
-msgstr ""
+msgstr "پوشهٔ خروجی امضاشده نیست — کاری برای انجام نیست"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "No signing certificates found in {path}"
-msgstr ""
+msgstr "هیچ گواهی امضایی در {path} یافت نشد"
 
 #: ../fdroidserver/common.py
 #, python-format
 msgid "No such package: %s"
-msgstr ""
+msgstr "چنین بسته‌ای نیست: %s"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "No such versionCode {versionCode} for app {appid}"
-msgstr ""
+msgstr "چنین versionCode {versionCode} برای کارهٔ {appid} نیست"
 
 #: ../fdroidserver/checkupdates.py
 msgid "No tags found"
-msgstr ""
+msgstr "هیچ برچسبی یافت نشد"
 
 #: ../fdroidserver/publish.py ../fdroidserver/verify.py
 msgid "No unsigned directory - nothing to do"
-msgstr ""
+msgstr "پوشهٔ امضانشده نیست — کاری برای انجام نیست"
+
+#: ../fdroidserver/common.py
+#, python-brace-format
+msgid "No v2/v3 certificate found in {path}"
+msgstr "هیچ گواهی v2/v3 در {path} یافت نشد"
 
 #: ../fdroidserver/__main__.py
 msgid "No version information could be found."
-msgstr ""
+msgstr "هیچ اطلاعات نگارشی یافت نشد."
 
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "Non-exist scandelete path: %s"
-msgstr ""
+msgstr "مسیر scandelete ناموجود: %s"
 
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "Non-exist scanignore path: %s"
-msgstr ""
+msgstr "مسیر scanignore ناموجود: %s"
 
 #: ../fdroidserver/common.py
 msgid "Not a valid size definition: \"{}\""
-msgstr ""
+msgstr "تعریف اندازهٔ معتبر نیست: «{}»"
 
 #: ../fdroidserver/signindex.py
 msgid "Nothing to do"
@@ -1312,67 +1329,67 @@ msgstr "کاری برای انجام نیست"
 #: ../fdroidserver/checkupdates.py
 #, python-brace-format
 msgid "Nothing to do for {appid}."
-msgstr ""
+msgstr "کاری برای {appid} نیست."
 
 #: ../fdroidserver/init.py
 msgid "Now set these in config.yml:"
-msgstr ""
+msgstr "اکنون این‌ها را در config.yml تنظیم کنید:"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "OBB file has newer versionCode({integer}) than any APK:"
-msgstr ""
+msgstr "پروندهٔ OBB versionCode تازه‌تری ({integer}) از هر APK دارد:"
 
 #: ../fdroidserver/update.py
 msgid "OBB filename must start with \"main.\" or \"patch.\":"
-msgstr ""
+msgstr "نام پروندهٔ OBB باید با «main.» یا «patch.» آغاز شود:"
 
 #: ../fdroidserver/update.py
 msgid "OBB's packagename does not match a supported APK:"
-msgstr ""
+msgstr "نام بستهٔ OBB با هیچ APK پشتیبانی‌شده‌ای هم‌خوانی ندارد:"
 
 #: ../fdroidserver/deploy.py
 msgid "Offline machine, skipping git mirror generation until `fdroid deploy`"
-msgstr ""
+msgstr "ماشین برون‌خط است، چشم‌پوشی از تولید آینهٔ گیت تا اجرای `fdroid deploy`"
 
 #: ../fdroidserver/deploy.py
 msgid "One of the 'github_releases' config items is missing the 'packageNames' value. skipping ..."
-msgstr ""
+msgstr "یکی از آیتم‌های پیکربندی «github_releases» مقدار «packageNames» را کم دارد. چشم‌پوشی..."
 
 #: ../fdroidserver/deploy.py
 msgid "One of the 'github_releases' config items is missing the 'projectUrl' value. skipping ..."
-msgstr ""
+msgstr "یکی از آیتم‌های پیکربندی «github_releases» مقدار «projectUrl» را کم دارد. چشم‌پوشی..."
 
 #: ../fdroidserver/deploy.py
 msgid "One of the 'github_releases' config items is missing the 'token' value. skipping ..."
-msgstr ""
+msgstr "یکی از آیتم‌های پیکربندی «github_releases» مقدار «token» را کم دارد. چشم‌پوشی..."
 
 #. Translators: https://developer.android.com/guide/topics/manifest/manifest-element.html#vcode
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Only PNG and JPEG are supported for graphics, found: {path}"
-msgstr ""
+msgstr "برای گرافیک تنها PNG و JPEG پشتیبانی می‌شوند، یافت شد: {path}"
 
 #. Translators: https://developer.android.com/guide/topics/manifest/manifest-element.html#vcode
 #: ../fdroidserver/common.py
 msgid "Only accepts a single key \"env\""
-msgstr ""
+msgstr "تنها یک کلید «env» می‌پذیرد"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Only process apps with auto-updates"
-msgstr ""
+msgstr "پردازش تنها کاره‌های دارای به‌روز رسانی خودکار"
 
 #: ../fdroidserver/lint.py
 msgid "OpenCollective donation methods belong in the OpenCollective: field"
-msgstr ""
+msgstr "روش‌های اعانهٔ اوپن‌کالکتیو به میدان OpenCollective: تعلق دارند"
 
 #: ../fdroidserver/verify.py
 msgid "Output JSON report to file named after APK."
-msgstr ""
+msgstr "نوشتن گزارش JSON در پرونده‌ای به نام APK."
 
 #: ../fdroidserver/scanner.py
 msgid "Output JSON to stdout."
-msgstr ""
+msgstr "نوشتن JSON در خروجی استاندارد."
 
 #: ../fdroidserver/checkupdates.py ../fdroidserver/gpgsign.py
 #: ../fdroidserver/publish.py ../fdroidserver/signindex.py
@@ -1382,57 +1399,57 @@ msgstr "خروجی دادن JSON"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "Overall license of the project."
-msgstr ""
+msgstr "پروانهٔ کلی پروژه."
 
 #: ../fdroidserver/index.py
 #, python-brace-format
 msgid "Overriding blank versionName in {apkfilename} from metadata: {version}"
-msgstr ""
+msgstr "بازنویسی versionName خالی در {apkfilename} از فراداده: {version}"
 
 #: ../fdroidserver/import_subcommand.py
 #, python-brace-format
 msgid "Package \"{appid}\" already exists"
-msgstr ""
+msgstr "بستهٔ «{appid}» از پیش موجود است"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Parsing manifest at '{path}'"
-msgstr ""
+msgstr "تجزیهٔ مانیفست در «{path}»"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "Path to main Android project subdirectory, if not in root."
-msgstr ""
+msgstr "مسیر زیرپوشهٔ اصلی پروژهٔ اندروید، اگر در ریشه نیست."
 
 #: ../fdroidserver/init.py
 msgid "Path to the Android SDK (sometimes set in ANDROID_HOME)"
-msgstr ""
+msgstr "مسیر Android SDK (گاهی در ANDROID_HOME تنظیم می‌شود)"
 
 #: ../fdroidserver/btlog.py
 msgid "Path to the git repo to use as the log"
-msgstr ""
+msgstr "مسیر مخزن گیتی که به عنوان گزارش به کار رود"
 
 #: ../fdroidserver/init.py
 msgid "Path to the keystore for the repo signing key"
-msgstr ""
+msgstr "مسیر کلیدانبار کلید امضای مخزن"
 
 #: ../fdroidserver/nightly.py
 msgid "Print the secret variable to the terminal for easy copy/paste"
-msgstr ""
+msgstr "چاپ متغیر نهانی در پایانه برای رونوشت/چسباندن آسان"
 
 #: ../fdroidserver/install.py
 #, python-brace-format
 msgid "Privacy mode was enabled based on your locale ({country_code})."
-msgstr ""
+msgstr "حالت حریم خصوصی بر پایهٔ محلّی شما ({country_code}) به کار افتاد."
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "Problem with ZIP file \"{apkfile}\": {error}"
-msgstr ""
+msgstr "مشکل در پروندهٔ ZIP «{apkfile}»: {error}"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Problem with xml at '{path}'"
-msgstr ""
+msgstr "مشکل در xml در «{path}»"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Process auto-updates"
@@ -1450,28 +1467,28 @@ msgstr "پردازش {appid}"
 
 #: ../fdroidserver/update.py
 msgid "Produce human-readable XML/JSON for index files"
-msgstr ""
+msgstr "تولید XML/JSON انسان‌خوان برای پرونده‌های نمایه"
 
 #: ../fdroidserver/import_subcommand.py
 msgid "Project URL to import from."
-msgstr ""
+msgstr "نشانی پروژه برای درون‌ریزی."
 
 #: ../fdroidserver/lint.py
 msgid "Punctuation should be avoided"
-msgstr ""
+msgstr "از نشانه‌های سجاوندی پرهیز شود"
 
 #: ../fdroidserver/btlog.py
 msgid "Push the log to this git remote repository"
-msgstr ""
+msgstr "فرستادن گزارش به این مخزن دور گیت"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "Pushing binary transparency log to {url}"
-msgstr ""
+msgstr "فرستادن گزارش شفافیت دودویی به {url}"
 
 #: ../fdroidserver/deploy.py
 msgid "Pushing to remote server failed!"
-msgstr ""
+msgstr "فرستادن به کارساز دور شکست خورد!"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
@@ -1494,30 +1511,30 @@ msgstr "خواندن {config_file}"
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Reading packageName/versionCode/versionName failed, APK invalid: '{apkfilename}'"
-msgstr ""
+msgstr "خواندن packageName/versionCode/versionName شکست خورد، APK نامعتبر: «{apkfilename}»"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Reading packageName/versionCode/versionName failed,APK invalid: '{apkfilename}'"
-msgstr ""
+msgstr "خواندن packageName/versionCode/versionName شکست خورد، APK نامعتبر: «{apkfilename}»"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Reading {apkfilename} from cache"
-msgstr ""
+msgstr "خواندن {apkfilename} از انبار موقت"
 
 #: ../fdroidserver/build.py
 msgid "Refresh and cache scanner rules and signatures from the network"
-msgstr ""
+msgstr "تازه کردن و انبار کردن قاعده‌ها و امضاهای پویشگر از شبکه"
 
 #: ../fdroidserver/publish.py
 #, python-brace-format
 msgid "Refusing to sign '{path}', file exists in both {dir1} and {dir2} folder."
-msgstr ""
+msgstr "امضای «{path}» رد شد، پرونده در هر دو پوشهٔ {dir1} و {dir2} موجود است."
 
 #: ../fdroidserver/verify.py
 msgid "Remove source tarball and any APKs if successfully verified."
-msgstr ""
+msgstr "اگر با موفقیت بررسی شد، بستهٔ فشردهٔ منبع و APKها را بردار."
 
 #: ../fdroidserver/common.py
 msgid "Removing specified files"
@@ -1534,38 +1551,38 @@ msgstr "تغییر نام پرونده‌های APK که با package.name_123.a
 
 #: ../fdroidserver/lint.py
 msgid "Repo: git URLs must use https://"
-msgstr ""
+msgstr "مخزن: نشانی‌های گیت باید https:// به کار ببرند"
 
 #: ../fdroidserver/lint.py
 msgid "Repo: srclib URLs must be only a srclib name, not a path or URL."
-msgstr ""
+msgstr "مخزن: نشانی‌های srclib باید تنها نام srclib باشند، نه مسیر یا نشانی."
 
 #: ../fdroidserver/lint.py
 msgid "Repo: srclib URLs must be the name of an existing srclib!"
-msgstr ""
+msgstr "مخزن: نشانی‌های srclib باید نام یک srclib موجود باشند!"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "RepoType {type} is deprecated, please switch to git."
-msgstr ""
+msgstr "RepoType {type} منسوخ است، به گیت سوئیچ کنید."
 
 #: ../fdroidserver/nightly.py
 #, python-brace-format
 msgid "Resigning {apkfilename} with provided debug.keystore"
-msgstr ""
+msgstr "امضای دوبارهٔ {apkfilename} با debug.keystore داده‌شده"
 
 #: ../fdroidserver/update.py
 msgid "Resize all the icons exceeding the max pixel size and exit"
-msgstr ""
+msgstr "تغییر اندازهٔ همهٔ نقشک‌های بزرگ‌تر از بیشترین اندازهٔ پیکسل و خروج"
 
 #: ../fdroidserver/common.py
 msgid "Restrict output to warnings and errors"
-msgstr ""
+msgstr "محدود کردن خروجی به هشدارها و خطاها"
 
 #: ../fdroidserver/net.py
 #, python-format
 msgid "Retrying failed download: %s"
-msgstr ""
+msgstr "تلاش دوباره برای بارگیری شکست‌خورده: %s"
 
 #: ../fdroidserver/__main__.py
 msgid "Rewrite all the metadata files"
@@ -1578,30 +1595,30 @@ msgstr "بازنویسی {appid}"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Run on git repo that has uncommitted changes"
-msgstr ""
+msgstr "اجرا روی مخزن گیتی که تغییرهای کامیت‌نشده دارد"
 
 #: ../fdroidserver/nightly.py
 #, python-brace-format
 msgid "Run over {cibase} to find -debug.apk. and skip repo_basedir {repo_basedir}"
-msgstr ""
+msgstr "اجرا روی {cibase} برای یافتن -debug.apk و چشم‌پوشی از repo_basedir {repo_basedir}"
 
 #: ../fdroidserver/lint.py
 msgid "Run rewritemeta to fix formatting"
-msgstr ""
+msgstr "برای رفع قالب‌بندی، rewritemeta را اجرا کنید"
 
 #: ../fdroidserver/mirror.py
 #, python-brace-format
 msgid "Running wget in {path}"
-msgstr ""
+msgstr "اجرای wget در {path}"
 
 #: ../fdroidserver/index.py
 #, python-brace-format
 msgid "SHA-256 of {url} does not match entry!"
-msgstr ""
+msgstr "SHA-256 مربوط به {url} با ورودی هم‌خوانی ندارد!"
 
 #: ../fdroidserver/build.py
 msgid "Scan the resulting APK(s) for known non-free classes."
-msgstr ""
+msgstr "پویش APK(های) پدیدآمده برای کلاس‌های غیرآزاد شناخته‌شده."
 
 #: ../fdroidserver/__main__.py
 msgid "Scan the source code of a package"
@@ -1610,62 +1627,62 @@ msgstr "پویش کد مبدأ هر بسته"
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "Scanner found {count} problems in {apk}"
-msgstr ""
+msgstr "پویشگر {count} مشکل در {apk} یافت"
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "Scanner found {count} problems in {appid}:"
-msgstr ""
+msgstr "پویشگر {count} مشکل در {appid} یافت:"
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "Scanner found {count} problems in {appid}:{versionCode}:"
-msgstr ""
+msgstr "پویشگر {count} مشکل در {appid}:{versionCode} یافت:"
 
 #: ../fdroidserver/build.py
 msgid "Scanner found {} problem"
 msgid_plural "Scanner found {} problems"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "پویشگر {} مشکل یافت"
+msgstr[1] "پویشگر {} مشکل یافت"
 
 #: ../fdroidserver/scanner.py
 msgid "Scanning APK for extra signing blocks."
-msgstr ""
+msgstr "پویش APK برای بلوک‌های امضای افزوده."
 
 #: ../fdroidserver/scanner.py
 msgid "Scanning APK with dexdump for known non-free classes."
-msgstr ""
+msgstr "پویش APK با dexdump برای کلاس‌های غیرآزاد شناخته‌شده."
 
 #: ../fdroidserver/common.py
 msgid "Set clock to that time using:"
-msgstr ""
+msgstr "ساعت را به آن زمان تنظیم کنید با:"
 
 #: ../fdroidserver/nightly.py
 msgid "Set maximum releases in repo before older ones are archived"
-msgstr ""
+msgstr "تعیین بیشترین انتشارها در مخزن پیش از بایگانی شدن کهن‌ترها"
 
 #: ../fdroidserver/build.py
 #, python-brace-format
 msgid "Set open file limit to {integer}"
-msgstr ""
+msgstr "تنظیم حد پرونده‌های باز روی {integer}"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Set up NDK {release} ({revision})"
-msgstr ""
+msgstr "راه‌اندازی NDK {release} ({revision})"
 
 #: ../fdroidserver/__main__.py
 msgid "Set up an app build for a nightly build repo"
-msgstr ""
+msgstr "راه‌اندازی ساخت کاره برای مخزن ساخت شبانه"
 
 #: ../fdroidserver/build.py
 msgid "Setting open file limit failed: "
-msgstr ""
+msgstr "تنظیم حد پرونده‌های باز شکست خورد: "
 
 #: ../fdroidserver/build.py
 #, python-brace-format
 msgid "Setting {0} sec timeout for this build"
-msgstr ""
+msgstr "تعیین مهلت {0} ثانیه برای این ساخت"
 
 #: ../fdroidserver/__main__.py
 msgid "Sign and place packages in the repo"
@@ -1673,36 +1690,36 @@ msgstr "امضا و گذاشتن بسته‌ها در مخزن"
 
 #: ../fdroidserver/__main__.py
 msgid "Sign indexes created using update --nosign"
-msgstr ""
+msgstr "امضای نمایه‌های ساخته‌شده با update --nosign"
 
 #: ../fdroidserver/build.py
 msgid "Skip scanning the source code for binaries and other problems"
-msgstr ""
+msgstr "چشم‌پوشی از پویش کد منبع برای یافتن دودویی‌ها و مشکلات دیگر"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Skipping '{apkfilename}' with invalid signature!"
-msgstr ""
+msgstr "چشم‌پوشی از «{apkfilename}» با امضای نامعتبر!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Skipping '{apkfilename}' without versionCode!"
-msgstr ""
+msgstr "چشم‌پوشی از «{apkfilename}» بدون versionCode!"
 
 #: ../fdroidserver/deploy.py ../fdroidserver/index.py
 #, python-format
 msgid "Skipping GitLab Pages mirror because the repo is too large (>%.2fGB)!"
-msgstr ""
+msgstr "چشم‌پوشی از آینهٔ GitLab Pages چون مخزن بسیار بزرگ است (>%.2fGB)!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Skipping index generation for {appid}"
-msgstr ""
+msgstr "چشم‌پوشی از تولید نمایه برای {appid}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Skipping {apkfilename} with invalid signature!"
-msgstr ""
+msgstr "چشم‌پوشی از {apkfilename} با امضای نامعتبر!"
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
@@ -1715,60 +1732,60 @@ msgstr "یک پوشه ی محلی برای همگام‌سازی مخزن نرم
 
 #: ../fdroidserver/deploy.py
 msgid "Specify an identity file to provide to SSH for rsyncing"
-msgstr ""
+msgstr "معین کردن پروندهٔ هویت برای دادن به SSH هنگام rsync"
 
 #: ../fdroidserver/nightly.py
 msgid "Specify which debug keystore file to use."
-msgstr ""
+msgstr "معین کردن اینکه کدام پروندهٔ کلیدانبار اشکال‌زدایی به کار رود."
 
 #: ../fdroidserver/common.py
 msgid "Spew out even more information than normal"
-msgstr ""
+msgstr "بیش از حد معمول اطلاعات بیرون دادن"
 
 #: ../fdroidserver/nightly.py
 #, python-brace-format
 msgid "Stripping mystery signature from {apkfilename}"
-msgstr ""
+msgstr "برداشتن امضای مرموز از {apkfilename}"
 
 #: ../fdroidserver/lint.py
 #, python-format
 msgid "Summary '%s' is just the app's name"
-msgstr ""
+msgstr "خلاصهٔ «%s» تنها نام کاره است"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "Summary of length {length} is over the {limit} char limit"
-msgstr ""
+msgstr "خلاصه‌ای با درازای {length} از حد {limit} نویسه فراتر است"
 
 #: ../fdroidserver/common.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "System clock is older than date in {path}!"
-msgstr "ساعت سیستم قدیمی تر از تاریخِ مشخص شده در مسیر داده شده است!"
+msgstr "ساعت سامانه کهنه‌تر از تاریخ در {path} است!"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Tags update mode only works for git repositories currently"
-msgstr ""
+msgstr "حالت به‌روز رسانی برچسب‌ها فعلاً فقط برای مخزن‌های گیت کار می‌کند"
 
 #: ../fdroidserver/checkupdates.py
 msgid "Tags update mode used in git-svn, but the repo was not set up with tags"
-msgstr ""
+msgstr "حالت به‌روز رسانی برچسب در git-svn به کار رفته، ولی مخزن با برچسب‌ها راه‌اندازی نشده"
 
 #: ../fdroidserver/build.py
 msgid "Test mode - put output in the tmp directory only, and always build, even if the output already exists."
-msgstr ""
+msgstr "حالت آزمون — خروجی فقط در پوشهٔ موقت گذاشته می‌شود و همیشه ساخت انجام می‌شود، حتی اگر خروجی از پیش موجود باشد."
 
 #: ../fdroidserver/index.py
 msgid "The \"qrcode\" Python package is not installed (e.g. apt-get install python3-qrcode)!"
-msgstr ""
+msgstr "بستهٔ پایتون «qrcode» نصب نیست (مثلاً apt-get install python3-qrcode)!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "The OBB versionCode must come after \"{name}.\":"
-msgstr ""
+msgstr "versionCode در OBB باید پس از «{name}.» بیاید:"
 
 #: ../fdroidserver/btlog.py
 msgid "The base URL for the repo to log (default: https://f-droid.org)"
-msgstr ""
+msgstr "نشانی پایهٔ مخزنی که گزارش شود (پیش‌فرض: https://f-droid.org)"
 
 #: ../fdroidserver/mirror.py
 msgid "The directory to write the mirror to"
@@ -1776,20 +1793,20 @@ msgstr "مسیر مقصد برای نوشتن نسخه ی کپی"
 
 #: ../fdroidserver/nightly.py
 msgid "The file to be included in the repo (path or glob)"
-msgstr ""
+msgstr "پرونده‌ای که در مخزن گنجانده شود (مسیر یا الگوی سراسری)"
 
 #: ../fdroidserver/index.py
 msgid "The repository's fingerprint does not match."
-msgstr ""
+msgstr "اثر انگشت مخزن هم‌خوانی ندارد."
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "The root dir for local_copy_dir \"{path}\" does not exist!"
-msgstr ""
+msgstr "پوشهٔ ریشهٔ local_copy_dir «{path}» وجود ندارد!"
 
 #: ../fdroidserver/publish.py
 msgid "There is a keyalias collision - publishing halted"
-msgstr ""
+msgstr "برخورد نام مستعار کلید هست — انتشار متوقف شد"
 
 #: ../fdroidserver/common.py
 msgid "These are the apps that have been archived from the main repo."
@@ -1805,20 +1822,20 @@ msgstr "این کاره، امضای امنیتی ضعیفی دارد"
 
 #: ../fdroidserver/common.py
 msgid "This command requires a signing key, you can create one using: fdroid update --create-key"
-msgstr ""
+msgstr "این فرمان کلید امضا می‌خواهد، می‌توانید یکی با این بسازید: fdroid update --create-key"
 
 #: ../fdroidserver/mirror.py
 msgid "This command should never be used to mirror f-droid.org! A full copy requires more than 600GB."
-msgstr ""
+msgstr "این فرمان هرگز نباید برای آینه‌کردن f-droid.org به کار رود! یک رونوشت کامل بیش از ۶۰۰ گیگابایت می‌خواهد."
 
 #: ../fdroidserver/common.py
 msgid "This is a repository of apps to be used with F-Droid. Applications in this repository are either official binaries built by the original application developers, or are binaries built from source by the admin of f-droid.org using the tools on https://gitlab.com/fdroid."
-msgstr ""
+msgstr "این مخزنی از کاره‌هاست که با اف‌دروید به کار می‌رود. کاره‌های این مخزن یا دودویی‌های رسمی ساختهٔ توسعه‌دهندگان اصلی کاره‌اند، یا دودویی‌هایی که مدیر f-droid.org از منبع و با ابزارهای https://gitlab.com/fdroid ساخته است."
 
 #: ../fdroidserver/import_subcommand.py
 #, python-format
 msgid "This repo already has local metadata: %s"
-msgstr ""
+msgstr "این مخزن از پیش فرادادهٔ محلی دارد: %s"
 
 #: ../fdroidserver/init.py
 #, python-format
@@ -1831,6 +1848,13 @@ msgid ""
 "For more info: https://f-droid.org/docs/Setup_an_F-Droid_App_Repo\n"
 "and https://f-droid.org/docs/Signing_Process"
 msgstr ""
+"برای کامل کردن راه‌اندازی، APKهایتان را در «%s» بگذارید\n"
+"سپس «fdroid update -c; fdroid update» را اجرا کنید.  شاید بخواهید\n"
+"«config.yml» را هم برای تعیین نشانی، نام مخزن و بیشتر ویرایش کنید.  همچنین باید\n"
+"کلید امضا راه بیندازید (شاید یکی موقت به طور خودکار پدید آمده باشد).\n"
+"\n"
+"برای آگاهی بیشتر: https://f-droid.org/docs/Setup_an_F-Droid_App_Repo\n"
+"و https://f-droid.org/docs/Signing_Process"
 
 #: ../fdroidserver/lint.py
 msgid "URL must start with https://"
@@ -1843,20 +1867,20 @@ msgstr "آدرس اینترنتی باید با https:// یا http:// شروع �
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "URL shorteners should not be used ({domain})"
-msgstr ""
+msgstr "از کوتاه‌کننده‌های نشانی نباید بهره برد ({domain})"
 
 #: ../fdroidserver/lint.py
 msgid "Unexpected license tag \"{}\"! Only use FSF or OSI approved tags from https://spdx.org/license-list"
-msgstr ""
+msgstr "برچسب پروانهٔ پیش‌بینی‌نشده «{}»! تنها برچسب‌های تأییدشدهٔ FSF یا OSI را از https://spdx.org/license-list به کار ببرید"
 
 #: ../fdroidserver/lint.py
 msgid "Unexpected license tag \"{}\"! Only use license tags configured in your config file"
-msgstr ""
+msgstr "برچسب پروانهٔ پیش‌بینی‌نشده «{}»! تنها برچسب‌های پروانهٔ پیکربندی‌شده در پروندهٔ پیکربندی را به کار ببرید"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Unknown entry {key} in {configname}"
-msgstr ""
+msgstr "ورودی ناشناختهٔ {key} در {configname}"
 
 #: ../fdroidserver/__main__.py
 msgid "Unknown exception found!"
@@ -1865,62 +1889,62 @@ msgstr "استثنایی ناشناخته پیدا شد!"
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "Unknown file '{filename}' in build '{versionCode}'"
-msgstr ""
+msgstr "پروندهٔ ناشناختهٔ «{filename}» در ساخت «{versionCode}»"
 
 #: ../fdroidserver/metadata.py
 #, python-format
 msgid "Unknown metadata format: %s"
-msgstr ""
+msgstr "قالب فرادادهٔ ناشناخته: %s"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Unknown metadata format: {path} (use: *.yml)"
-msgstr ""
+msgstr "قالب فرادادهٔ ناشناخته: {path} (به کار ببرید: *.yml)"
 
 #: ../fdroidserver/common.py
 msgid "Unknown version of aapt, might cause problems: "
-msgstr ""
+msgstr "نگارش ناشناختهٔ aapt، ممکن است مشکل بسازد: "
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Unrecognised app field '{fieldname}' in '{path}'"
-msgstr ""
+msgstr "میدان کارهٔ ناشناخته «{fieldname}» در «{path}»"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Unrecognised build flag '{build_flag}' in '{path}'"
-msgstr ""
+msgstr "پرچم ساخت ناشناخته «{build_flag}» در «{path}»"
 
 #. Translators: https://developer.android.com/guide/topics/manifest/manifest-element.html#vcode
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Unsupported file type \"{extension}\" for repo graphic"
-msgstr ""
+msgstr "گونهٔ پروندهٔ پشتیبانی‌نشده «{extension}» برای گرافیک مخزن"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "Unsupported graphics file found: {path}"
-msgstr ""
+msgstr "پروندهٔ گرافیکی پشتیبانی‌نشده یافت شد: {path}"
 
 #: ../fdroidserver/lint.py
 #, python-format
 msgid "Unused extlib at %s"
-msgstr ""
+msgstr "کتابخانهٔ بیرونی بی‌استفاده در %s"
 
 #: ../fdroidserver/lint.py
 #, python-format
 msgid "Unused file at %s"
-msgstr ""
+msgstr "پروندهٔ بی‌استفاده در %s"
 
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "Unused scandelete path: %s"
-msgstr ""
+msgstr "مسیر scandelete بی‌استفاده: %s"
 
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "Unused scanignore path: %s"
-msgstr ""
+msgstr "مسیر scanignore بی‌استفاده: %s"
 
 #: ../fdroidserver/__main__.py
 msgid "Update repo information for new packages"
@@ -1928,45 +1952,45 @@ msgstr "به‌روز رسانی اطّلاعات بسته‌های جدید د
 
 #: ../fdroidserver/__main__.py
 msgid "Update the binary transparency log for a URL"
-msgstr ""
+msgstr "به‌روز رسانی گزارش شفافیت دودویی برای یک نشانی"
 
 #: ../fdroidserver/checkupdates.py
 #, python-brace-format
 msgid "UpdateCheckData has invalid URL: {url}"
-msgstr ""
+msgstr "UpdateCheckData نشانی نامعتبر دارد: {url}"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "UpdateCheckData must use HTTPS URL: {url}"
-msgstr ""
+msgstr "UpdateCheckData باید نشانی HTTPS به کار ببرد: {url}"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "UpdateCheckData not a valid URL: {url}"
-msgstr ""
+msgstr "UpdateCheckData نشانی معتبر نیست: {url}"
 
 #: ../fdroidserver/lint.py
 msgid "UpdateCheckMode is set but it looks like checkupdates hasn't been run yet."
-msgstr ""
+msgstr "UpdateCheckMode تنظیم شده ولی به نظر می‌رسد checkupdates هنوز اجرا نشده است."
 
 #. Translators: https://developer.android.com/build/configure-app-module#set-application-id
 #: ../fdroidserver/lint.py
 msgid "UpdateCheckName is set to the known application ID, it can be removed"
-msgstr ""
+msgstr "UpdateCheckName روی شناسهٔ کارهٔ شناخته‌شده تنظیم شده، می‌توان برداشتش"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "Uploading {apkfilename} to androidobservatory.org"
-msgstr ""
+msgstr "بارگذاری {apkfilename} در androidobservatory.org"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "Uploading {apkfilename} to virustotal"
-msgstr ""
+msgstr "بارگذاری {apkfilename} در virustotal"
 
 #: ../fdroidserver/update.py
 msgid "Use `fdroid update -c` to create it."
-msgstr ""
+msgstr "برای ساختنش از `fdroid update -c` بهره ببرید."
 
 #: ../fdroidserver/build.py
 msgid "Use build server"
@@ -1974,43 +1998,43 @@ msgstr "استفاده از کارساز ساخت"
 
 #: ../fdroidserver/update.py
 msgid "Use date from APK instead of current time for newly added APKs"
-msgstr ""
+msgstr "برای APKهای تازه افزوده، تاریخ APK را به جای زمان کنونی به کار ببر"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "Using \"{path}\" for rclone config."
-msgstr ""
+msgstr "استفاده از «{path}» برای پیکربندی rclone."
 
 #: ../fdroidserver/common.py
 msgid "Using APK Signature v2"
-msgstr ""
+msgstr "استفاده از امضای APK نگارش ۲"
 
 #: ../fdroidserver/common.py
 msgid "Using APK Signature v3"
-msgstr ""
+msgstr "استفاده از امضای APK نگارش ۳"
 
 #: ../fdroidserver/common.py
 msgid "Using JAR Signature"
-msgstr ""
+msgstr "استفاده از امضای JAR"
 
 #: ../fdroidserver/common.py
 msgid "Using Java's jarsigner, not recommended for verifying APKs! Use apksigner"
-msgstr ""
+msgstr "استفاده از jarsigner جاوا؛ برای بررسی APKها پیشنهاد نمی‌شود! از apksigner بهره ببرید"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "Using blank dictionary instead of contents of {path}!"
-msgstr ""
+msgstr "استفاده از دیکشنری خالی به جای محتوای {path}!"
 
 #: ../fdroidserver/init.py
 #, python-brace-format
 msgid "Using existing keystore \"{path}\""
-msgstr ""
+msgstr "استفاده از کلیدانبار موجود «{path}»"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "Using rclone to sync to \"{name}\""
-msgstr ""
+msgstr "استفاده از rclone برای همگام‌سازی با «{name}»"
 
 #: ../fdroidserver/__main__.py
 msgid "Valid commands are:"
@@ -2018,11 +2042,11 @@ msgstr "فرمان‌های معتبر عبارت‌اند از:"
 
 #: ../fdroidserver/verify.py
 msgid "Verify against locally cached copy rather than redownloading."
-msgstr ""
+msgstr "به جای بارگیری دوباره، با نسخهٔ انبار موقت محلی بررسی کن."
 
 #: ../fdroidserver/__main__.py
 msgid "Verify the integrity of downloaded packages"
-msgstr ""
+msgstr "بررسی یکپارچگی بسته‌های بارگیری‌شده"
 
 #: ../fdroidserver/index.py
 msgid "Verifying index signature:"
@@ -2031,16 +2055,16 @@ msgstr "تأیید کردن امضای نمایه:"
 #: ../fdroidserver/install.py
 #, python-brace-format
 msgid "Verifying package {path} with apksigner."
-msgstr ""
+msgstr "بررسی بستهٔ {path} با apksigner."
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "VirusTotal API key cannot upload files larger than 32MB, use {url} to upload {path}."
-msgstr ""
+msgstr "کلید API ویروس‌توتال پرونده‌های بزرگ‌تر از ۳۲ مگابایت را نمی‌تواند بارگذاری کند؛ برای بارگذاری {path} از {url} بهره ببرید."
 
 #: ../fdroidserver/nightly.py
 msgid "WARNING: only public git repos are supported!"
-msgstr ""
+msgstr "هشدار: تنها مخزن‌های گیت عمومی پشتیبانی می‌شوند!"
 
 #: ../fdroidserver/__main__.py
 msgid "Warn about possible metadata errors"
@@ -2048,35 +2072,35 @@ msgstr "هشدار دربارهٔ خطاهای ممکن فراداده"
 
 #: ../fdroidserver/scanner.py
 msgid "WebAssembly binary file"
-msgstr ""
+msgstr "پروندهٔ دودویی WebAssembly"
 
 #: ../fdroidserver/update.py
 msgid "When configured for signed indexes, create only unsigned indexes at this stage"
-msgstr ""
+msgstr "وقتی برای نمایه‌های امضاشده پیکربندی شده، در این مرحله فقط نمایه‌های امضانشده بساز"
 
 #: ../fdroidserver/lint.py
 msgid "When linting the entire repository yamllint is disabled by default. This option forces yamllint regardless."
-msgstr ""
+msgstr "هنگام لینت کل مخزن، yamllint به طور پیش‌فرض از کار است. این گزینه در هر حال yamllint را وادار می‌کند."
 
 #: ../fdroidserver/publish.py
 msgid "When signing or verifying fails, exit with an error code."
-msgstr ""
+msgstr "وقتی امضا یا بررسی شکست خورد، با کد خطا خارج شو."
 
 #: ../fdroidserver/install.py
 msgid "Would you like to download and install F-Droid.apk via adb? (YES/no)"
-msgstr ""
+msgstr "می‌خواهید F-Droid.apk را با adb بارگیری و نصب کنید؟ (بله/نه)"
 
 #: ../fdroidserver/install.py
 msgid "Would you like to download the app(s) from f-droid.org? (YES/no)"
-msgstr ""
+msgstr "می‌خواهید کاره(ها) را از f-droid.org بارگیری کنید؟ (بله/نه)"
 
 #: ../fdroidserver/init.py
 msgid "X.509 'Distinguished Name' used when generating keys"
-msgstr ""
+msgstr "«نام شناسایی» X.509 که هنگام تولید کلیدها به کار می‌رود"
 
 #: ../fdroidserver/common.py
 msgid "You can use ANDROID_HOME to set the path to your SDK, i.e.:"
-msgstr ""
+msgstr "می‌توانید ANDROID_HOME را برای تعیین مسیر SDK به کار ببرید، مانند:"
 
 #: ../fdroidserver/scanner.py
 msgid "ZIP file archive"
@@ -2085,102 +2109,102 @@ msgstr "بایگانی پروندهٔ ZIP"
 #: ../fdroidserver/install.py
 #, python-brace-format
 msgid "adb reports {serial} is \"{status}\"!"
-msgstr ""
+msgstr "adb می‌گوید {serial} در وضعیت «{status}» است!"
 
 #: ../fdroidserver/nightly.py
 #, python-brace-format
 msgid "adding IdentityFile to {path}"
-msgstr ""
+msgstr "افزودن IdentityFile به {path}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "adding to {name}: {path}"
-msgstr ""
+msgstr "افزودن به {name}: {path}"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "ambiguous option: %(option)s could match %(matches)s"
-msgstr ""
+msgstr "گزینهٔ مبهم: %(option)s می‌تواند با %(matches)s هم‌خوان شود"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "apksigner in build-tools;{version} passes APKs with invalid v3 signatures, ignoring."
-msgstr ""
+msgstr "apksigner در build-tools;{version} APKهایی با امضای v3 نامعتبر را می‌پذیرد، چشم‌پوشی می‌شود."
 
 #: ../fdroidserver/common.py
 msgid "apksigner not found! Cannot sign or verify modern APKs"
-msgstr ""
+msgstr "apksigner یافت نشد! امضا یا بررسی APKهای نوین ممکن نیست"
 
 #: ../fdroidserver/common.py
 msgid "apksigner not found, it's required for signing!"
-msgstr ""
+msgstr "apksigner یافت نشد، برای امضا لازم است!"
 
 #. Translators: https://developer.android.com/build/configure-app-module#set-application-id
 #: ../fdroidserver/checkupdates.py ../fdroidserver/lint.py
 #: ../fdroidserver/rewritemeta.py
 msgid "application ID of file to operate on"
-msgstr ""
+msgstr "شناسهٔ کارهٔ پرونده‌ای که رویش کار شود"
 
 #. Translators: https://developer.android.com/build/configure-app-module#set-application-id
 #: ../fdroidserver/build.py ../fdroidserver/install.py
 #: ../fdroidserver/publish.py ../fdroidserver/scanner.py
 #: ../fdroidserver/verify.py
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
-msgstr ""
+msgstr "شناسهٔ کاره با versionCode اختیاری به شکل APPID[:VERCODE]"
 
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
-msgstr ""
+msgstr "archive_url باید با /archive پایان یابد"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "argument \"-\" with mode %r"
-msgstr ""
+msgstr "آرگومان «-» با حالت %r"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "argument %(argument_name)s: %(message)s"
-msgstr ""
+msgstr "آرگومان %(argument_name)s: %(message)s"
 
 #: /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "argument '%(argument_name)s' is deprecated"
-msgstr ""
+msgstr "آرگومان «%(argument_name)s» منسوخ است"
 
 #: ../fdroidserver/nightly.py
 msgid "attempting bare SSH connection to test deploy key:"
-msgstr ""
+msgstr "تلاش برای پیوند خام SSH برای آزمودن کلید استقرار:"
 
 #: ../fdroidserver/common.py
 msgid "can not parse scrlib spec (not a string): '{}'"
-msgstr ""
+msgstr "تجزیهٔ مشخصات scrlib ممکن نیست (رشته نیست): «{}»"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "can't open '%(filename)s': %(error)s"
-msgstr ""
+msgstr "گشودن «%(filename)s» ممکن نیست: %(error)s"
 
 #: ../fdroidserver/scanner.py
 msgid "can't open non-https url: '{};"
-msgstr ""
+msgstr "گشودن نشانی غیر-https ممکن نیست: «{}"
 
 #: ../fdroidserver/build.py
 #, python-brace-format
 msgid "cannot find required srclibs: \"{path}\""
-msgstr ""
+msgstr "srclibهای لازم یافت نشد: «{path}»"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid "cannot have multiple subparser arguments"
-msgstr ""
+msgstr "نمی‌توان چندین آرگومان زیرتجزیه‌گر داشت"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "cannot merge actions - two groups are named %r"
-msgstr ""
+msgstr "ادغام کنش‌ها ممکن نیست — دو گروه %r نام دارند"
 
 #: ../fdroidserver/nightly.py
 msgid "cannot publish update, did you set the deploy key?"
-msgstr ""
+msgstr "انتشار به‌روز رسانی ممکن نیست، کلید استقرار را تنظیم کرده‌اید؟"
 
 #: ../fdroidserver/nightly.py
 #, python-brace-format
@@ -2190,41 +2214,41 @@ msgstr "شبیه‌سازی {url}"
 #: /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "command '%(parser_name)s' is deprecated"
-msgstr ""
+msgstr "فرمان «%(parser_name)s» منسوخ است"
 
 #: ../fdroidserver/__main__.py
 msgid "commands from plugin modules:"
-msgstr ""
+msgstr "فرمان‌های پیمانه‌های افزونه:"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
 msgid_plural "conflicting option strings: %s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "رشتهٔ گزینهٔ ناسازگار: %s"
+msgstr[1] "رشته‌های گزینهٔ ناسازگار: %s"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting subparser alias: %s"
-msgstr ""
+msgstr "نام مستعار ناسازگار زیرتجزیه‌گر: %s"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting subparser: %s"
-msgstr ""
+msgstr "زیرتجزیه‌گر ناسازگار: %s"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "could not parse '{path}'"
-msgstr ""
+msgstr "تجزیهٔ «{path}» ممکن نشد"
 
 #: ../fdroidserver/common.py
 msgid "could not parse srclib spec (no name specified): '{}'"
-msgstr ""
+msgstr "تجزیهٔ مشخصات srclib ممکن نشد (هیچ نامی معین نشده): «{}»"
 
 #: ../fdroidserver/common.py
 msgid "could not parse srclib spec (no ref specified): '{}'"
-msgstr ""
+msgstr "تجزیهٔ مشخصات srclib ممکن نشد (هیچ ارجاعی معین نشده): «{}»"
 
 #: ../fdroidserver/nightly.py
 #, python-brace-format
@@ -2234,7 +2258,7 @@ msgstr "{path} را ایجاد کرد"
 #: ../fdroidserver/checkupdates.py
 #, python-brace-format
 msgid "current version is newer: old vercode={old}, new vercode={new}"
-msgstr ""
+msgstr "نگارش کنونی تازه‌تر است: vercode کهنه={old}، vercode تازه={new}"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
@@ -2243,17 +2267,17 @@ msgstr "حذف کردن: ‪{path}‬"
 
 #: ../fdroidserver/scanner.py
 msgid "dependency file without lock"
-msgstr ""
+msgstr "پروندهٔ وابستگی بدون قفل"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "deployed process log {path} to {dest}"
-msgstr ""
+msgstr "گزارش فرایند مستقر شد از {path} به {dest}"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "dest= is required for options like %r"
-msgstr ""
+msgstr "برای گزینه‌هایی مانند %r، dest= لازم است"
 
 #: ../fdroidserver/scanner.py
 msgid "downloading '{}'"
@@ -2261,11 +2285,11 @@ msgstr "بار گرفتن «{}»"
 
 #: ../fdroidserver/scanner.py
 msgid "downloading scanner signatures from '{}' failed"
-msgstr ""
+msgstr "بارگیری امضاهای پویشگر از «{}» شکست خورد"
 
 #: ../fdroidserver/scanner.py
 msgid "executable binary, possibly code"
-msgstr ""
+msgstr "دودویی اجراشدنی، شاید کد"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
@@ -2276,11 +2300,11 @@ msgstr[1] "انتظار %s آرگومان می‌رفت"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid "expected at least one argument"
-msgstr ""
+msgstr "دست‌کم یک آرگومان انتظار می‌رفت"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid "expected at most one argument"
-msgstr ""
+msgstr "حداکثر یک آرگومان انتظار می‌رفت"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid "expected one argument"
@@ -2292,19 +2316,19 @@ msgstr "fdroid [<command>] [-h|--help|--version|<args>]"
 
 #: ../fdroidserver/scanner.py
 msgid "fetch the latest version of signatures from the web"
-msgstr ""
+msgstr "واکشی تازه‌ترین نگارش امضاها از وب"
 
 #: ../fdroidserver/metadata.py
 msgid "force metadata errors (default) to be warnings, or to be ignored."
-msgstr ""
+msgstr "واداشتن خطاهای فراداده (پیش‌فرض) به هشدار یا چشم‌پوشی‌شده."
 
 #: ../fdroidserver/common.py
 msgid "forceversion requires versionName to be set"
-msgstr ""
+msgstr "forceversion مستلزم تعیین versionName است"
 
 #: ../fdroidserver/common.py
 msgid "git svn clone failed"
-msgstr ""
+msgstr "همسانه‌سازی git svn شکست خورد"
 
 #: ../fdroidserver/scanner.py
 msgid "gzip file archive"
@@ -2313,81 +2337,81 @@ msgstr "بایگانی پروندهٔ gzip"
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "ignored explicit argument %r"
-msgstr ""
+msgstr "چشم‌پوشی از آرگومان صریح %r"
 
 #: ../fdroidserver/index.py
 msgid "index-v1 must have a signature, use `fdroid signindex` to create it!"
-msgstr ""
+msgstr "index-v1 باید امضا داشته باشد، برای ساختنش از `fdroid signindex` بهره ببرید!"
 
 #: ../fdroidserver/index.py
 msgid "index-v2 must have a signature, use `fdroid signindex` to create it!"
-msgstr ""
+msgstr "index-v2 باید امضا داشته باشد، برای ساختنش از `fdroid signindex` بهره ببرید!"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "invalid %(type)s value: %(value)r"
-msgstr ""
+msgstr "مقدار %(type)s نامعتبر: %(value)r"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "invalid choice: %(value)r (choose from %(choices)s)"
-msgstr ""
+msgstr "گزینش نامعتبر: %(value)r (از میان %(choices)s برگزینید)"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "invalid conflict_resolution value: %r"
-msgstr ""
+msgstr "مقدار conflict_resolution نامعتبر: %r"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "invalid option string %(option)r: must start with a character %(prefix_chars)r"
-msgstr ""
+msgstr "رشتهٔ گزینهٔ نامعتبر %(option)r: باید با نویسهٔ %(prefix_chars)r آغاز شود"
 
 #: ../fdroidserver/common.py
 msgid "ipfs_cid not found, skipping CIDv1 generation"
-msgstr ""
+msgstr "ipfs_cid یافت نشد، چشم‌پوشی از تولید CIDv1"
 
 #: ../fdroidserver/checkupdates.py
 #, python-brace-format
 msgid "latest build recipe is newer: old vercode={old}, new vercode={new}"
-msgstr ""
+msgstr "تازه‌ترین دستور ساخت تازه‌تر است: vercode کهنه={old}، vercode تازه={new}"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "local_copy_dir does not end with \"fdroid\", perhaps you meant: \"{path}\""
-msgstr ""
+msgstr "local_copy_dir با «fdroid» پایان نمی‌یابد، شاید «{path}» را در نظر داشتید"
 
 #: ../fdroidserver/deploy.py
 msgid "local_copy_dir must be an absolute path!"
-msgstr ""
+msgstr "local_copy_dir باید مسیر مطلق باشد!"
 
 #: ../fdroidserver/deploy.py
 msgid "local_copy_dir must be directory, not a file!"
-msgstr ""
+msgstr "local_copy_dir باید پوشه باشد، نه پرونده!"
 
 #: ../fdroidserver/index.py
 #, python-format
 msgid "mirror '%s' does not end with 'fdroid'!"
-msgstr ""
+msgstr "آینهٔ «%s» با «fdroid» پایان نمی‌یابد!"
 
 #: ../fdroidserver/index.py
 #, python-brace-format
 msgid "mirrors set twice, in config.yml and {path}!"
-msgstr ""
+msgstr "آینه‌ها دو بار تعیین شده‌اند، در config.yml و {path}!"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid "mutually exclusive arguments must be optional"
-msgstr ""
+msgstr "آرگومان‌های ناسازگار باید اختیاری باشند"
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "next {name} cache update due in {time}"
-msgstr ""
+msgstr "به‌روز رسانی بعدی انبار موقت {name} تا {time} دیگر"
 
 #: ../fdroidserver/mirror.py
 #, python-brace-format
 msgid "no \"icon\" in {appid}"
-msgstr ""
+msgstr "«icon» در {appid} نیست"
 
 #: ../fdroidserver/signatures.py
 msgid "no APK supplied"
@@ -2395,26 +2419,26 @@ msgstr "هیج APKای داده نشده"
 
 #: ../fdroidserver/checkupdates.py
 msgid "no version information found"
-msgstr ""
+msgstr "هیچ اطلاعات نگارشی یافت نشد"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "not allowed with argument %s"
-msgstr ""
+msgstr "با آرگومان %s مجاز نیست"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "one of the arguments %s is required"
-msgstr ""
+msgstr "یکی از آرگومان‌های %s لازم است"
 
 #: ../fdroidserver/common.py ../fdroidserver/index.py
 msgid "only accepts strings, lists, and tuples"
-msgstr ""
+msgstr "تنها رشته، فهرست و چندتایی می‌پذیرد"
 
 #: /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "option '%(option)s' is deprecated"
-msgstr ""
+msgstr "گزینهٔ «%(option)s» منسوخ است"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid "options"
@@ -2426,9 +2450,9 @@ msgid "overwriting existing {path}"
 msgstr "پایمالی {path} موجود"
 
 #: ../fdroidserver/deploy.py
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "path_to_custom_rclone_config: \"{path}\" does not exist!"
-msgstr "{path} ‏local_copy_dir وجود ندارد!"
+msgstr "path_to_custom_rclone_config: «{path}» وجود ندارد!"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid "positional arguments"
@@ -2437,44 +2461,44 @@ msgstr "آرگومان‌های موقعیتی"
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "process log deploy {path} to {dest} failed!"
-msgstr ""
+msgstr "استقرار گزارش فرایند از {path} به {dest} شکست خورد!"
 
 #: ../fdroidserver/build.py
 msgid "reference binary missing signature"
-msgstr ""
+msgstr "دودویی مرجع امضا ندارد"
 
 #: ../fdroidserver/signatures.py
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
-msgstr ""
+msgstr "خودداری از بارگیری با پیوند HTTP ناایمن (از HTTPS بهره ببرید یا --no-check-https را معین کنید): {apkfilename}"
 
 #: ../fdroidserver/index.py
 #, python-brace-format
 msgid "repo_icon \"{repo_icon}\" does not exist in \"{icon_dir}\", generating placeholder."
-msgstr ""
+msgstr "repo_icon «{repo_icon}» در «{icon_dir}» وجود ندارد، ساختن جانشین."
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "repo_icon should be a filename ({name}), not a path!"
-msgstr ""
+msgstr "repo_icon باید نام پرونده باشد ({name})، نه مسیر!"
 
 #: ../fdroidserver/common.py
 msgid "repo_url needs to end with /repo"
-msgstr ""
+msgstr "repo_url باید با /repo پایان یابد"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "rsync is missing or broken: {error}"
-msgstr ""
+msgstr "rsync نیست یا خراب است: {error}"
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "scanner cache is malformed! You can clear it with: '{clear}'"
-msgstr ""
+msgstr "انبار موقت پویشگر بدشکل است! می‌توانید با این پاکش کنید: «{clear}»"
 
 #: ../fdroidserver/deploy.py
 msgid "serverwebroot: path does not end with \"fdroid\", perhaps you meant one of these:"
-msgstr ""
+msgstr "serverwebroot: مسیر با «fdroid» پایان نمی‌یابد، شاید یکی از این‌ها را در نظر داشتید:"
 
 #: ../fdroidserver/scanner.py
 msgid "shared library"
@@ -2482,7 +2506,7 @@ msgstr "کتابخانهٔ اشتراکی"
 
 #: /usr/lib/python3.13/argparse.py
 msgid "show program's version number and exit"
-msgstr ""
+msgstr "نمایش شمارهٔ نگارش برنامه و خروج"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid "show this help message and exit"
@@ -2490,24 +2514,24 @@ msgstr "نمایش این پیام راهنما و خروج"
 
 #: ../fdroidserver/signatures.py
 msgid "signed APK, either a file-path or HTTPS URL."
-msgstr ""
+msgstr "APK امضاشده، یا مسیر پرونده یا نشانی HTTPS."
 
 #: ../fdroidserver/common.py
 msgid "skip deploying full build logs: log content is empty"
-msgstr ""
+msgstr "چشم‌پوشی از استقرار گزارش‌های کامل ساخت: محتوای گزارش خالی است"
 
 #: ../fdroidserver/common.py
 msgid "skip deploying full build logs: not enabled in config"
-msgstr ""
+msgstr "چشم‌پوشی از استقرار گزارش‌های کامل ساخت: در پیکربندی به کار نیفتاده"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
-msgstr ""
+msgstr "چشم‌پوشی از بستهٔ فشردهٔ منبع: {path}"
 
 #: ../fdroidserver/lint.py
 msgid "srclibs missing name and/or @"
-msgstr ""
+msgstr "srclibs فاقد name و/یا @ است"
 
 #: ../fdroidserver/scanner.py
 msgid "static library"
@@ -2515,17 +2539,17 @@ msgstr "کتابخانهٔ ایستا"
 
 #: /usr/lib/python3.13/argparse.py
 msgid "subcommands"
-msgstr ""
+msgstr "زیرفرمان‌ها"
 
 #: ../fdroidserver/build.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
-msgstr ""
+msgstr "دودویی مرجع داده‌شده امضاکنندهٔ مجاز {signer} را دارد"
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "suspicious permissions {st_mode:o}"
-msgstr ""
+msgstr "مجوزهای مشکوک {st_mode:o}"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
@@ -2539,12 +2563,12 @@ msgstr "درست"
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "unexpected option string: %s"
-msgstr ""
+msgstr "رشتهٔ گزینهٔ پیش‌بینی‌نشده: %s"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "unknown parser %(parser_name)r (choices: %(choices)s)"
-msgstr ""
+msgstr "تجزیه‌گر ناشناخته %(parser_name)r (گزینش‌ها: %(choices)s)"
 
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
@@ -2554,7 +2578,7 @@ msgstr "آرگومان‌های ناشناخته: %s"
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "unsafe permissions on '{config_file}' (should be 0600)!"
-msgstr ""
+msgstr "مجوزهای ناایمن روی «{config_file}» (باید 0600 باشد)!"
 
 #: ../fdroidserver/__main__.py /usr/lib/python3.11/argparse.py
 #: /usr/lib/python3.13/argparse.py
@@ -2563,7 +2587,7 @@ msgstr "استفاده: "
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."
-msgstr ""
+msgstr "virustotal.com نرخ درخواست را محدود کرده، در انتظار تلاش دوباره..."
 
 #: ../fdroidserver/install.py
 msgid "yes"
@@ -2573,126 +2597,131 @@ msgstr "بله"
 #, python-brace-format
 msgid "{0} app, {1} key aliases"
 msgid_plural "{0} apps, {1} key aliases"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{0} کاره، {1} نام مستعار کلید"
+msgstr[1] "{0} کاره، {1} نام مستعار کلید"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "{apkfilename} ({appid}) has no metadata!"
-msgstr ""
+msgstr "{apkfilename} ({appid}) فراداده ندارد!"
 
 #. Translators: https://developer.android.com/build/configure-app-module#set-application-id
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "{apkfilename}'s AndroidManifest.xml has a bad date: "
-msgstr ""
+msgstr "AndroidManifest.xml در {apkfilename} تاریخ بدی دارد: "
 
 #. Translators: https://developer.android.com/build/configure-app-module#set-application-id
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "{appid} does not have a name! Using application ID instead."
-msgstr ""
+msgstr "{appid} نامی ندارد! به جای آن از شناسهٔ کاره بهره برده می‌شود."
 
 #. Translators: https://developer.android.com/build/configure-app-module#set-application-id
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "{appid} from {path} is not a valid Android application ID!"
-msgstr ""
+msgstr "{appid} از {path} شناسهٔ کارهٔ اندروید معتبری نیست!"
 
 #: ../fdroidserver/metadata.py ../fdroidserver/update.py
 #, python-brace-format
 msgid "{appid} from {path} is not a valid Java Package Name!"
-msgstr ""
+msgstr "{appid} از {path} نام بستهٔ جاوای معتبری نیست!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "{appid} has both APKs and files: {files}"
-msgstr ""
+msgstr "{appid} هم APK دارد و هم پرونده: {files}"
 
 #: ../fdroidserver/mirror.py
 #, python-brace-format
 msgid "{appid} is missing {name}"
-msgstr ""
+msgstr "{appid} فاقد {name} است"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "{appid}: Unknown extlib {path} in build '{versionCode}'"
-msgstr ""
+msgstr "{appid}: extlib ناشناختهٔ {path} در ساخت «{versionCode}»"
 
 #: ../fdroidserver/scanner.py
 #, python-brace-format
 msgid "{appid}: no builds specified, running on current source state"
-msgstr ""
+msgstr "{appid}: هیچ ساختی معین نشده، روی وضعیت کنونی منبع اجرا می‌شود"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "{appid}: {field} must be a '{type}', but it is a '{fieldtype}!'"
-msgstr ""
+msgstr "{appid}: {field} باید «{type}» باشد، ولی «{fieldtype}» است!"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "{appid}: {field} must be a '{type}', but it is a '{fieldtype}'!"
-msgstr ""
+msgstr "{appid}: {field} باید «{type}» باشد، ولی «{fieldtype}» است!"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "{build_flag} must be an integer, found: {value}"
-msgstr ""
+msgstr "{build_flag} باید عدد صحیح باشد، یافت شد: {value}"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "{build_flag} must be list or string, found: {value}"
-msgstr ""
+msgstr "{build_flag} باید فهرست یا رشته باشد، یافت شد: {value}"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "{file} is blank or corrupt!"
-msgstr ""
+msgstr "{file} خالی یا خراب است!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "{name} \"{repo_icon}\" does not exist in \"{icon_dir}/\"! Check \"config.yml\"."
-msgstr ""
+msgstr "{name} «{repo_icon}» در «{icon_dir}/» وجود ندارد! «config.yml» را بررسی کنید."
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "{path1} is a duplicate of {path2}, remove one!"
-msgstr ""
+msgstr "{path1} تکرار {path2} است، یکی را بردارید!"
 
 #: ../fdroidserver/import_subcommand.py
 #, python-brace-format
 msgid "{path} already exists, ignoring import results!"
-msgstr ""
+msgstr "{path} از پیش موجود است، چشم‌پوشی از نتایج درون‌ریزی!"
 
 #: ../fdroidserver/nightly.py
 #, python-brace-format
 msgid "{path} does not exist!  Create it by running:"
-msgstr ""
+msgstr "{path} وجود ندارد!  با اجرای این بسازیدش:"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "{path} has bad file signature \"{pattern}\", possible Janus exploit!"
-msgstr ""
+msgstr "{path} امضای پروندهٔ بدی دارد «{pattern}»، احتمال سوءاستفادهٔ Janus!"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "{path} has been flagged by virustotal {count} times:"
-msgstr ""
+msgstr "{path} به دست virustotal {count} بار نشانه‌گذاری شده:"
+
+#: ../fdroidserver/deploy.py
+#, python-brace-format
+msgid "{path} has been flagged in VirusTotal as \"{name}\" {count} times:"
+msgstr "{path} در VirusTotal به عنوان «{name}» {count} بار نشانه‌گذاری شده:"
 
 #: ../fdroidserver/metadata.py
 #, python-brace-format
 msgid "{path} has no '{fieldname}'"
-msgstr ""
+msgstr "{path} فاقد «{fieldname}» است"
 
 #: ../fdroidserver/install.py
 #, python-brace-format
 msgid "{path} has the wrong fingerprint ({fingerprint})!"
-msgstr ""
+msgstr "{path} اثر انگشت نادرست ({fingerprint}) دارد!"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "{path} is not \"key: value\" dict, but a {datatype}!"
-msgstr ""
+msgstr "{path} دیکشنری «کلید: مقدار» نیست، بلکه یک {datatype} است!"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
@@ -2702,27 +2731,27 @@ msgstr "{path} پروندهٔ پیکربندی استانداردی نیست!"
 #: ../fdroidserver/index.py
 #, python-brace-format
 msgid "{path} is not list, but a {datatype}!"
-msgstr ""
+msgstr "{path} فهرست نیست، بلکه یک {datatype} است!"
 
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "{path} is not {expected_type}, but a {datatype}!"
-msgstr ""
+msgstr "{path} از گونهٔ {expected_type} نیست، بلکه یک {datatype} است!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "{path} is zero size!"
-msgstr ""
+msgstr "اندازهٔ {path} صفر است!"
 
 #: ../fdroidserver/deploy.py
 #, python-brace-format
 msgid "{path} more than 200MB, manually upload: {url}"
-msgstr ""
+msgstr "{path} بیش از ۲۰۰ مگابایت است، دستی بارگذاری کنید: {url}"
 
 #: ../fdroidserver/lint.py
 #, python-brace-format
 msgid "{path}: \"{code}\" is not a valid ISO_3166-1 alpha-2 country code!"
-msgstr ""
+msgstr "{path}: «{code}» کد کشور معتبر ISO_3166-1 alpha-2 نیست!"
 
 #: ../fdroidserver/update.py
 #, python-brace-format
@@ -2732,17 +2761,17 @@ msgstr "{path}: {error}"
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "{tag} requires versionName to be set"
-msgstr ""
+msgstr "{tag} مستلزم تعیین versionName است"
 
 #: ../fdroidserver/mirror.py
 #, python-brace-format
 msgid "{url} does not end with \"fdroid\", check the URL path!"
-msgstr ""
+msgstr "{url} با «fdroid» پایان نمی‌یابد، مسیر نشانی را بررسی کنید!"
 
 #: ../fdroidserver/import_subcommand.py
 #, python-brace-format
 msgid "{url} does not start with \"http\"!"
-msgstr ""
+msgstr "{url} با «http» آغاز نمی‌شود!"
 
 #: ../fdroidserver/build.py
 msgid "{} build failed"
