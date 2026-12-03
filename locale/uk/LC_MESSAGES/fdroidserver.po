@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 0.9\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"POT-Creation-Date: 2026-12-03 23:09+0100\n"
 "PO-Revision-Date: 2026-09-17 14:52+0000\n"
 "Last-Translator: Ihor Hordiichuk <igor_ck@outlook.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/f-droid/fdroidserver/uk/>\n"
@@ -125,6 +125,11 @@ msgstr "%(prog)s: попередження: %(message)s\n"
 msgid "%d APKs failed to be signed or verified!"
 msgstr "%d APK не вдалося підписати або перевірити!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "%d more lines ..."
+msgstr ""
+
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "%d problems found"
@@ -144,6 +149,16 @@ msgstr "%s не створює dict!"
 #, python-format
 msgid "%s is not an accepted build field"
 msgstr "%s не є прийнятним полем для створення"
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'cd ... &&' or 'cd ...;' in '{flag}' of build '{versionCode}'; use pushd/popd or separate list entries instead"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'git clone' in '{flag}' of build '{versionCode}'; add the repo as a srclib instead"
+msgstr ""
 
 #: ../fdroidserver/common.py
 msgid "'keypass' not found in config.yml!"
@@ -219,6 +234,11 @@ msgstr "--merge-request працює лише в одній програмі!"
 msgid "...checkupdate failed for {appid} : {error}"
 msgstr "... checkupdate не вдалося для {appid} : {error}"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "...retrieving {url}"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
 msgstr ".__call__() не визначено"
@@ -266,7 +286,7 @@ msgstr "Додати новий репозиторій лише для {name}"
 msgid "Alias of the repo signing key in the keystore"
 msgstr "Псевдонім підписного ключа репозиторію у сховищі ключів"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
 msgstr "AllowedAPKSigningKeys відсутні, але надається посилання на двійковий файл"
 
@@ -531,6 +551,11 @@ msgstr "Не вдається знайти ідентифікатор пакун
 msgid "Cowardily refusing to overwrite existing signing key setup!"
 msgstr "Боязно трохи, ми відмовляємося перезаписувати наявний ключ підписування!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "Created directory for storing developer supplied reference binaries: '{path}'"
+msgstr ""
+
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Creating empty {config_file}"
@@ -657,6 +682,11 @@ msgstr "Завантажуйте F-Droid.apk за допомогою дзерк�
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
 msgstr "Завантажувати повноцінні дзеркала невеликих репозиторіїв"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-format
+msgid "Downloading Binaries from %s failed."
+msgstr "не вдалося завантажити підписи сканера з '{}'"
 
 #: ../fdroidserver/common.py
 msgid "Downloading the repository already failed once, not trying again."
@@ -2161,6 +2191,11 @@ msgstr "application ID файлу застосунку для роботи на"
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
 msgstr "ID застосунку з необов'язковим versionCode у формі APPID[:VERCODE]"
 
+#: ../fdroidserver/verify_binary.py
+#, fuzzy
+msgid "applicationId with versionCode in the form APPID:VERCODE"
+msgstr "ID застосунку з необов'язковим versionCode у формі APPID[:VERCODE]"
+
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
 msgstr "archive_url має закінчуватися на /archive"
@@ -2229,6 +2264,14 @@ msgstr "команда '%(parser_name)s' застаріла"
 msgid "commands from plugin modules:"
 msgstr "команди з модулів плагіна:"
 
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary but failed"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary successfully"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
@@ -2271,6 +2314,11 @@ msgid "current version is newer: old vercode={old}, new vercode={new}"
 msgstr "поточна версія новіша: застаріла vercode={old}, нова vercode={new}"
 
 #: ../fdroidserver/update.py
+#, fuzzy, python-brace-format
+msgid "deleting: repo/{apkfilename}"
+msgstr "Обробка {apkfilename}"
+
+#: ../fdroidserver/update.py
 #, python-brace-format
 msgid "deleting: {path}"
 msgstr "видалення: {path}"
@@ -2288,6 +2336,14 @@ msgstr "розгорнуто журнал процесів {path} до {dest}"
 #, python-format
 msgid "dest= is required for options like %r"
 msgstr "dest= потрібен для таких варіантів, як %r"
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't delete binary file (APK) when verification fails"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't exit with an error when there is no binary/Binaries metadata present"
+msgstr ""
 
 #: ../fdroidserver/scanner.py
 msgid "downloading '{}'"
@@ -2474,7 +2530,7 @@ msgstr "позиційні аргументи"
 msgid "process log deploy {path} to {dest} failed!"
 msgstr "не вдалося розгорнути журнал процесів {path} до {dest}!"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "reference binary missing signature"
 msgstr "еталонний двійковий файл з відсутнім підписом"
 
@@ -2482,6 +2538,11 @@ msgstr "еталонний двійковий файл з відсутнім п�
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
 msgstr "відмовитись від завантаження через небезпечне з'єднання HTTP (користати HTTPS чи вказати --no-check-https): {apkfilename}"
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "removing %s"
+msgstr ""
 
 #: ../fdroidserver/index.py
 #, python-brace-format
@@ -2535,6 +2596,10 @@ msgstr "пропустити розгортання всіх журналів з
 msgid "skip deploying full build logs: not enabled in config"
 msgstr "пропустити розгортання усіх журналів збірки: не увімкнено під час налаштування"
 
+#: ../fdroidserver/verify_binary.py
+msgid "skipped deleting binary"
+msgstr ""
+
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
@@ -2552,9 +2617,19 @@ msgstr "статична бібліотека"
 msgid "subcommands"
 msgstr "підкоманди"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "subshell '(cd ...)' in '{flag}' of build '{versionCode}'; use pushd/popd instead"
+msgstr ""
+
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
+msgstr "наданий еталонний двійковий файл дозволив підписувачу {signer}"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-brace-format
+msgid "supplied reference binary signed with {signer} instead of expected {expected}"
 msgstr "наданий еталонний двійковий файл дозволив підписувачу {signer}"
 
 #: ../fdroidserver/scanner.py
@@ -2595,6 +2670,10 @@ msgstr "небезпечні дозволи на '{config_file}' (should be 0600
 #: /usr/lib/python3.13/argparse.py
 msgid "usage: "
 msgstr "використання: "
+
+#: ../fdroidserver/verify_binary.py
+msgid "verify if build result is reproducible"
+msgstr ""
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."

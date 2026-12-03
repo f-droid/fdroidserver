@@ -41,7 +41,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 0.9\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"POT-Creation-Date: 2026-12-03 23:09+0100\n"
 "PO-Revision-Date: 2026-11-18 11:51+0000\n"
 "Last-Translator: RainSlide <rainslide@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/f-droid/fdroidserver/zh_Hans/>\n"
@@ -146,6 +146,11 @@ msgstr "%(prog)s：警告：%(message)s\n"
 msgid "%d APKs failed to be signed or verified!"
 msgstr "%d 个 APK 无法签名或验证！"
 
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "%d more lines ..."
+msgstr ""
+
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "%d problems found"
@@ -165,6 +170,16 @@ msgstr "%s 未能产生字典！"
 #, python-format
 msgid "%s is not an accepted build field"
 msgstr "%s 不是一个被接受的构建字段"
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'cd ... &&' or 'cd ...;' in '{flag}' of build '{versionCode}'; use pushd/popd or separate list entries instead"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'git clone' in '{flag}' of build '{versionCode}'; add the repo as a srclib instead"
+msgstr ""
 
 #: ../fdroidserver/common.py
 msgid "'keypass' not found in config.yml!"
@@ -240,6 +255,11 @@ msgstr "--merge-request 只运行在单个 appid 上！"
 msgid "...checkupdate failed for {appid} : {error}"
 msgstr "…为 {appid} 检查更新失败: {error}"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "...retrieving {url}"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
 msgstr ".__call__() 未定义"
@@ -287,7 +307,7 @@ msgstr "仅为 {name} 添加新存储库"
 msgid "Alias of the repo signing key in the keystore"
 msgstr "密钥库中存储库签名密钥的别名"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
 msgstr "缺少 AllowedAPKSigningKeys，但提供了参考二进制文件"
 
@@ -550,6 +570,11 @@ msgstr "找不到安装包 ID"
 msgid "Cowardily refusing to overwrite existing signing key setup!"
 msgstr "拒绝覆盖现有的签署密钥设置!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "Created directory for storing developer supplied reference binaries: '{path}'"
+msgstr ""
+
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Creating empty {config_file}"
@@ -676,6 +701,11 @@ msgstr "使用向网络泄露较少信息的镜像下载 F-Droid apk"
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
 msgstr "下载小型仓库的完整镜像"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-format
+msgid "Downloading Binaries from %s failed."
+msgstr "从 '{}' 下载扫描仪特征失败了"
 
 #: ../fdroidserver/common.py
 msgid "Downloading the repository already failed once, not trying again."
@@ -2178,6 +2208,11 @@ msgstr "要操作的文件的应用 ID"
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
 msgstr "应用 ID，可用冒号附带可选的 versionCode，格式：APPID[:VERCODE]"
 
+#: ../fdroidserver/verify_binary.py
+#, fuzzy
+msgid "applicationId with versionCode in the form APPID:VERCODE"
+msgstr "应用 ID，可用冒号附带可选的 versionCode，格式：APPID[:VERCODE]"
+
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
 msgstr "archive_url 需要以 /archive 结尾"
@@ -2246,6 +2281,14 @@ msgstr "命令 '%(parser_name)s' 被废弃"
 msgid "commands from plugin modules:"
 msgstr "来自插件模块的命令："
 
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary but failed"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary successfully"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
@@ -2286,6 +2329,11 @@ msgid "current version is newer: old vercode={old}, new vercode={new}"
 msgstr "当前版本较新：旧的 vercode={old}，新的 vercode={new}"
 
 #: ../fdroidserver/update.py
+#, fuzzy, python-brace-format
+msgid "deleting: repo/{apkfilename}"
+msgstr "处理 {apkfilename}"
+
+#: ../fdroidserver/update.py
 #, python-brace-format
 msgid "deleting: {path}"
 msgstr "正在删除：{path}"
@@ -2303,6 +2351,14 @@ msgstr "已部署进程日志 {path} 到 {dest}"
 #, python-format
 msgid "dest= is required for options like %r"
 msgstr "对于像 %r 这样的选项，dest= 是必需的"
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't delete binary file (APK) when verification fails"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't exit with an error when there is no binary/Binaries metadata present"
+msgstr ""
 
 #: ../fdroidserver/scanner.py
 msgid "downloading '{}'"
@@ -2487,7 +2543,7 @@ msgstr "位置参数"
 msgid "process log deploy {path} to {dest} failed!"
 msgstr "进程日志将 {path} 部署到 {dest} 失败！"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "reference binary missing signature"
 msgstr "参考二进制缺少签名"
 
@@ -2495,6 +2551,11 @@ msgstr "参考二进制缺少签名"
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
 msgstr "拒绝通过不安全的 HTTP 连接下载（使用 HTTPS 或指定 --no-check-https）: {apkfilename}"
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "removing %s"
+msgstr ""
 
 #: ../fdroidserver/index.py
 #, python-brace-format
@@ -2548,6 +2609,10 @@ msgstr "跳过部署完整的构建日志：日志内容为空"
 msgid "skip deploying full build logs: not enabled in config"
 msgstr "跳过部署完整的构建日志：配置中未启用"
 
+#: ../fdroidserver/verify_binary.py
+msgid "skipped deleting binary"
+msgstr ""
+
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
@@ -2565,9 +2630,19 @@ msgstr "静态库"
 msgid "subcommands"
 msgstr "子命令"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "subshell '(cd ...)' in '{flag}' of build '{versionCode}'; use pushd/popd instead"
+msgstr ""
+
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
+msgstr "所提供的参考二进制已允许签名者 {signer}"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-brace-format
+msgid "supplied reference binary signed with {signer} instead of expected {expected}"
 msgstr "所提供的参考二进制已允许签名者 {signer}"
 
 #: ../fdroidserver/scanner.py
@@ -2608,6 +2683,10 @@ msgstr "{config_file} 的文件权限不安全 ( 应该设为0600 ) !"
 #: /usr/lib/python3.13/argparse.py
 msgid "usage: "
 msgstr "用法: "
+
+#: ../fdroidserver/verify_binary.py
+msgid "verify if build result is reproducible"
+msgstr ""
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."

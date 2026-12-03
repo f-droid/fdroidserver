@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fdroidserver 2.3a1-162-gfbb3cc59\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/fdroid/fdroidserver/issues\n"
-"POT-Creation-Date: 2026-10-21 18:02+0200\n"
+"POT-Creation-Date: 2026-12-03 23:09+0100\n"
 "PO-Revision-Date: 2026-10-25 15:51+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Irish <https://hosted.weblate.org/projects/f-droid/fdroidserver/ga/>\n"
@@ -112,6 +112,11 @@ msgstr "%(prog)s: rabhadh: %(message)s\n"
 msgid "%d APKs failed to be signed or verified!"
 msgstr "Theip ar %d APKs a shíniú nó a fhíorú!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "%d more lines ..."
+msgstr ""
+
 #: ../fdroidserver/scanner.py
 #, python-format
 msgid "%d problems found"
@@ -131,6 +136,16 @@ msgstr "Níor tháirg %s deachtú!"
 #, python-format
 msgid "%s is not an accepted build field"
 msgstr "Ní réimse tógála inghlactha é %s"
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'cd ... &&' or 'cd ...;' in '{flag}' of build '{versionCode}'; use pushd/popd or separate list entries instead"
+msgstr ""
+
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "'git clone' in '{flag}' of build '{versionCode}'; add the repo as a srclib instead"
+msgstr ""
 
 #: ../fdroidserver/common.py
 msgid "'keypass' not found in config.yml!"
@@ -206,6 +221,11 @@ msgstr "Ní ritheann --merge-request ach ar aip amháin!"
 msgid "...checkupdate failed for {appid} : {error}"
 msgstr "... theip ar checkupdate le haghaidh {appid} : {error}"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "...retrieving {url}"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 msgid ".__call__() not defined"
 msgstr ".__call__() gan sainmhíniú"
@@ -253,7 +273,7 @@ msgstr "Ag cur repo nua le haghaidh {name} amháin"
 msgid "Alias of the repo signing key in the keystore"
 msgstr "Ailias an eochair sínithe repo sa siopa eochrach"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "AllowedAPKSigningKeys missing but reference binary supplied"
 msgstr "AllowedAPKSigningKeys ar iarraidh ach tagairt dénártha soláthraithe"
 
@@ -520,6 +540,11 @@ msgstr "Níorbh fhéidir aitheantas an phacáiste a aimsiú"
 msgid "Cowardily refusing to overwrite existing signing key setup!"
 msgstr "Cowardily diúltú a overwrite thus eochair síniú atá ann cheana féin!"
 
+#: ../fdroidserver/verify_binary.py
+#, python-brace-format
+msgid "Created directory for storing developer supplied reference binaries: '{path}'"
+msgstr ""
+
 #: ../fdroidserver/common.py
 #, python-brace-format
 msgid "Creating empty {config_file}"
@@ -646,6 +671,11 @@ msgstr "Íoslódáil F-Droid.apk ag baint úsáide as scátháin a sceitheann n�
 #: ../fdroidserver/__main__.py
 msgid "Download complete mirrors of small repos"
 msgstr "Íoslódáil scátháin iomlána de repos beag"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-format
+msgid "Downloading Binaries from %s failed."
+msgstr "Theip ar shínithe scanóirí a íosluchtú ó '{}'"
 
 #: ../fdroidserver/common.py
 msgid "Downloading the repository already failed once, not trying again."
@@ -2152,6 +2182,11 @@ msgstr "aitheantas feidhmchláir an chomhaid le hoibriú air"
 msgid "application ID with optional versionCode in the form APPID[:VERCODE]"
 msgstr "ID iarratais le leagan roghnachCode san fhoirm APPID[:VERCODE]"
 
+#: ../fdroidserver/verify_binary.py
+#, fuzzy
+msgid "applicationId with versionCode in the form APPID:VERCODE"
+msgstr "ID iarratais le leagan roghnachCode san fhoirm APPID[:VERCODE]"
+
 #: ../fdroidserver/common.py
 msgid "archive_url needs to end with /archive"
 msgstr "Caithfidh archive_url deireadh a chur le /cartlann"
@@ -2220,6 +2255,14 @@ msgstr "Tá an t-ordú '%(parser_name)s' imithe i léig"
 msgid "commands from plugin modules:"
 msgstr "orduithe ó mhodúil bhreiseáin:"
 
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary but failed"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "compared built binary to supplied reference binary successfully"
+msgstr ""
+
 #: /usr/lib/python3.11/argparse.py /usr/lib/python3.13/argparse.py
 #, python-format
 msgid "conflicting option string: %s"
@@ -2264,6 +2307,11 @@ msgid "current version is newer: old vercode={old}, new vercode={new}"
 msgstr "Tá an leagan reatha níos nuaí: sean-vercode={old}, vercode nua={new}"
 
 #: ../fdroidserver/update.py
+#, fuzzy, python-brace-format
+msgid "deleting: repo/{apkfilename}"
+msgstr "Próiseáil {apkfilename}"
+
+#: ../fdroidserver/update.py
 #, python-brace-format
 msgid "deleting: {path}"
 msgstr "scriosadh: {path}"
@@ -2281,6 +2329,14 @@ msgstr "loga próiseas imlonnaithe {path} go {dest}"
 #, python-format
 msgid "dest= is required for options like %r"
 msgstr "dest= ag teastáil le haghaidh roghanna cosúil le %r"
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't delete binary file (APK) when verification fails"
+msgstr ""
+
+#: ../fdroidserver/verify_binary.py
+msgid "don't exit with an error when there is no binary/Binaries metadata present"
+msgstr ""
 
 #: ../fdroidserver/scanner.py
 msgid "downloading '{}'"
@@ -2469,7 +2525,7 @@ msgstr "argóintí suímh"
 msgid "process log deploy {path} to {dest} failed!"
 msgstr "Theip ar logchomhad an phróisis {path} go {dest}!"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 msgid "reference binary missing signature"
 msgstr "tagairt dénártha síniú ar iarraidh"
 
@@ -2477,6 +2533,11 @@ msgstr "tagairt dénártha síniú ar iarraidh"
 #, python-brace-format
 msgid "refuse downloading via insecure HTTP connection (use HTTPS or specify --no-check-https): {apkfilename}"
 msgstr "diúltú íoslódáil trí nasc HTTP neamhchinnte (úsáid HTTPS nó sonraigh --no-check-https): {apkfilename}"
+
+#: ../fdroidserver/verify_binary.py
+#, python-format
+msgid "removing %s"
+msgstr ""
 
 #: ../fdroidserver/index.py
 #, python-brace-format
@@ -2530,6 +2591,10 @@ msgstr "Ná bac le logaí tógála iomlána a úsáid: tá an t-ábhar logála f
 msgid "skip deploying full build logs: not enabled in config"
 msgstr "Ná bac le logaí iomlána tógála a úsáid: níl sé cumasaithe sa chumraíocht"
 
+#: ../fdroidserver/verify_binary.py
+msgid "skipped deleting binary"
+msgstr ""
+
 #: ../fdroidserver/update.py
 #, python-brace-format
 msgid "skipping source tarball: {path}"
@@ -2547,9 +2612,19 @@ msgstr "Leabharlann statach"
 msgid "subcommands"
 msgstr "fo-orduithe"
 
-#: ../fdroidserver/build.py
+#: ../fdroidserver/lint.py
+#, python-brace-format
+msgid "subshell '(cd ...)' in '{flag}' of build '{versionCode}'; use pushd/popd instead"
+msgstr ""
+
+#: ../fdroidserver/build.py ../fdroidserver/verify_binary.py
 #, python-brace-format
 msgid "supplied reference binary has allowed signer {signer}"
+msgstr "tá dénártha tagartha soláthraithe ceadaithe signer {signer}"
+
+#: ../fdroidserver/verify_binary.py
+#, fuzzy, python-brace-format
+msgid "supplied reference binary signed with {signer} instead of expected {expected}"
 msgstr "tá dénártha tagartha soláthraithe ceadaithe signer {signer}"
 
 #: ../fdroidserver/scanner.py
@@ -2590,6 +2665,10 @@ msgstr "ceadanna neamhshábháilte ar '{config_file}' (ba chóir go mbeadh 0600)
 #: /usr/lib/python3.13/argparse.py
 msgid "usage: "
 msgstr "úsáid: "
+
+#: ../fdroidserver/verify_binary.py
+msgid "verify if build result is reproducible"
+msgstr ""
 
 #: ../fdroidserver/deploy.py
 msgid "virustotal.com is rate limiting, waiting to retry..."
