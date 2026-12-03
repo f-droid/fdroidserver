@@ -2234,7 +2234,7 @@ msgstr ""
 
 #: ../fdroidserver/update.py
 #, python-brace-format
-msgid "deleting: {path}"
+msgid "deleting: repo/{apkfilename}"
 msgstr ""
 
 #: ../fdroidserver/scanner.py
