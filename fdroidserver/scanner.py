@@ -747,6 +747,9 @@ def scan_source(build_dir, build=metadata.Build(), json_per_build=None):
             # Google mirrors for Maven Central
             # https://docs.cloud.google.com/docs/buildpacks/java
             # https://cloudplatform.googleblog.com/2015/11/faster-builds-for-Java-developers-with-Maven-Central-mirror.html
+            'maven-central.storage.googleapis.com/maven2',
+            'maven-central-asia.storage.googleapis.com/maven2',
+            'maven-central-eu.storage.googleapis.com/maven2',
             'maven-central.storage-download.googleapis.com/maven2',
             'maven-central-asia.storage-download.googleapis.com/maven2',
             'maven-central-eu.storage-download.googleapis.com/maven2',
