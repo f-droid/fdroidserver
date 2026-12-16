@@ -61,7 +61,7 @@ def verify_binary_wrapper(appid, vercode, keep_binary_on_fail=False):
                 "Created directory for storing developer supplied reference binaries: '{path}'"
             ).format(path=binaries_dir)
         )
-    if build.versionName:
+    if build.get('versionName'):
         url = url.replace('%v', build.versionName)
     elif '%v' in url:
         logging.error(f'"%v" used in {url}, versionName must be set!')
